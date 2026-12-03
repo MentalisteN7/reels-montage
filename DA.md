@@ -69,7 +69,7 @@
   - ✏️ (v5) **Contour noir** autour des lettres (Harry « surligne en noir les bordures ») — mesuré sur le Kebab publié : trait fin ≈ 4 px en 1080p, police grasse (~700), ~76 px
   - ✏️ (v5) **Jamais deux fois la même entrée ni la même sortie dans une vidéo** (v4 : Guigui avait la même entrée que Harry). Harry utilise les animations texte de **CapCut** (simples) : glissé, montée, machine à écrire, balayage, zoom / sortie glissée, vers le haut, flou, vers le bas, rétrécit
   - ✏️ **Chaque surnom a une entrée/sortie différente** (réf. Kebab : glissé depuis la droite en italique + flou → sortie glissée à gauche ; montée en fondu → sortie vers le haut en fondu) — ~8 images d'entrée, ~7 de sortie, ~2,7 s à l'écran
-  - ✏️ **Démarre dès que la personne est annoncée** (mot de la VO « … avec *Guigui* »), pas au début de son interview
+  - ✏️ **Démarre dès que la personne est annoncée** (Harry : dès le début de « Sinon moi c'est Harry », Top 3 v6) (mot de la VO « … avec *Guigui* »), pas au début de son interview
   - ✅ Harry dit souvent les surnoms en voix off ; à décider **au cas par cas** (Marcello : oubliés en VO)
   - Fiche prénoms / surnoms / visages : `docs/invites/`
   - Harry : « L'influenceur / en carton » sur **Harry à l'image** (il mange face cam) quand il se présente
@@ -232,6 +232,17 @@ Réfs : Mac Ankara (57 s, 48 plans, ~1,2 s/plan) · La Côte de Bœuf (63 s, 41 
 - ✏️ **Pas de carte Google Maps avec la note pour l'Annexe Saint-Georges** (note pas assez bonne) → simple étiquette du lieu. Décision propre à cette vidéo : la carte Maps reste la règle ailleurs (§6)
 - 🟡 Étiquettes papier rouges pour chaque info (date, lieu, tapas, tampon « 10 € », jeu concours) + carton récap plein écran à la fin (à capturer) — « top » (v2) ; ✏️ « Places limitées » sans « sans résa »
 
+## 14. Habillage de vidéos déjà montées par Harry (nov. 2026) — top 3 restos date, repas d'avion Avianca
+- ✅ Harry monte lui-même dans Premiere ; Claude ajoute seulement sous-titres + surnom (+ noms des restos) → `src/episodes/soustitres/`
+- ✅ Sous-titres masqués sur ses cartons papier plein écran (le carton dit déjà la même chose) — Avianca V2 validée
+- ✏️ (Top 3 v3) **DA « hook » d'Harry** (Reel « POV: Top 3 des resto si tu viens d'arriver à Toulouse », 222 K vues) : texte **noir gras sur boîtes blanches arrondies**, une boîte par ligne qui épouse la ligne, centré en haut, **sans animation d'apparition** (présent dès la 1re image, v4), disparition en fondu OK. Utilisée pour le **hook** (« POV: Top 3 des resto / pour les dates ») ET les **noms des restos** à la place des cartes Google Maps
+- ✏️ (Top 3 v5-v6) **Noms des restos = DA du Reel « Matsuya » d'Harry** (pas les boîtes blanches, réservées au hook) : gros texte **blanc gras à contour noir** + ombre, sans fond, en haut (~13 %) ; dessous **2 GROS emojis** (le plat + le drapeau, aussi gros que le texte, police Noto Color Emoji pour que les drapeaux s'affichent)
+- ✏️ (Top 3 v6) **Même taille de police pour tous les noms de restos** ; nom trop long → **2 lignes** (ex. « Frankie / La Nuit ») plutôt que de réduire. Toujours rester dans la **zone sûre** : ≥ 90 px de marge à gauche/droite (1080p), rien sous les boutons TikTok/Insta (droite, bas d'écran)
+- ❌ (Top 3 v7-v8, 26/11/2026) Captures Google Maps testées (sous le titre, puis à la place du titre) → **Harry garde la V6** : titre Matsuya + 2 emojis, sans capture Maps. Le code sait encore afficher une capture (5e élément de `restos` dans build_subs.py) si on veut la réessayer
+- ✏️ (Top 3 v6) **Pas de son** sur l'apparition des noms de restos (le pop = non)
+- ✏️ (Top 3 v6) **Chaque nom de resto a une entrée/sortie différente**, comme les surnoms (vient d'en bas → part en haut, zoom → rétrécit, balayage → descend…)
+- ✏️ (Top 3 v6) **Le surnom d'Harry s'affiche dès « Sinon moi c'est Harry »** (dès le début de la phrase de présentation, pas sur le mot « Harry »)
+
 ## 15. Format « Guest Interview » — logo animé (nov. 2026)
 - ✅ Logo = salière Guest Lunch (`grain_de_sel_noir.svg`, calques saliere/corps/bouchon/trous + grain-1..7), trait **#1F2A44** (le SVG source est en noir #000000 → à corriger)
 - ✅ Animation : salière droite → bascule à -128° avec léger dépassement → secousse → grains 1 à 7 qui tombent (gravité) → finit exactement sur le logo, puis fixe. Pas de boucle
@@ -239,4 +250,45 @@ Réfs : Mac Ankara (57 s, 48 plans, ~1,2 s/plan) · La Côte de Bœuf (63 s, 41 
 - ✏️ (v2) **Pas de pastille blanche : fond 100 % transparent**. Lisibilité sur fond sombre assurée par un **fin halo clair** autour du trait (✅ validé par Harry)
 - ✏️ (v2) **Taille ×1,5** : dessin du logo ≈ 225 px de haut (1080×1920), en haut à droite, marge droite 90 px, haut 280 px (sous l'interface Insta/TikTok)
 - 🟡 Version mini (0,5 s : secousse + 1 grain) à chaque question ; version titre « Guest Interview » (grand logo + texte TikTok Sans 800) en début de vidéo
+- ✏️ (v3, 26/11, bible Guest Interview) **Logo NOIR** (#141414, plus bleu marine) **sur pastille ronde crème** (#F2E8D5) en haut à droite (la v2 sans pastille reste dispo). Pastille 250 px, marge droite 50, haut 190
+- ✅ (v3, confirmé 26/11) Logo noir sur pastille crème. ✏️ **Pas de logo en permanence en haut à droite** (« je ne le veux pas tout le temps ») : seulement sur le carton titre et l'écran de fin
+- 🟡 (v3) Version **« la salière se redresse »** pour la fin = l'ouverture à l'envers (grains qui remontent, contre-secousse, se remet droite avec un petit rebond, ~1,9 s) : `etatRedresse`, compositions `Logo-noir`, `Logo-noir-mini`, `Logo-noir-redresse`, `Logo-noir-demo`
 - Code : `src/logo/GuestLogo.tsx` ; exports transparents dans `out/logo/` (ProRes 4444 `.mov` pour Premiere, WebM VP9 alpha), `Logo-fixe.png` pour le reste de la vidéo
+
+## 16. Format « Guest Interview » — pilote Pizzeria d'Alexis (26/11/2026)
+> Format à part : **ne change rien aux règles des formats habituels**. Source de vérité = la bible (doc « Guest Interview : la bible du format »).
+- ~~🟡 DA brasserie : crème #F2E8D5~~ (remplacée en V5 par bordeaux/rose, voir plus bas), noir #141414, accent rouge tomate #D9452B (bordeaux #7B1E2B en plan B) ; Cormorant Garamond italique (titres), Montserrat ExtraBold (questions, sous-titres), Courier Prime (ticket de l'addition)
+- 🟡 Questions = **bons de commande** crème (« BON N° 01 / QUESTION 1 ») qui arrivent au centre avec un « ding », puis filent sur un rail à tickets en haut à gauche ; restent pendant toute la réponse
+- 🟡 Questions : **la vraie voix de Harry** quand elle s'entend sur le rush (ici oui, +3 dB) ; texte du ticket raccourci par rapport à la question dite (à valider)
+- ✏️ (V2) Sous-titres : blanc contour noir, ~62 % de la hauteur. **Pas de karaoké** (surligner chaque mot dit = refusé) : comme d'habitude, **un seul mot surligné, le plus important** (pavé crème, texte noir), et pas dans chaque sous-titre. Pas de sous-titres sur les questions (le ticket suffit)
+- ✏️ (V2) **Ticket « L'addition » retiré** (« l'idée est bonne mais j'aime pas »), avec sa couleur et sa mention de note. Fin = grande salière qui se redresse + Harry : « Quelle question tu veux que je pose au prochain restaurant ? » (remplace le teaser « le mois prochain… »)
+- ✅ Hook retenu pour le pilote : **« Le meilleur passage »** (« Alexis, c'est mon prénom… pizzeria d'Alexis ! »)
+- ✅ « chercher loin » confirmé à l'oreille par Harry
+- 🟡 Texte des tickets raccourci par rapport à la question dite : pas de remarque de Harry (gardé)
+- ✅ Musique : **« You Got Jazz »** (Diego Nava, Mixkit) retenue, calée pour que **l'accord final tombe sur l'écran de fin** ; franche à l'ouverture, discrète sous les réponses, quasi coupée au moment sincère (« on met notre cœur »)
+- 🟡 Voix off provisoire = synthèse Windows (« Paul »), à remplacer par Harry
+- ✏️ (V3, 27/11) Ne pas répéter le hook dans le corps : la question/réponse du hook (« d'où vient le nom ») est retirée du corps
+- ✏️ (V3) Retirer les répliques inutiles (« Allez, viens ») et le grain de sel « Joyeux anniversaire en retard »
+- ✏️ (V3) Phrase-concept : **« Une fois par mois, j'interroge un resto »**
+- ✏️ (V3) **Présentation de Harry** après le titre : « Sinon, moi c'est Harry, l'influenceur en carton, et j'interview les restaurants pour connaître leur histoire » sur des plans de lui en train de manger (montrer Harry ou ses amis qui mangent = autorisé dans ce format)
+- ✏️ (V3) Montrer le plat nommé (la Stella = pizza en étoile) ; pas de trait/annotation dessinée (« fait maison » retiré)
+- ✅ (V3) Un ami peut faire un « big up » au patron en fin d'épisode (Gouz : « gros big up à Alexis le patron »)
+- 🟡 (V3) Mot surligné : 2 versions à comparer — pavé crème + texte blanc contour noir / jaune Guest Lunch #F0FF00
+- ✏️ (V4, 27/11) Laisser la VO finir avant de changer de plan (carton titre allongé) ; couper les blancs de fin de phrase dans l'interview
+- ✏️ (V5, 01/12) **Nouvelle DA : fini le crème.** Fonds (cartons titre/fin, tickets, pavés) **bordeaux #5E1A24** ; **rose poudré #E8CFC8** pour la salière et une partie du texte (le reste en blanc)
+- ✏️ (V5) Logo-texte « GUEST INTERVIEW » dans le style du logo Guest Lunch : « GUEST » lettres dessinées en arc (Londrina Solid), « INTERVIEW » capitales hautes et étroites (Six Caps) — approximations Google Fonts, à confirmer
+- ✏️ (V5) Phrase-concept en **DM Serif Display italique**
+- ✅ (V6, 01/12) Mot surligné : **le jaune Guest Lunch #F0FF00** (version pavé blanc abandonnée)
+- ✏️ (V6) « GUEST » comme sur le **tee-shirt Guest Lunch** : lettres hautes et serrées, arc doux, T penché à droite (pas un arc marqué)
+- ✏️ (V6) Lisibilité : le contraste rose/bordeaux est bon (8,6:1), le problème venait des **traits trop fins** → « INTERVIEW » en League Gothic (au lieu de Six Caps), salière plus épaisse, rose éclairci #F3E0DA, tickets avec liseré rose + ombre plus marquée
+- 🟡 (V6) Variante à départager pour le carton titre et l'écran de fin : rose sur bordeaux / **inversé** (bordeaux sur blanc rosé #F7EFEC)
+
+## 17. Série « Meilleur stand du marché de Noël » (format Kebab, déc. 2026) — retours V1 épisode 1 (Trempé)
+- ✏️ (V1, 03/12) **Hook = 100 % bouffe** : pas de plan d'ambiance du marché (enseigne, foule) dans le hook. Les plats déjà testés, au moment le plus gourmand (langue tirée, fromage qui dégouline, pain dans la soupe). Les belles images du marché vont plus loin dans la vidéo.
+- ✏️ (V1→V2) **Carton titre de la série** : en haut **« Meilleur stand 🎄 / du marché de Noël »** (le sapin à côté de « Meilleur stand »), puis le sticker du plat, et **SOUS le sticker : le nom du stand** (script rouge) **puis « Épisode N » (rouge aussi)** (V3). Le nom du stand doit toujours être écrit.
+- ✏️ (V2) Hook de la série : le hot dog (langue tirée) en 1er plan ; prendre les plans « fromage qui dégouline » au moment où ça coule le plus.
+- ✏️ (V2) Aucune image parasite entre un carton et le plan suivant : vérifier image par image l'entrée ET la sortie des cartons.
+- ✏️ (V1) **Ka-ching** : un seul par vidéo, sur le 1er prix, **volume baissé** (0,45 au lieu de 0,9). Pas de ka-ching sur chaque prix quand ils s'enchaînent. *(nuance §13 : là c'était 1 prix isolé)*
+- ✏️ (V1) **Carton résultat** : pas de cloche sur « premier du classement » (garder papier + ding).
+- ✏️ (V1) Un plan prix (panneau) ne doit pas traîner : sur une phrase d'avis (« malgré le prix… »), montrer des plans où on mange / les soupes, pas le panneau.
+- ✏️ (V1) Réactions face cam : prendre le moment de la réaction (« Ahhh » de plaisir), pas le début du rush.
