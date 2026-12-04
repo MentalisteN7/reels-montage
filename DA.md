@@ -292,3 +292,10 @@ Réfs : Mac Ankara (57 s, 48 plans, ~1,2 s/plan) · La Côte de Bœuf (63 s, 41 
 - ✏️ (V1) **Carton résultat** : pas de cloche sur « premier du classement » (garder papier + ding).
 - ✏️ (V1) Un plan prix (panneau) ne doit pas traîner : sur une phrase d'avis (« malgré le prix… »), montrer des plans où on mange / les soupes, pas le panneau.
 - ✏️ (V1) Réactions face cam : prendre le moment de la réaction (« Ahhh » de plaisir), pas le début du rush.
+- ✏️ (ép. 2, V1→V2, 04/12) **Hook d'un épisode** : 1er plan = un bel plan d'ambiance (le grand sapin 203353) demandé par Harry, puis la bouffe ; **on peut réutiliser les plus belles images du hook de l'épisode précédent** (soupe, galette) dans le hook de la série.
+- ✏️ (ép. 2) **Plan = l'action en entier** : un hochement de tête, un geste de la main « c'est bon », un pouce sucé doivent être vus **jusqu'au bout** → ne pas couper la réaction, allonger le plan, quitte à démarrer plus tard dans le rush. Pas de plan où la main bouge sans raison (le retirer et allonger les autres).
+- ✏️ (ép. 2) Sur la phrase qui parle d'un plat (« la sauce… »), montrer la preuve à l'image (sauce autour de la bouche), et sur la présentation d'un plat : Harry qui le présente (langue sortie).
+- ✏️ (ép. 2) **Sticker** : détourage propre, aucun bout de barquette/carton ; partir de l'image où le plat est le plus complet (Harry choisit l'image si besoin). Vérifier les **rushes filmés à l'envers** (les retourner).
+- ✏️ (ép. 2 V3, 04/12) **POV de la série** : « POV: Meilleur stand / du marché de Noël 🎄 » en haut pendant tout le hook, **DA hook d'Harry** (texte noir gras, boîtes blanches arrondies, présent dès la 1re image, sortie en fondu — §14). À mettre dans chaque épisode de la série.
+- ✏️ (ép. 2 V3, rappel §14) **Surnom dès le début de « Moi c'est Harry »**, pas sur le mot « influenceur » (oubli en V2).
+- ✏️ (ép. 2) « Présentation » (« Moi c'est Harry ») : ne pas laisser le plan face cam trop long ; Harry qui montre le plat, puis la fin du plan face cam sous le surnom.
