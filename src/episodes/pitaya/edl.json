@@ -1,0 +1,1181 @@
+{
+ "fps": 30,
+ "duration": 38.23,
+ "audio": [
+  {
+   "src": "vo/pitaya_vo.wav",
+   "in": 1.421,
+   "out": 3.727,
+   "at": 0.0,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/pitaya_vo.wav",
+   "in": 3.932,
+   "out": 5.367,
+   "at": 2.306,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/pitaya_vo.wav",
+   "in": 6.896,
+   "out": 7.437,
+   "at": 3.741,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/pitaya_vo.wav",
+   "in": 7.947,
+   "out": 9.979,
+   "at": 4.282,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/pitaya_vo.wav",
+   "in": 10.05,
+   "out": 11.357,
+   "at": 6.314,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/pitaya_vo.wav",
+   "in": 11.475,
+   "out": 12.073,
+   "at": 7.621,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/pitaya_vo.wav",
+   "in": 12.885,
+   "out": 14.366,
+   "at": 8.219,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/pitaya_vo.wav",
+   "in": 17.9,
+   "out": 18.786,
+   "at": 9.7,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/pitaya_vo.wav",
+   "in": 18.937,
+   "out": 19.52,
+   "at": 10.586,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/pitaya_vo.wav",
+   "in": 21.36,
+   "out": 22.586,
+   "at": 11.169,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/pitaya_vo.wav",
+   "in": 22.692,
+   "out": 23.495,
+   "at": 12.395,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/pitaya_vo.wav",
+   "in": 24.746,
+   "out": 25.498,
+   "at": 13.198,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/pitaya_vo.wav",
+   "in": 26.87,
+   "out": 28.02,
+   "at": 13.95,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/pitaya_vo.wav",
+   "in": 28.099,
+   "out": 28.838,
+   "at": 15.1,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/pitaya_vo.wav",
+   "in": 31.157,
+   "out": 35.359,
+   "at": 15.839,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/pitaya_vo.wav",
+   "in": 36.298,
+   "out": 37.993,
+   "at": 20.041,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/pitaya_vo.wav",
+   "in": 39.071,
+   "out": 40.327,
+   "at": 21.736,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/pitaya_vo.wav",
+   "in": 40.5,
+   "out": 41.621,
+   "at": 22.992,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/pitaya_vo.wav",
+   "in": 41.726,
+   "out": 43.135,
+   "at": 24.113,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/pitaya_vo.wav",
+   "in": 45.667,
+   "out": 46.58,
+   "at": 25.522,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/pitaya_vo.wav",
+   "in": 48.709,
+   "out": 50.14,
+   "at": 26.435,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/pitaya_vo.wav",
+   "in": 53.281,
+   "out": 54.751,
+   "at": 27.866,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/pitaya_vo.wav",
+   "in": 56.431,
+   "out": 58.54,
+   "at": 29.336,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/pitaya_vo.wav",
+   "in": 59.867,
+   "out": 60.743,
+   "at": 31.445,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/pitaya_vo.wav",
+   "in": 60.824,
+   "out": 61.507,
+   "at": 32.321,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/pitaya_vo.wav",
+   "in": 63.219,
+   "out": 65.572,
+   "at": 33.004,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/pitaya_vo.wav",
+   "in": 66.435,
+   "out": 68.304,
+   "at": 35.357,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/pitaya_vo.wav",
+   "in": 68.37,
+   "out": 68.923,
+   "at": 37.226,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/pitaya_vo.wav",
+   "in": 69.449,
+   "out": 69.9,
+   "at": 37.779,
+   "vol": 1.0
+  }
+ ],
+ "video": [
+  {
+   "src": "rushes/pitaya/20261125_192839.mp4",
+   "in": 0.2,
+   "at": 0.0,
+   "dur": 0.8
+  },
+  {
+   "src": "rushes/pitaya/20261125_193102.mp4",
+   "in": 11.6,
+   "at": 0.8,
+   "dur": 0.8
+  },
+  {
+   "src": "rushes/pitaya/20261125_192603.mp4",
+   "in": 0.4,
+   "at": 1.6,
+   "dur": 0.8
+  },
+  {
+   "src": "rushes/pitaya/20261125_192508.mp4",
+   "in": 1.0,
+   "at": 2.4,
+   "dur": 0.8
+  },
+  {
+   "src": "rushes/pitaya/20261125_193927.mp4",
+   "in": 17.4,
+   "at": 3.2,
+   "dur": 0.541
+  },
+  {
+   "src": "rushes/pitaya/20261125_192616.mp4",
+   "in": 0.6,
+   "at": 3.741,
+   "dur": 1.264
+  },
+  {
+   "src": "rushes/pitaya/20261125_194117.mp4",
+   "in": 0.3,
+   "at": 5.005,
+   "dur": 0.62
+  },
+  {
+   "src": "rushes/pitaya/20261125_192642.mp4",
+   "in": 0.4,
+   "at": 5.625,
+   "dur": 1.009
+  },
+  {
+   "src": "rushes/pitaya/20261125_193349.mp4",
+   "in": 0.3,
+   "at": 6.634,
+   "dur": 0.64
+  },
+  {
+   "src": "rushes/pitaya/20261125_193500.mp4",
+   "in": 6.6,
+   "at": 7.274,
+   "dur": 0.945
+  },
+  {
+   "src": "rushes/pitaya/20261125_193321.mp4",
+   "in": 0.4,
+   "at": 8.219,
+   "dur": 1.481
+  },
+  {
+   "src": "rushes/pitaya/20261125_193500.mp4",
+   "in": 15.2,
+   "at": 9.7,
+   "dur": 0.859
+  },
+  {
+   "src": "rushes/pitaya/20261125_193357.mp4",
+   "in": 0.3,
+   "at": 10.559,
+   "dur": 0.61
+  },
+  {
+   "src": "rushes/pitaya/20261125_193500.mp4",
+   "in": 18.0,
+   "at": 11.169,
+   "dur": 2.029
+  },
+  {
+   "src": "rushes/pitaya/20261125_185703.mp4",
+   "in": 0.2,
+   "at": 13.198,
+   "dur": 0.702
+  },
+  {
+   "src": "rushes/pitaya/20261125_185710.mp4",
+   "in": 0.3,
+   "at": 13.9,
+   "dur": 1.16
+  },
+  {
+   "src": "rushes/pitaya/20261125_190605.mp4",
+   "in": 0.8,
+   "at": 15.06,
+   "dur": 0.779
+  },
+  {
+   "src": "rushes/pitaya/20261125_191934.mp4",
+   "in": 0.4,
+   "at": 15.839,
+   "dur": 1.553
+  },
+  {
+   "src": "rushes/pitaya/20261125_192948.mp4",
+   "in": 7.4,
+   "at": 17.392,
+   "dur": 0.64
+  },
+  {
+   "src": "rushes/pitaya/20261125_192318.mp4",
+   "in": 0.6,
+   "at": 18.032,
+   "dur": 0.52
+  },
+  {
+   "src": "rushes/pitaya/20261125_191830.mp4",
+   "in": 0.6,
+   "at": 18.552,
+   "dur": 0.82
+  },
+  {
+   "src": "rushes/pitaya/20261125_190632.mp4",
+   "in": 0.1,
+   "at": 19.372,
+   "dur": 0.881
+  },
+  {
+   "src": "rushes/pitaya/20261125_195442.mp4",
+   "in": 1.2,
+   "at": 20.253,
+   "dur": 1.483
+  },
+  {
+   "src": "rushes/pitaya/20261125_192757.mp4",
+   "in": 0.4,
+   "at": 21.736,
+   "dur": 0.859
+  },
+  {
+   "src": "rushes/pitaya/20261125_193035.mp4",
+   "in": 1.4,
+   "at": 22.595,
+   "dur": 0.887
+  },
+  {
+   "src": "rushes/pitaya/20261125_192523.mp4",
+   "in": 0.4,
+   "at": 23.482,
+   "dur": 0.905
+  },
+  {
+   "src": "rushes/pitaya/20261125_193102.mp4",
+   "in": 7.2,
+   "at": 24.387,
+   "dur": 1.135
+  },
+  {
+   "src": "rushes/pitaya/20261125_193047.mp4",
+   "in": 1.4,
+   "at": 25.522,
+   "dur": 0.913
+  },
+  {
+   "src": "rushes/pitaya/20261125_193409.mp4",
+   "in": 0.4,
+   "at": 26.435,
+   "dur": 1.431
+  },
+  {
+   "src": "rushes/pitaya/20261125_193154.mp4",
+   "in": 9.0,
+   "at": 27.866,
+   "dur": 1.47
+  },
+  {
+   "src": "rushes/pitaya/20261125_193333.mp4",
+   "in": 0.3,
+   "at": 29.336,
+   "dur": 1.299
+  },
+  {
+   "src": "rushes/pitaya/20261125_194012.mp4",
+   "in": 1.0,
+   "at": 30.635,
+   "dur": 0.81
+  },
+  {
+   "src": "rushes/pitaya/20261125_193927.mp4",
+   "in": 6.4,
+   "at": 31.445,
+   "dur": 1.559
+  },
+  {
+   "src": "rushes/pitaya/20261125_193338.mp4",
+   "in": 0.4,
+   "at": 33.004,
+   "dur": 1.311
+  },
+  {
+   "src": "rushes/pitaya/20261125_193814.mp4",
+   "in": 1.0,
+   "at": 34.315,
+   "dur": 1.042
+  },
+  {
+   "src": "rushes/pitaya/20261125_192539.mp4",
+   "in": 0.4,
+   "at": 35.357,
+   "dur": 0.855
+  },
+  {
+   "src": "rushes/pitaya/20261125_192948.mp4",
+   "in": 3.6,
+   "at": 36.212,
+   "dur": 1.567
+  },
+  {
+   "src": "rushes/pitaya/20261125_192839.mp4",
+   "in": 1.6,
+   "at": 37.779,
+   "dur": 0.451
+  }
+ ],
+ "subs": [
+  {
+   "words": [
+    "Ce",
+    "restaurant"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "at": 0.0,
+   "end": 0.559
+  },
+  {
+   "words": [
+    "a",
+    "sorti"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 0.559,
+   "end": 1.019
+  },
+  {
+   "words": [
+    "2",
+    "nouveaux",
+    "plats"
+   ],
+   "hl": [
+    0,
+    1,
+    2
+   ],
+   "emoji": "",
+   "at": 1.019,
+   "end": 1.619
+  },
+  {
+   "words": [
+    "bien",
+    "gourmands"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "🤤",
+   "at": 1.619,
+   "end": 2.414
+  },
+  {
+   "words": [
+    "je",
+    "suis",
+    "direct"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 2.414,
+   "end": 3.054
+  },
+  {
+   "words": [
+    "parti",
+    "les",
+    "tester"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 3.054,
+   "end": 3.741
+  },
+  {
+   "words": [
+    "Avant",
+    "ça"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 3.741,
+   "end": 4.315
+  },
+  {
+   "words": [
+    "on",
+    "démarre"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "at": 4.315,
+   "end": 4.735
+  },
+  {
+   "words": [
+    "par",
+    "se",
+    "réchauffer"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 4.735,
+   "end": 5.375
+  },
+  {
+   "words": [
+    "avec",
+    "une",
+    "soupe",
+    "miso"
+   ],
+   "hl": [
+    2,
+    3
+   ],
+   "emoji": "",
+   "at": 5.375,
+   "end": 6.314
+  },
+  {
+   "words": [
+    "et",
+    "des",
+    "ailes"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 6.314,
+   "end": 6.824
+  },
+  {
+   "words": [
+    "de",
+    "poulet"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "at": 6.824,
+   "end": 7.324
+  },
+  {
+   "words": [
+    "sauce",
+    "BBQ"
+   ],
+   "hl": [
+    0,
+    1
+   ],
+   "emoji": "",
+   "at": 7.324,
+   "end": 8.219
+  },
+  {
+   "words": [
+    "Le",
+    "but",
+    "du",
+    "jeu"
+   ],
+   "hl": [
+    1,
+    2,
+    3
+   ],
+   "emoji": "",
+   "at": 8.219,
+   "end": 8.914
+  },
+  {
+   "words": [
+    "avec",
+    "les",
+    "ailes"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 8.914,
+   "end": 9.7
+  },
+  {
+   "words": [
+    "c'est",
+    "de",
+    "les",
+    "ressortir"
+   ],
+   "hl": [
+    3
+   ],
+   "emoji": "",
+   "at": 9.7,
+   "end": 10.609
+  },
+  {
+   "words": [
+    "toutes",
+    "propres"
+   ],
+   "hl": [
+    0,
+    1
+   ],
+   "emoji": "",
+   "at": 10.609,
+   "end": 11.169
+  },
+  {
+   "words": [
+    "Ce",
+    "sera",
+    "un"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 11.169,
+   "end": 11.869
+  },
+  {
+   "words": [
+    "9",
+    "sur",
+    "10"
+   ],
+   "hl": [
+    0,
+    1,
+    2
+   ],
+   "emoji": "",
+   "at": 11.869,
+   "end": 12.395
+  },
+  {
+   "words": [
+    "pour",
+    "la",
+    "performance"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 12.395,
+   "end": 13.198
+  },
+  {
+   "words": [
+    "Pour",
+    "l'anecdote"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 13.198,
+   "end": 13.95
+  },
+  {
+   "words": [
+    "j'allais",
+    "tout",
+    "le",
+    "temps"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 13.95,
+   "end": 14.6
+  },
+  {
+   "words": [
+    "à",
+    "Pitaya"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "at": 14.6,
+   "end": 15.1
+  },
+  {
+   "words": [
+    "quand",
+    "j'étais",
+    "étudiant"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 15.1,
+   "end": 15.839
+  },
+  {
+   "words": [
+    "Donc",
+    "aujourd'hui"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "at": 15.839,
+   "end": 16.862
+  },
+  {
+   "words": [
+    "je",
+    "suis",
+    "super",
+    "content"
+   ],
+   "hl": [
+    2,
+    3
+   ],
+   "emoji": "",
+   "at": 16.862,
+   "end": 17.655
+  },
+  {
+   "words": [
+    "qu'ils",
+    "m'aient",
+    "invité"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 17.655,
+   "end": 18.262
+  },
+  {
+   "words": [
+    "à",
+    "venir",
+    "goûter"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 18.262,
+   "end": 18.942
+  },
+  {
+   "words": [
+    "leurs",
+    "2",
+    "nouvelles",
+    "recettes"
+   ],
+   "hl": [
+    1,
+    2,
+    3
+   ],
+   "emoji": "",
+   "at": 18.942,
+   "end": 20.041
+  },
+  {
+   "words": [
+    "en",
+    "édition",
+    "limitée"
+   ],
+   "hl": [
+    1,
+    2
+   ],
+   "emoji": "",
+   "at": 20.041,
+   "end": 21.363
+  },
+  {
+   "words": [
+    "en",
+    "plus"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 21.363,
+   "end": 21.736
+  },
+  {
+   "words": [
+    "On",
+    "a",
+    "un"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 21.736,
+   "end": 22.345
+  },
+  {
+   "words": [
+    "Topokkis",
+    "cheesy"
+   ],
+   "hl": [
+    0,
+    1
+   ],
+   "emoji": "",
+   "at": 22.345,
+   "end": 23.092
+  },
+  {
+   "words": [
+    "ce",
+    "sont",
+    "des",
+    "bâtonnets"
+   ],
+   "hl": [
+    3
+   ],
+   "emoji": "",
+   "at": 23.092,
+   "end": 23.852
+  },
+  {
+   "words": [
+    "de",
+    "riz"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "at": 23.852,
+   "end": 24.147
+  },
+  {
+   "words": [
+    "très",
+    "souples"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "at": 24.172,
+   "end": 24.727
+  },
+  {
+   "words": [
+    "et",
+    "élastiques"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "at": 24.727,
+   "end": 25.522
+  },
+  {
+   "words": [
+    "J'adore"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 25.522,
+   "end": 25.855
+  },
+  {
+   "words": [
+    "la",
+    "texture"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "at": 25.855,
+   "end": 26.435
+  },
+  {
+   "words": [
+    "la",
+    "sauce",
+    "est"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "at": 26.435,
+   "end": 27.106
+  },
+  {
+   "words": [
+    "légèrement",
+    "sucrée"
+   ],
+   "hl": [
+    0,
+    1
+   ],
+   "emoji": "",
+   "at": 27.106,
+   "end": 27.866
+  },
+  {
+   "words": [
+    "Franchement"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 27.866,
+   "end": 28.405
+  },
+  {
+   "words": [
+    "on",
+    "ne",
+    "mange",
+    "pas"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 28.405,
+   "end": 28.925
+  },
+  {
+   "words": [
+    "ça",
+    "partout"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "at": 28.925,
+   "end": 29.336
+  },
+  {
+   "words": [
+    "Mais",
+    "mon",
+    "préféré"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 29.336,
+   "end": 30.145
+  },
+  {
+   "words": [
+    "est",
+    "celui"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 30.145,
+   "end": 30.485
+  },
+  {
+   "words": [
+    "au",
+    "curry",
+    "massaman"
+   ],
+   "hl": [
+    1,
+    2
+   ],
+   "emoji": "",
+   "at": 30.485,
+   "end": 31.445
+  },
+  {
+   "words": [
+    "J'ai",
+    "trouvé",
+    "des",
+    "saveurs"
+   ],
+   "hl": [
+    3
+   ],
+   "emoji": "",
+   "at": 31.445,
+   "end": 32.321
+  },
+  {
+   "words": [
+    "plus",
+    "délicates"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "at": 32.321,
+   "end": 33.004
+  },
+  {
+   "words": [
+    "La",
+    "recette"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 33.004,
+   "end": 33.545
+  },
+  {
+   "words": [
+    "semble",
+    "revisitée"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "at": 33.545,
+   "end": 34.365
+  },
+  {
+   "words": [
+    "mais",
+    "ça",
+    "fait"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 34.365,
+   "end": 34.905
+  },
+  {
+   "words": [
+    "le",
+    "taf"
+   ],
+   "hl": [
+    0,
+    1
+   ],
+   "emoji": "",
+   "at": 34.905,
+   "end": 35.357
+  },
+  {
+   "words": [
+    "Petite",
+    "mention"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "at": 35.357,
+   "end": 35.922
+  },
+  {
+   "words": [
+    "pour",
+    "la",
+    "boisson"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 35.922,
+   "end": 36.552
+  },
+  {
+   "words": [
+    "goyave"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "",
+   "at": 36.552,
+   "end": 36.842
+  },
+  {
+   "words": [
+    "qui",
+    "était",
+    "très",
+    "chouette"
+   ],
+   "hl": [
+    2,
+    3
+   ],
+   "emoji": "",
+   "at": 36.872,
+   "end": 37.779
+  },
+  {
+   "words": [
+    "À",
+    "bientôt"
+   ],
+   "hl": [
+    0,
+    1
+   ],
+   "emoji": "",
+   "at": 37.779,
+   "end": 38.23
+  }
+ ],
+ "overlays": [
+  {
+   "type": "title",
+   "at": 14.71,
+   "dur": 1.3
+  }
+ ],
+ "sfx": [
+  {
+   "src": "sfx/pop_harry.wav",
+   "at": 14.71,
+   "vol": 2.0
+  }
+ ],
+ "mix": "mix/pitaya.wav"
+}

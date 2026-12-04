@@ -4,8 +4,12 @@ import {Marcello, MARCELLO_FRAMES} from './episodes/marcello/Marcello';
 import {Aligofest, ALIGOFEST_FRAMES} from './episodes/aligofest/Aligofest';
 import {Halloween, HALLOWEEN_FRAMES} from './episodes/halloween/Halloween';
 import {NoelTrempe, NOEL_TREMPE_FRAMES} from './episodes/noel_trempe/NoelTrempe';
-import {LogoAnim, LogoMini, LogoFixe, LogoTitre, LogoApercu, RYTHMES, TENUE, MINI_FRAMES, TITRE_FRAMES, APERCU_FRAMES} from './logo/GuestLogo';
-import {Annonce10k, ANNONCE10K_A_FRAMES, ANNONCE10K_B_FRAMES} from './episodes/10k/Annonce10k';
+import {NoelPapinette, NOEL_PAPINETTE_FRAMES} from './episodes/noel_papinette/NoelPapinette';
+import {Pitaya, PITAYA_FRAMES} from './episodes/pitaya/Pitaya';
+import {SousTitres, framesOf, EDLS} from './episodes/soustitres/SousTitres';
+import {LogoNoir, LogoNoirMini, LogoNoirRedresse, LogoNoirDemo, DEMO_NOIR_FRAMES, REDRESSE_FRAMES, LogoAnim, LogoMini, LogoFixe, LogoTitre, LogoApercu, RYTHMES, TENUE, MINI_FRAMES, TITRE_FRAMES, APERCU_FRAMES} from './logo/GuestLogo';
+import {Alexis, framesOf as alexisFrames} from './episodes/alexis/Alexis';
+import {Annonce10k,ANNONCE10K_A_FRAMES, ANNONCE10K_B_FRAMES} from './episodes/10k/Annonce10k';
 
 const Test: React.FC = () => {
   const f = useCurrentFrame();
@@ -25,9 +29,13 @@ export const Root: React.FC = () => (
     <Composition id="Aligofest" component={Aligofest} durationInFrames={ALIGOFEST_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Halloween" component={Halloween} durationInFrames={HALLOWEEN_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="NoelTrempe" component={NoelTrempe} durationInFrames={NOEL_TREMPE_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="NoelPapinette" component={NoelPapinette} durationInFrames={NOEL_PAPINETTE_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="Pitaya" component={Pitaya} durationInFrames={PITAYA_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Annonce10kA" component={Annonce10k} defaultProps={{v: 'A' as const}} durationInFrames={ANNONCE10K_A_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Annonce10kA-transp" component={Annonce10k} defaultProps={{v: 'A' as const, look: 'transp' as const}} durationInFrames={ANNONCE10K_A_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Annonce10kB" component={Annonce10k} defaultProps={{v: 'B' as const}} durationInFrames={ANNONCE10K_B_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="AlexisB-jaune" component={Alexis} defaultProps={{v: 'B', accent: 'tomate' as const, hlStyle: 'jaune' as const}} durationInFrames={alexisFrames('B')} fps={30} width={1080} height={1920} />
+    <Composition id="AlexisB-jaune-inverse" component={Alexis} defaultProps={{v: 'B', accent: 'tomate' as const, hlStyle: 'jaune' as const, carton: 'inverse' as const}} durationInFrames={alexisFrames('B')} fps={30} width={1080} height={1920} />
     {(['douce', 'punchy'] as const).map((r) => (
       <React.Fragment key={r}>
         <Composition id={`Logo-${r}`} component={LogoAnim} defaultProps={{rythme: r}} durationInFrames={RYTHMES[r].duree + TENUE} fps={30} width={1080} height={1920} />
@@ -36,6 +44,14 @@ export const Root: React.FC = () => (
     ))}
     <Composition id="Logo-mini" component={LogoMini} durationInFrames={MINI_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Logo-fixe" component={LogoFixe} durationInFrames={1} fps={30} width={1080} height={1920} />
+    <Composition id="Logo-noir" component={LogoNoir} durationInFrames={RYTHMES.douce.duree + TENUE} fps={30} width={1080} height={1920} />
+    <Composition id="Logo-noir-mini" component={LogoNoirMini} durationInFrames={MINI_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="Logo-noir-redresse" component={LogoNoirRedresse} durationInFrames={REDRESSE_FRAMES + TENUE} fps={30} width={1080} height={1920} />
+    <Composition id="Logo-noir-demo" component={LogoNoirDemo} durationInFrames={DEMO_NOIR_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Logo-apercu" component={LogoApercu} durationInFrames={APERCU_FRAMES} fps={30} width={1080} height={1920} />
+    {Object.keys(EDLS).map((ep) => (
+      <Composition key={ep} id={`ST-${ep}`} component={SousTitres} defaultProps={{ep}} durationInFrames={framesOf(ep)}
+        fps={EDLS[ep].fps} width={1080} height={1920} />
+    ))}
   </>
 );
