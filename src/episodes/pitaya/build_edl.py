@@ -251,8 +251,9 @@ vo(59.92, 61.74, "J'ai trouvé des *saveurs* | plus *délicates*", shots=[(0, '1
 vo(63.34, 65.94, "La recette | semble *revisitée* | mais ça fait | *le taf*", shots=[(0, '193338', 0.4), ('mais', '193814', 1.0), ('taf', '193804', 0.6)])
 
 # 7. BOISSON GOYAVE + SORTIE
-vo(66.6, 69.06, "Petite *mention* | pour la *boisson* | *goyave* | qui était *très chouette*", shots=[(0, '192539', 0.4), ('boisson', '192948', 3.6)])
-vo(69.52, 69.82, "*À bientôt*", shots=[(0, '192839', 1.6)])
+vo(66.6, 69.06, "Petite *mention* | pour la *boisson* | *goyave* | qui était *très chouette*", shots=[(0, '192539', 0.4), ('boisson', '192948', 6.0)])
+_v = video[-1]   # V2 (Harry) : plus le plan avec les 2 bols à la fin -> le plan canette continue jusqu'au sourire
+vo(69.52, 69.82, "*À bientôt*", shots=[(0, '192948', round(_v['in'] + _v['dur'], 3))])
 
 # carton titre (posé après coup pour être au-dessus des plans)
 overlays.append({'type': 'title', 'at': round(t_title, 3), 'dur': 1.3})
