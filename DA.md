@@ -299,3 +299,10 @@ Réfs : Mac Ankara (57 s, 48 plans, ~1,2 s/plan) · La Côte de Bœuf (63 s, 41 
 - ✏️ (ép. 2 V3, 04/12) **POV de la série** : « POV: Meilleur stand / du marché de Noël 🎄 » en haut pendant tout le hook, **DA hook d'Harry** (texte noir gras, boîtes blanches arrondies, présent dès la 1re image, sortie en fondu — §14). À mettre dans chaque épisode de la série.
 - ✏️ (ép. 2 V3, rappel §14) **Surnom dès le début de « Moi c'est Harry »**, pas sur le mot « influenceur » (oubli en V2).
 - ✏️ (ép. 2) « Présentation » (« Moi c'est Harry ») : ne pas laisser le plan face cam trop long ; Harry qui montre le plat, puis la fin du plan face cam sous le surnom.
+
+## 18. Test solo resto « Pitaya » (topokkis, déc. 2026)
+- ✏️ (V1→V2, 06/12) Ne pas finir sur un plan « les 2 plats tenus face cam » : la fin peut rester sur le dernier sujet (gorgée de goyave → rire sur « À bientôt »).
+- ✏️ (V2→V3, 08/12, demande transmise par Harry) **Ordre d'un test de resto partenaire : les plats mis en avant D'ABORD** (accroche → anecdote/invitation → plats), les à-côtés (ailes, boisson) après, présentés comme « en dessert ». Pas de séquence sur l’entrée (soupe/bouillon) quand elle n’est pas demandée : **aucun plan où on voit la soupe** dans le hook.
+- ✏️ (V3) Dans le hook, sur « 2 nouveaux plats », un plan où l'on ne voit **que les 2 plats** (rien d'autre sur la table).
+- ✏️ (V3) **Pas de carton titre sur fond papier froissé** dans cette vidéo (retiré à la demande d'Harry). *(À confirmer pour les prochains tests solo : à garder ou non ?)*
+- ✏️ (V3) Quand on réagence : plans d'une phrase de VO inchangée = **gardés tels quels**, on ne remonte que là où la VO change.

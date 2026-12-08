@@ -136,8 +136,8 @@ def nickname(at, lines, until=None):
     a_in, a_out = NICK_ANIMS[k % len(NICK_ANIMS)]
     overlays.append({'type': 'nickname', 'at': round(at, 3), 'dur': round(min(NICK_DUR, (until or 1e9) - at), 3), 'lines': lines, 'in': a_in, 'out': a_out})
 
-VO2 = None
-VO2_WORDS = []
+VO2 = 'vo/pitaya_vo2.wav'
+VO2_WORDS = words_of('vo2')
 
 def vo(t0, t1, spec, shots=None, src=None):
     """Une phrase de VO (prise [t0, t1]), silences internes coupés, enchaînée sans blanc. Retourne (début, fin, mots datés)."""
@@ -217,47 +217,41 @@ def count(t, n, after=1.6):
 # Bols : rouge + fromage = Topokkis CHEESY (192757, 193035, 193047, 193102, 193409, 193419) ;
 #        clair + cacahuètes/carottes = CURRY MASSAMAN (192508, 193333, 193338, 193814, 194012, 193927 Harry).
 
-# 1. HOOK — visage + 2 plats, fromage qui file, table, ailes, grosse bouchée
+# 1. HOOK — visage + 2 plats, fromage qui file, LES 2 PLATS SEULS (V3 : 193752, plus de soupes), bol, grosse bouchée
 vo(1.2, 5.36, "Ce *restaurant* | a sorti | *2 nouveaux plats* | bien *gourmands* {🤤} | je suis *direct* | parti les *tester*",
-   shots=[(0, '192839', 0.2), (0.8, '193102', 11.6), (0.8, '192603', 0.4), (0.8, '192508', 1.0), (0.8, '193927', 17.4), (0.9, '193102', 14.3)])
+   shots=[(0, '192839', 0.2), (0.8, '193102', 11.6), (0.8, '193752', 0.0), (0.8, '192508', 1.0), (0.8, '193927', 17.4), (0.9, '193102', 14.3)])
 
-# 2. SOUPE MISO + AILES
-vo(7.06, 12.16, "Avant ça | on *démarre* | par se *réchauffer* | avec une *soupe miso* | et des *ailes* | de *poulet* | *sauce BBQ*",
-   shots=[(0, '192616', 0.6), ('rechauf', '194117', 0.3), ('soupe', '192642', 0.4), ('ailes', '193349', 0.3), ('sauce', '193500', 6.6)])
-vo(13.0, 14.32, "Le *but du jeu* | avec les *ailes*", shots=[(0, '193321', 0.4), ('ailes', '193500', 9.2)])
-vo(17.9, 19.44, "c'est de les *ressortir* | *toutes propres*", shots=[(0, '193500', 15.2), ('toutes', '193357', 0.3)])
-vo(21.36, 23.48, "Ce sera un | *9 sur 10* | pour la *performance*", shots=[(0, '193500', 18.0)])
-
-# 3. PITAYA — carton titre sur le mot « Pitaya »
-s0, s1, tm = vo(24.78, 28.88, "Pour l'*anecdote* | j'allais tout le temps | à *Pitaya* | quand j'étais *étudiant*",
+# 2. PITAYA (V3 : carton titre « papier froissé » retiré)
+vo(24.78, 28.88, "Pour l'*anecdote* | j'allais tout le temps | à *Pitaya* | quand j'étais *étudiant*",
    shots=[(0, '185703', 0.2), ('allais', '185710', 0.3), ('pitaya', '185710', 2.4), ('quand', '190605', 0.8)])
-t_title = word_at(tm, 'pitaya') - 0.05
 
-# 4. L'INVITATION — 2 nouvelles recettes en édition limitée
+# 3. L'INVITATION — 2 nouvelles recettes en édition limitée
 vo(31.04, 38.32, "Donc *aujourd'hui* | je suis *super content* | qu'ils m'aient *invité* | à venir *goûter* | leurs *2 nouvelles recettes* | en *édition limitée* | en plus",
    shots=[(0, '191934', 0.4), ('content', '192948', 7.4), ('invite', '192318', 0.6), ('gouter', '191830', 0.6),
           ('nouvelles', '190632', 0.1), ('edition', '195442', 1.2), ('plus', '195456', 2.6)])
 
-# 5. TOPOKKIS CHEESY
+# 4. TOPOKKIS CHEESY
 vo(39.16, 43.12, "On a un | *Topokkis cheesy* | ce sont des *bâtonnets* | de *riz* | très *souples* | et *élastiques*",
    shots=[(0, '192757', 0.4), ('cheesy', '193035', 1.4), ('batonnets', '192523', 0.4), ('souple', '193102', 7.2)])
 vo(45.74, 46.6, "J'adore | la *texture*", shots=[(0, '193047', 1.4)])
 vo(48.6, 50.3, "la *sauce* est | *légèrement sucrée*", shots=[(0, '193409', 0.4), ('sucree', '193102', 12.2)])   # V1 relecteur : 1re « la sauce est » (46,7) = prise abandonnée
 vo(53.38, 54.8, "Franchement | on ne mange pas | ça *partout*", shots=[(0, '193154', 9.0), ('partout', '193419', 2.6)])
 
-# 6. CURRY MASSAMAN (le préféré)
+# 5. CURRY MASSAMAN (le préféré)
 vo(56.24, 58.48, "Mais mon *préféré* | est celui | au *curry massaman*", shots=[(0, '193333', 0.3), ('curry', '194012', 1.0)])
 vo(59.92, 61.74, "J'ai trouvé des *saveurs* | plus *délicates*", shots=[(0, '193927', 6.4)])
 vo(63.34, 65.94, "La recette | semble *revisitée* | mais ça fait | *le taf*", shots=[(0, '193338', 0.4), ('mais', '193814', 1.0), ('taf', '193804', 0.6)])
+
+# 6. EN DESSERT : AILES SAUCE BBQ — nouvelle VO Audio 2_5 (V3) ; prises retenues = les dernières :
+#    « En dessert » 3,4 s (1re à 1,4) ; « j'ai pris… BBQ » 5,7 s ; « c'était bon mais beaucoup de sauce » 11,2 s (1re « c'était bon » 9,5)
+vo(3.39, 3.94, "*En dessert*", shots=[(0, '193349', 0.3)], src=VO2)
+vo(5.65, 8.08, "j'ai pris des *ailes* | de *poulet* | *sauce BBQ*", shots=[(0, '193500', 4.2), ('sauce', '193357', 0.3)], src=VO2)
+vo(11.17, 12.48, "C'était *bon* | mais *beaucoup* | de *sauce*", shots=[(0, '193500', 8.4)], src=VO2)
 
 # 7. BOISSON GOYAVE + SORTIE
 vo(66.6, 69.06, "Petite *mention* | pour la *boisson* | *goyave* | qui était *très chouette*", shots=[(0, '192539', 0.4), ('boisson', '192948', 6.0)])
 _v = video[-1]   # V2 (Harry) : plus le plan avec les 2 bols à la fin -> le plan canette continue jusqu'au sourire
 vo(69.52, 69.82, "*À bientôt*", shots=[(0, '192948', round(_v['in'] + _v['dur'], 3))])
-
-# carton titre (posé après coup pour être au-dessus des plans)
-overlays.append({'type': 'title', 'at': round(t_title, 3), 'dur': 1.3})
-sfx.append({'src': POP, 'at': round(t_title, 3), 'vol': 2.0})
 
 # ------------------------------------------------------------------ contrôles
 MIN_SUB = 0.32
@@ -290,7 +284,7 @@ edl = {'fps': FPS, 'duration': round(T, 3), 'audio': audio + BEDS, 'video': vide
 from mixdown import mixdown
 SRC = r'D:\Harrison\Influencer\Guest-Lunch\pitaya'
 _VD = os.path.join(SRC, '01 PROJET', 'Adobe Premiere Pro Captured and Generated', 'pitaya')
-ORIG = {VO: os.path.join(_VD, 'Audio 2_3.wav')}
+ORIG = {VO: os.path.join(_VD, 'Audio 2_3.wav'), VO2: os.path.join(_VD, 'Audio 2_5.wav')}
 def resolve(src):
     if src in ORIG: return ORIG[src]
     o = os.path.join(SRC, '02 RUSHES', os.path.basename(src))     # rush original (pas le proxy)
