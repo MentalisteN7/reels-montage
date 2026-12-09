@@ -245,8 +245,8 @@ vo(63.34, 65.94, "La recette | semble *revisitée* | mais ça fait | *le taf*", 
 # 6. EN DESSERT : AILES SAUCE BBQ — nouvelle VO Audio 2_5 (V3) ; prises retenues = les dernières :
 #    « En dessert » 3,4 s (1re à 1,4) ; « j'ai pris… BBQ » 5,7 s ; « c'était bon mais beaucoup de sauce » 11,2 s (1re « c'était bon » 9,5)
 vo(3.39, 3.94, "*En dessert*", shots=[(0, '193349', 0.3)], src=VO2)
-vo(5.65, 8.08, "j'ai pris des *ailes* | de *poulet* | *sauce BBQ*", shots=[(0, '193500', 4.2), ('sauce', '193357', 0.3)], src=VO2)
-vo(11.17, 12.48, "C'était *bon* | mais *beaucoup* | de *sauce*", shots=[(0, '193500', 8.4)], src=VO2)
+vo(5.65, 8.08, "j'ai pris des *ailes* | de *poulet* | *sauce BBQ*", shots=[(0, '193500', 8.0), ('sauce', '193357', 0.3)], src=VO2)   # V4 : plus le plan où Harry parle (4,2) -> la bouchée
+vo(11.17, 12.48, "C'était *bon* | mais *beaucoup* | de *sauce*", shots=[(0, '193500', 10.2), ('beaucoup', '193500', 17.4)], src=VO2)   # V4 : suce l'aile, puis la ressort vide
 
 # 7. BOISSON GOYAVE + SORTIE
 vo(66.6, 69.06, "Petite *mention* | pour la *boisson* | *goyave* | qui était *très chouette*", shots=[(0, '192539', 0.4), ('boisson', '192948', 6.0)])

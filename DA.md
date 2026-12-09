@@ -306,3 +306,4 @@ Réfs : Mac Ankara (57 s, 48 plans, ~1,2 s/plan) · La Côte de Bœuf (63 s, 41 
 - ✏️ (V3) Dans le hook, sur « 2 nouveaux plats », un plan où l'on ne voit **que les 2 plats** (rien d'autre sur la table).
 - ✏️ (V3) **Pas de carton titre sur fond papier froissé** dans cette vidéo (retiré à la demande d'Harry). *(À confirmer pour les prochains tests solo : à garder ou non ?)*
 - ✏️ (V3) Quand on réagence : plans d'une phrase de VO inchangée = **gardés tels quels**, on ne remonte que là où la VO change.
+- ✏️ (V3→V4, 09/12) **Pas de plan où Harry parle face cam sans raison sous une VO** (« on me voit parler ») : sur une phrase sur un plat, montrer l’action (bouchée, aile sucée, os ressorti propre).
