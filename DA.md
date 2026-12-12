@@ -307,3 +307,40 @@ Réfs : Mac Ankara (57 s, 48 plans, ~1,2 s/plan) · La Côte de Bœuf (63 s, 41 
 - ✏️ (V3) **Pas de carton titre sur fond papier froissé** dans cette vidéo (retiré à la demande d'Harry). *(À confirmer pour les prochains tests solo : à garder ou non ?)*
 - ✏️ (V3) Quand on réagence : plans d'une phrase de VO inchangée = **gardés tels quels**, on ne remonte que là où la VO change.
 - ✏️ (V3→V4, 09/12) **Pas de plan où Harry parle face cam sans raison sous une VO** (« on me voit parler ») : sur une phrase sur un plat, montrer l’action (bouchée, aile sucée, os ressorti propre).
+
+## 19. Recap « Soirée 10K » (déc. 2026) — 1er recap d'événement, sans voix off, musique forte
+- ✅ (11/12) Accroche texte : **« Soirée d'un influenceur toulousain »**. Chiffre de participants : **60 personnes**.
+- ✅ **Ne nommer personne** à l'écran (ni invités, ni gagnants). Pas de « gagnant principal ».
+- ✏️ **Pas de format suspense « qui va gagner ? »** : « tout le monde s'en fout de qui va gagner ». Le tirage = de l'énergie (cris, rires, câlin), pas un enjeu.
+- ✅ Les invités ne savent pas qui gagne, mais **les réactions** comptent : rire de la gagnante (PXL_…213220551), câlin (PXL_…212235844), foule (PXL_…213313755).
+- ✅ La pancarte bois « 10000 » est un **trophée** offert à Harry ; le gâteau « 10K » aussi est un cadeau reçu.
+- ✏️ Imprimante photobooth : utiliser **le tout début de la sortie, quand seul « Guest night 10K » est visible** (avant les têtes).
+- ✅ Plan 20261210_211612 (selfie allongés) : **démarrer au milieu du mouvement, couper avant le gros mouvement suivant** (≈ 0,25 → 3,5 s).
+- ✅ Format « notes de la soirée » (ouverture « 666 », lu « six six six ») = **pour une prochaine vidéo**, pas pour ce recap.
+- ✅ Les 2 vidéos Pixel à l'envers sont utilisables, retournées.
+- ✏️ (11/12, 2e retour) **Musiques refusées** : « Tu danses pas tu bois pas » (La Traine, Meryl, Wiils) et « Flower In A Hurricane » (Justice…).
+- ✅ **Idée d'Harry pour une 2e version : hook en mots-chocs calés sur la musique** (« Repas à 10 € + 10 cadeaux à gagner + 60 participants + photobooth + DJ »), puis récap de la soirée.
+- ✏️ L'effet **« pellicule photobooth »** (arrêt sur image → photo à cadre blanc) va **dans le corps** de la vidéo, **pas dans le hook**.
+- ✅ Format **« heure par heure »** (horloge tirée de l'heure des fichiers, backstage → fête) = **pour une future vidéo**.
+- ✏️ (11/12, retours V1) **Titres : plus de zoom / dézoom à l'apparition** (« c'est lourd »). Varier : certains **sans animation** (la ligne apparaît d'un coup sur le temps), d'autres avec une animation douce (montée derrière un cache, glissé, lettres qui se resserrent, flou → net).
+- ✅ **L'effet photo (arrêt sur image → photo cadre blanc « Guest night 10K ») : « génial »**. À réutiliser.
+- ✅ **Finir sur Harry avec le trophée 10K** (PXL_…211503663, fin du rush, face caméra).
+- ✅ **Les flashs/animations entre les rushes de la rafale : « top »**.
+- ✏️ **Pas d'horaires à l'écran** (18h25, 20h14, 00h13…). **Pas de salle vide** au début ni à la fin (l'avant/après vide → plein est abandonné).
+- ✏️ Cadeaux : préférer le rush des **sacs sous le grand sapin illuminé** (20261210_183005) au petit sapin intérieur (184216).
+- ✏️ Textes : **un par un, pas d'accumulation** (sauf le hook mots-chocs de la vidéo 2, qui est son idée).
+- ✏️ Vidéo 2 : **pas de bruits d'apparition** des textes (pop, caisse enregistreuse) = hors sujet.
+- ✏️ (12/12) **Pas de bruitages** (déclencheur photo, whoosh) : « j’aime pas la plupart » → tous retirés. Garder seulement musique + son direct très bas.
+- ✏️ Vidéo 3 POV : **rejetée** (« j'aime pas du tout ») → remplacée par la DA du template CapCut **« Event highlight »** : intro 3 bandes horizontales + titre jaune gras / signature manuscrite, transitions lumière orange (pellicule brûlée), zoom flou, carte 3D, plans plus longs, image chaude.
+- ✅ Musiques à tester : **Come On Eileen** (Dexys Midnight Runners) et **Love Is All** (Roger Glover, Butterfly Ball — à confirmer que c'est bien celle-là).
+- ✏️ (12/12, retours V2) **On garde 2 vidéos, toutes les deux postées → elles doivent être différentes** : vidéo 1 « rafale » (précise) et vidéo « Event highlight » (belles animations). La vidéo « mots-chocs » est abandonnée (son hook du mec qui encaisse : « nul »).
+- ✏️ **Cadence Guest Lunch classique** : les plans étaient trop longs. Viser ~1 s/plan dans le corps, rien de plus de 2 temps sauf la fin.
+- ✏️ Titre « Soirée d'un influenceur toulousain » : **une animation, mais le titre apparaît d'un coup en entier** (pas ligne par ligne).
+- ✅ Infos à afficher **une par une, chacune sur son plan** (jamais empilées sur la même image) : 60 personnes · 2 DJ · 1 photobooth · + de 10 cadeaux à gagner · « Des rires et des rencontres » · fin « À quand la prochaine ? ».
+- ✅ Montrer la **bande photobooth qui sort de l'imprimante** (20261210_203424) — bien en fin de hook ; et la **carte bordeaux « Repas offert »** (backstage 20261210_175059, à la sortie de la plastifieuse).
+- ✏️ Plan de la serveuse qui sert (195655) : très court. Remise de lot de loin (PXL_…355859) : « aucun intérêt ».
+- ✏️ (12/12, V3) **Invitation « Repas offert » : utiliser le selfie d'Harry avec la carte (backstage 20261210_175305, ~1,4–3 s)**, pas la plastifieuse (175059 : « nul »). Plan PXL_…617928 (invitée qui rit) : « nul ».
+- ✅ **Fou rire d'Harry en coupant le gâteau (20261210_221604 ~8,4 s) : « top »** → dans la vidéo 1.
+- ✏️ Hook : écrire **« toulousaign »** (orthographe voulue par Harry).
+- ✅ Vidéo 1 (rafale, Come On Eileen) **validée le 12/12**. ✏️ Love Is All refusée pour la vidéo 2 : « trop orientée amour, gnangnan » → même style (pop-rock 70s festive) mais sans paroles d’amour.
+- ✅ Vidéo 2 (Event highlight + mur de photos) **validée le 12/12 sur Mr. Blue Sky** (ELO). Dancing in the Moonlight non retenue.

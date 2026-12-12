@@ -1,0 +1,389 @@
+{
+ "fps": 30,
+ "frames": 587,
+ "shots": [
+  {
+   "src": "",
+   "code": "BANDS",
+   "frm": 0,
+   "dur": 40,
+   "inF": 0,
+   "speed": 1,
+   "flip": false,
+   "fx": [
+    "bands"
+   ],
+   "hold": 0,
+   "snd": 0,
+   "tin": 0,
+   "pre": 0,
+   "bands": [
+    {
+     "src": "rushes/recap10k/20261210_201401.mp4",
+     "inF": 30,
+     "at": 0,
+     "flip": false
+    },
+    {
+     "src": "rushes/recap10k/20261210_191753.mp4",
+     "inF": 18,
+     "at": 10,
+     "flip": false
+    },
+    {
+     "src": "rushes/recap10k/20261210_221410.mp4",
+     "inF": 540,
+     "at": 20,
+     "flip": false
+    }
+   ]
+  },
+  {
+   "src": "rushes/recap10k/20261210_182938.mp4",
+   "code": "E182938",
+   "frm": 32,
+   "dur": 49,
+   "inF": 16,
+   "speed": 1.0,
+   "flip": false,
+   "fx": [
+    "push"
+   ],
+   "hold": 0,
+   "snd": 0.0,
+   "tin": 0.8,
+   "pre": 8,
+   "bands": [],
+   "pile": []
+  },
+  {
+   "src": "rushes/recap10k/20261210_175305.mp4",
+   "code": "B175305",
+   "frm": 73,
+   "dur": 28,
+   "inF": 40,
+   "speed": 1.0,
+   "flip": false,
+   "fx": [
+    "card"
+   ],
+   "hold": 0,
+   "snd": 0.0,
+   "tin": 1.6,
+   "pre": 8,
+   "bands": [],
+   "pile": []
+  },
+  {
+   "src": "rushes/recap10k/20261210_195655.mp4",
+   "code": "E195655",
+   "frm": 101,
+   "dur": 20,
+   "inF": 9,
+   "speed": 1.0,
+   "flip": false,
+   "fx": [
+    "leak"
+   ],
+   "hold": 0,
+   "snd": 0.0,
+   "tin": 0.3,
+   "pre": 0,
+   "bands": [],
+   "pile": []
+  },
+  {
+   "src": "rushes/recap10k/20261210_201401.mp4",
+   "code": "E201401",
+   "frm": 121,
+   "dur": 41,
+   "inF": 60,
+   "speed": 1.0,
+   "flip": false,
+   "fx": [
+    "whip"
+   ],
+   "hold": 0,
+   "snd": 0.4,
+   "tin": 2.0,
+   "pre": 0,
+   "bands": [],
+   "pile": []
+  },
+  {
+   "src": "rushes/recap10k/20261210_205414.mp4",
+   "code": "E205414",
+   "frm": 162,
+   "dur": 40,
+   "inF": 30,
+   "speed": 1.0,
+   "flip": false,
+   "fx": [
+    "flash"
+   ],
+   "hold": 0,
+   "snd": 0.0,
+   "tin": 1.0,
+   "pre": 0,
+   "bands": [],
+   "pile": []
+  },
+  {
+   "src": "rushes/recap10k/20261210_204701.mp4",
+   "code": "E204701",
+   "frm": 202,
+   "dur": 21,
+   "inF": 18,
+   "speed": 1.0,
+   "flip": false,
+   "fx": [
+    "leak"
+   ],
+   "hold": 0,
+   "snd": 0.0,
+   "tin": 0.6,
+   "pre": 0,
+   "bands": [],
+   "pile": []
+  },
+  {
+   "src": "rushes/recap10k/20261210_203424.mp4",
+   "code": "E203424",
+   "frm": 215,
+   "dur": 48,
+   "inF": 49,
+   "speed": 1.0,
+   "flip": false,
+   "fx": [
+    "card"
+   ],
+   "hold": 0,
+   "snd": 0.0,
+   "tin": 1.9,
+   "pre": 8,
+   "bands": [],
+   "pile": []
+  },
+  {
+   "src": "rushes/recap10k/20261210_212436.mp4",
+   "code": "E212436",
+   "frm": 263,
+   "dur": 20,
+   "inF": 36,
+   "speed": 1.0,
+   "flip": false,
+   "fx": [
+    "flash"
+   ],
+   "hold": 0,
+   "snd": 0.0,
+   "tin": 1.2,
+   "pre": 0,
+   "bands": [],
+   "pile": []
+  },
+  {
+   "src": "rushes/recap10k/PXL_20261210_213342042.mp4",
+   "code": "D342042",
+   "frm": 283,
+   "dur": 41,
+   "inF": 36,
+   "speed": 1.0,
+   "flip": false,
+   "fx": [
+    "whip"
+   ],
+   "hold": 0,
+   "snd": 0.4,
+   "tin": 1.2,
+   "pre": 0,
+   "bands": [],
+   "pile": []
+  },
+  {
+   "src": "rushes/recap10k/PXL_20261210_213427996.mp4",
+   "code": "D427996",
+   "frm": 324,
+   "dur": 20,
+   "inF": 54,
+   "speed": 1.0,
+   "flip": false,
+   "fx": [
+    "flash"
+   ],
+   "hold": 0,
+   "snd": 0.5,
+   "tin": 1.8,
+   "pre": 0,
+   "bands": [],
+   "pile": []
+  },
+  {
+   "src": "rushes/recap10k/PXL_20261210_212143867.mp4",
+   "code": "D143867",
+   "frm": 344,
+   "dur": 40,
+   "inF": 36,
+   "speed": 1.0,
+   "flip": false,
+   "fx": [
+    "leak"
+   ],
+   "hold": 0,
+   "snd": 0.4,
+   "tin": 1.2,
+   "pre": 0,
+   "bands": [],
+   "pile": []
+  },
+  {
+   "src": "rushes/recap10k/20261210_221604.mp4",
+   "code": "E221604",
+   "frm": 376,
+   "dur": 29,
+   "inF": 244,
+   "speed": 1.0,
+   "flip": false,
+   "fx": [
+    "card"
+   ],
+   "hold": 0,
+   "snd": 0.4,
+   "tin": 8.4,
+   "pre": 8,
+   "bands": [],
+   "pile": []
+  },
+  {
+   "src": "rushes/recap10k/PXL_20261210_211316653.mp4",
+   "code": "D316653",
+   "frm": 405,
+   "dur": 40,
+   "inF": 72,
+   "speed": 1.0,
+   "flip": false,
+   "fx": [
+    "whip"
+   ],
+   "hold": 0,
+   "snd": 0.3,
+   "tin": 2.4,
+   "pre": 0,
+   "bands": [],
+   "pile": []
+  },
+  {
+   "src": "rushes/recap10k/PXL_20261210_211503663.mp4",
+   "code": "D503663",
+   "frm": 437,
+   "dur": 150,
+   "inF": 202,
+   "speed": 1.0,
+   "flip": false,
+   "fx": [
+    "card",
+    "pile"
+   ],
+   "hold": 111,
+   "snd": 0.4,
+   "tin": 7.0,
+   "pre": 8,
+   "bands": [],
+   "pile": [
+    {
+     "src": "rushes/recap10k/20261210_205414.mp4",
+     "inF": 45,
+     "at": 10,
+     "flip": false
+    },
+    {
+     "src": "rushes/recap10k/20261210_212436.mp4",
+     "inF": 42,
+     "at": 10,
+     "flip": false
+    },
+    {
+     "src": "rushes/recap10k/PXL_20261210_213427996.mp4",
+     "inF": 66,
+     "at": 20,
+     "flip": false
+    },
+    {
+     "src": "rushes/recap10k/20261210_201401.mp4",
+     "inF": 72,
+     "at": 30,
+     "flip": false
+    },
+    {
+     "src": "rushes/recap10k/20261210_221604.mp4",
+     "inF": 264,
+     "at": 40,
+     "flip": false
+    },
+    {
+     "src": "rushes/recap10k/PXL_20261210_212143867.mp4",
+     "inF": 48,
+     "at": 40,
+     "flip": false
+    }
+   ],
+   "trophyAt": 60
+  }
+ ],
+ "texts": [
+  {
+   "frm": 20,
+   "dur": 61,
+   "kind": "event",
+   "lines": [
+    {
+     "text": "GUEST NIGHT",
+     "at": 0
+    },
+    {
+     "text": "Soirée 10K",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "frm": 81,
+   "dur": 20,
+   "kind": "single",
+   "lines": [
+    {
+     "text": "+ de *10* cadeaux",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "frm": 121,
+   "dur": 41,
+   "kind": "single",
+   "lines": [
+    {
+     "text": "*60* personnes",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "frm": 546,
+   "dur": 41,
+   "kind": "eventlow",
+   "lines": [
+    {
+     "text": "MERCI",
+     "at": 0
+    },
+    {
+     "text": "pour les 10K",
+     "at": 0
+    }
+   ]
+  }
+ ],
+ "mix": "mix/recap10k_CB.wav",
+ "grade": true
+}

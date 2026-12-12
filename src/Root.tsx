@@ -9,6 +9,7 @@ import {Pitaya, PITAYA_FRAMES} from './episodes/pitaya/Pitaya';
 import {SousTitres, framesOf, EDLS} from './episodes/soustitres/SousTitres';
 import {LogoNoir, LogoNoirMini, LogoNoirRedresse, LogoNoirDemo, DEMO_NOIR_FRAMES, REDRESSE_FRAMES, LogoAnim, LogoMini, LogoFixe, LogoTitre, LogoApercu, RYTHMES, TENUE, MINI_FRAMES, TITRE_FRAMES, APERCU_FRAMES} from './logo/GuestLogo';
 import {Alexis, framesOf as alexisFrames} from './episodes/alexis/Alexis';
+import {Recap10k, recapFrames, RECAP_KEYS} from './episodes/recap10k/Recap10k';
 import {Annonce10k,ANNONCE10K_A_FRAMES, ANNONCE10K_B_FRAMES} from './episodes/10k/Annonce10k';
 
 const Test: React.FC = () => {
@@ -49,6 +50,9 @@ export const Root: React.FC = () => (
     <Composition id="Logo-noir-redresse" component={LogoNoirRedresse} durationInFrames={REDRESSE_FRAMES + TENUE} fps={30} width={1080} height={1920} />
     <Composition id="Logo-noir-demo" component={LogoNoirDemo} durationInFrames={DEMO_NOIR_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Logo-apercu" component={LogoApercu} durationInFrames={APERCU_FRAMES} fps={30} width={1080} height={1920} />
+    {RECAP_KEYS.map((v) => (
+      <Composition key={v} id={`Recap10k${v}`} component={Recap10k} defaultProps={{v}} durationInFrames={recapFrames(v)} fps={30} width={1080} height={1920} />
+    ))}
     {Object.keys(EDLS).map((ep) => (
       <Composition key={ep} id={`ST-${ep}`} component={SousTitres} defaultProps={{ep}} durationInFrames={framesOf(ep)}
         fps={EDLS[ep].fps} width={1080} height={1920} />
