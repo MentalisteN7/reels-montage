@@ -5,6 +5,7 @@ import {Aligofest, ALIGOFEST_FRAMES} from './episodes/aligofest/Aligofest';
 import {Halloween, HALLOWEEN_FRAMES} from './episodes/halloween/Halloween';
 import {NoelTrempe, NOEL_TREMPE_FRAMES} from './episodes/noel_trempe/NoelTrempe';
 import {NoelPapinette, NOEL_PAPINETTE_FRAMES} from './episodes/noel_papinette/NoelPapinette';
+import {NoelCamion, NOEL_CAMION_FRAMES} from './episodes/noel_camion/NoelCamion';
 import {Pitaya, PITAYA_FRAMES} from './episodes/pitaya/Pitaya';
 import {SousTitres, framesOf, EDLS} from './episodes/soustitres/SousTitres';
 import {LogoNoir, LogoNoirMini, LogoNoirRedresse, LogoNoirDemo, DEMO_NOIR_FRAMES, REDRESSE_FRAMES, LogoAnim, LogoMini, LogoFixe, LogoTitre, LogoApercu, RYTHMES, TENUE, MINI_FRAMES, TITRE_FRAMES, APERCU_FRAMES} from './logo/GuestLogo';
@@ -31,6 +32,7 @@ export const Root: React.FC = () => (
     <Composition id="Halloween" component={Halloween} durationInFrames={HALLOWEEN_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="NoelTrempe" component={NoelTrempe} durationInFrames={NOEL_TREMPE_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="NoelPapinette" component={NoelPapinette} durationInFrames={NOEL_PAPINETTE_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="NoelCamion" component={NoelCamion} durationInFrames={NOEL_CAMION_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Pitaya" component={Pitaya} durationInFrames={PITAYA_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Annonce10kA" component={Annonce10k} defaultProps={{v: 'A' as const}} durationInFrames={ANNONCE10K_A_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Annonce10kA-transp" component={Annonce10k} defaultProps={{v: 'A' as const, look: 'transp' as const}} durationInFrames={ANNONCE10K_A_FRAMES} fps={30} width={1080} height={1920} />

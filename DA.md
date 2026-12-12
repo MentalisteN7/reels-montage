@@ -52,6 +52,11 @@
 - ✏️ **Carton titre de présentation = la DA Kebab pour tous les épisodes** (Marcello v2 → v3) : papier froissé **qui bouge** (stop-motion, la feuille change de pose toutes les 3 images), photo du plat **détourée en sticker** (liseré blanc) en haut, textes **rouges** en bas (petite ligne fine + nom du lieu en slab gras). Texture papier fournie par Harry : `public/img/paper.jpg`
 - ✅ Hors série Kebab, carton titre **posé sur le mot de la voix off qui nomme le lieu** (ex. « On se retrouve chez *Marcello* ») → pas besoin de voix off dédiée
 - ✅ Carton résultat sans voix off : les notes des invités apparaissent une à une (SFX) puis la moyenne — **validé (« TOP ! », Marcello v1)**
+- ✏️ (Noël ép. 3 V2, 12/12 — Harry : « ça ne doit pas se reproduire ») **ZONE SÛRE Insta/TikTok pour TOUT carton plein écran (titre, résultat, Maps) et tout texte** (1080×1920) :
+  - marges **≥ 90 px à gauche et à droite** (x 90 → 990) ; rien au-dessus de **y 220** (en-tête Insta, onglets TikTok) ; rien sous **y 1440** (pseudo, légende, musique) ;
+  - **entre y 800 et 1700 : rien au-delà de x 900** (colonne j'aime / commentaire / partage) → un texte centré dans cette bande fait **≤ 720 px de large** ;
+  - **nom trop long → 2 lignes** (« Les Mecs / au Camion ») plutôt que de déborder ou de rapetisser (cf. §14) ; réduire le sticker si besoin pour tenir en hauteur ;
+  - **contrôle obligatoire avant chaque rendu** : `npx remotion still <Compo> carton.png --frame=<N>` sur chaque carton puis `python tools/zone_sure.py carton.png` → doit dire OK.
 - 🟡 Titre : photo de l'assiette **détourée façon sticker** (liseré blanc) en haut + texte centré en bas
   - « Episode 2 » : rouge, sans-serif fin
   - « Meilleur Kebab de Toulouse » : rouge (~#D0021B), **serif slab gras**, 2 lignes
@@ -299,6 +304,10 @@ Réfs : Mac Ankara (57 s, 48 plans, ~1,2 s/plan) · La Côte de Bœuf (63 s, 41 
 - ✏️ (ép. 2 V3, 04/12) **POV de la série** : « POV: Meilleur stand / du marché de Noël 🎄 » en haut pendant tout le hook, **DA hook d'Harry** (texte noir gras, boîtes blanches arrondies, présent dès la 1re image, sortie en fondu — §14). À mettre dans chaque épisode de la série.
 - ✏️ (ép. 2 V3, rappel §14) **Surnom dès le début de « Moi c'est Harry »**, pas sur le mot « influenceur » (oubli en V2).
 - ✏️ (ép. 2) « Présentation » (« Moi c'est Harry ») : ne pas laisser le plan face cam trop long ; Harry qui montre le plat, puis la fin du plan face cam sous le surnom.
+- ✏️ (ép. 3 V1→V3, 12/12) **La vidéo se termine avec la voix off, coupée AVANT la fin du dernier mot** (« moiii » : on retire ~4 images de la fin du son, mesurée à l'énergie) : rien après, pas de carton résultat qui traîne → classement qui apparaît plus tôt (≈ 0,5 s après la note).
+- ✏️ (ép. 3 V1→V3) Sur « à partir de X € », le **prix doit être lisible à l'image** : garder le rush du panneau qui correspond (pas un autre panneau qui « ne veut rien dire ») et **décaler le point d'entrée** de quelques images pour que le prix soit à l'écran pendant le sous-titre.
+- ✏️ (ép. 3 V2) Rappel §12 oublié en V1 : **« toulousaign »** toujours (relire les orthographes voulues de la DA avant d'écrire les sous-titres).
+- ✏️ (ép. 3 V1) Flash après le carton titre : le plan placé SOUS le carton doit être celui qui continue après (sinon 0,1 s d'un autre plan = « ça flip »).
 
 ## 18. Test solo resto « Pitaya » (topokkis, déc. 2026)
 - ✏️ (V1→V2, 06/12) Ne pas finir sur un plan « les 2 plats tenus face cam » : la fin peut rester sur le dernier sujet (gorgée de goyave → rire sur « À bientôt »).

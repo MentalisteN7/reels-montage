@@ -1,0 +1,1142 @@
+{
+ "fps": 30,
+ "duration": 33.961,
+ "audio": [
+  {
+   "src": "vo/noel_camion_vo.wav",
+   "in": 2.435,
+   "out": 4.289,
+   "at": 0.0,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/noel_camion_vo.wav",
+   "in": 8.023,
+   "out": 9.261,
+   "at": 1.854,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/noel_camion_vo.wav",
+   "in": 10.29,
+   "out": 12.596,
+   "at": 3.092,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/noel_camion_vo.wav",
+   "in": 13.91,
+   "out": 14.755,
+   "at": 5.398,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/noel_camion_vo.wav",
+   "in": 15.156,
+   "out": 16.182,
+   "at": 6.243,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/noel_camion_vo.wav",
+   "in": 17.1,
+   "out": 19.216,
+   "at": 7.269,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/noel_camion_vo.wav",
+   "in": 21.404,
+   "out": 22.749,
+   "at": 9.385,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/noel_camion_vo.wav",
+   "in": 23.4,
+   "out": 25.56,
+   "at": 10.73,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/noel_camion_vo.wav",
+   "in": 32.227,
+   "out": 34.761,
+   "at": 12.89,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/noel_camion_vo.wav",
+   "in": 36.432,
+   "out": 38.598,
+   "at": 15.424,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/noel_camion_vo.wav",
+   "in": 40.1,
+   "out": 42.338,
+   "at": 17.59,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/noel_camion_vo.wav",
+   "in": 42.971,
+   "out": 44.428,
+   "at": 19.828,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/noel_camion_vo.wav",
+   "in": 46.0,
+   "out": 46.828,
+   "at": 21.285,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/noel_camion_vo.wav",
+   "in": 46.935,
+   "out": 48.215,
+   "at": 22.113,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/noel_camion_vo.wav",
+   "in": 48.822,
+   "out": 50.426,
+   "at": 23.393,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/noel_camion_vo.wav",
+   "in": 51.3,
+   "out": 51.969,
+   "at": 24.997,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/noel_camion_vo.wav",
+   "in": 52.776,
+   "out": 54.022,
+   "at": 25.666,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/noel_camion_vo.wav",
+   "in": 54.1,
+   "out": 54.267,
+   "at": 26.912,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/noel_camion_vo.wav",
+   "in": 54.353,
+   "out": 54.844,
+   "at": 27.079,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/noel_camion_vo.wav",
+   "in": 57.127,
+   "out": 57.758,
+   "at": 27.57,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/noel_camion_vo.wav",
+   "in": 59.052,
+   "out": 60.542,
+   "at": 28.201,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/noel_camion_vo.wav",
+   "in": 61.753,
+   "out": 63.187,
+   "at": 29.691,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/noel_camion_vo.wav",
+   "in": 63.639,
+   "out": 63.75,
+   "at": 31.125,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/noel_camion_vo.wav",
+   "in": 63.75,
+   "out": 64.958,
+   "at": 31.236,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/noel_camion_vo.wav",
+   "in": 65.45,
+   "out": 66.967,
+   "at": 32.444,
+   "vol": 1.0
+  }
+ ],
+ "video": [
+  {
+   "src": "rushes/noel_trempe/map/20261205_173201.mp4",
+   "in": 0.4,
+   "at": 0.0,
+   "dur": 0.5
+  },
+  {
+   "src": "rushes/noel_trempe/trempe/20261202_194324.mp4",
+   "in": 9.0,
+   "at": 0.5,
+   "dur": 0.42
+  },
+  {
+   "src": "rushes/noel_trempe/papinette/20261202_201931.mp4",
+   "in": 5.0,
+   "at": 0.92,
+   "dur": 0.42
+  },
+  {
+   "src": "rushes/noel_camion/camion/20261205_165643.mp4",
+   "in": 6.9,
+   "at": 1.34,
+   "dur": 0.514
+  },
+  {
+   "src": "rushes/noel_camion/camion/20261205_165720.mp4",
+   "in": 15.6,
+   "at": 1.854,
+   "dur": 2.058
+  },
+  {
+   "src": "rushes/noel_camion/camion/20261205_165909.mp4",
+   "in": 1.4,
+   "at": 3.912,
+   "dur": 0.9
+  },
+  {
+   "src": "rushes/noel_camion/camion/20261205_164054.mp4",
+   "in": 0.8,
+   "at": 4.812,
+   "dur": 0.586
+  },
+  {
+   "src": "rushes/noel_camion/camion/20261205_165832.mp4",
+   "in": 8.2,
+   "at": 5.398,
+   "dur": 1.871
+  },
+  {
+   "src": "rushes/noel_camion/camion/20261205_165404.mp4",
+   "in": 0.3,
+   "at": 7.269,
+   "dur": 1.05
+  },
+  {
+   "src": "rushes/noel_camion/camion/20261205_172716.mp4",
+   "in": 0.3,
+   "at": 8.319,
+   "dur": 1.066
+  },
+  {
+   "src": "rushes/noel_camion/camion/20261205_165414.mp4",
+   "in": 0.4,
+   "at": 9.385,
+   "dur": 1.345
+  },
+  {
+   "src": "rushes/noel_camion/camion/20261205_164854.mp4",
+   "in": 1.28,
+   "at": 10.73,
+   "dur": 2.16
+  },
+  {
+   "src": "rushes/noel_camion/camion/20261205_165225.mp4",
+   "in": 0.3,
+   "at": 12.89,
+   "dur": 1.483
+  },
+  {
+   "src": "rushes/noel_camion/camion/20261205_165924.mp4",
+   "in": 0.1,
+   "at": 14.373,
+   "dur": 1.051
+  },
+  {
+   "src": "rushes/noel_camion/camion/20261205_165136.mp4",
+   "in": 1.0,
+   "at": 15.424,
+   "dur": 0.758
+  },
+  {
+   "src": "rushes/noel_camion/camion/20261205_165136.mp4",
+   "in": 2.6,
+   "at": 16.182,
+   "dur": 1.408
+  },
+  {
+   "src": "rushes/noel_camion/camion/20261205_165643.mp4",
+   "in": 8.4,
+   "at": 17.59,
+   "dur": 1.43
+  },
+  {
+   "src": "rushes/noel_camion/camion/20261205_165811.mp4",
+   "in": 0.9,
+   "at": 19.02,
+   "dur": 0.808
+  },
+  {
+   "src": "rushes/noel_camion/camion/20261205_165811.mp4",
+   "in": 2.6,
+   "at": 19.828,
+   "dur": 0.699
+  },
+  {
+   "src": "rushes/noel_camion/camion/20261205_165924.mp4",
+   "in": 4.0,
+   "at": 20.527,
+   "dur": 0.758
+  },
+  {
+   "src": "rushes/noel_camion/camion/20261205_165720.mp4",
+   "in": 10.4,
+   "at": 21.285,
+   "dur": 0.803
+  },
+  {
+   "src": "rushes/noel_camion/camion/20261205_165720.mp4",
+   "in": 13.4,
+   "at": 22.088,
+   "dur": 1.305
+  },
+  {
+   "src": "rushes/noel_camion/camion/20261205_165709.mp4",
+   "in": 0.0,
+   "at": 23.393,
+   "dur": 0.928
+  },
+  {
+   "src": "rushes/noel_camion/camion/20261205_164311.mp4",
+   "in": 1.6,
+   "at": 24.321,
+   "dur": 0.676
+  },
+  {
+   "src": "rushes/noel_camion/camion/20261205_164311.mp4",
+   "in": 2.5,
+   "at": 24.997,
+   "dur": 0.943
+  },
+  {
+   "src": "rushes/noel_camion/camion/20261205_165832.mp4",
+   "in": 11.0,
+   "at": 25.94,
+   "dur": 0.972
+  },
+  {
+   "src": "rushes/noel_camion/camion/20261205_165832.mp4",
+   "in": 13.0,
+   "at": 26.912,
+   "dur": 2.227
+  },
+  {
+   "src": "rushes/noel_camion/camion/20261205_172716.mp4",
+   "in": 0.6,
+   "at": 29.139,
+   "dur": 0.552
+  },
+  {
+   "src": "rushes/noel_camion/camion/20261205_164144.mp4",
+   "in": 0.1,
+   "at": 29.691,
+   "dur": 0.577
+  },
+  {
+   "src": "rushes/noel_camion/camion/20261205_170433.mp4",
+   "in": 1.5,
+   "at": 30.268,
+   "dur": 0.968
+  },
+  {
+   "src": "rushes/noel_camion/camion/20261205_165225.mp4",
+   "in": 1.6,
+   "at": 31.236,
+   "dur": 0.38
+  },
+  {
+   "src": "rushes/noel_camion/camion/20261205_170136.mp4",
+   "in": 4.0,
+   "at": 31.616,
+   "dur": 0.828
+  },
+  {
+   "src": "rushes/noel_camion/camion/20261205_170136.mp4",
+   "in": 6.0,
+   "at": 32.444,
+   "dur": 1.517
+  }
+ ],
+ "subs": [
+  {
+   "words": [
+    "Je",
+    "cherche"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 0.0,
+   "end": 0.445
+  },
+  {
+   "words": [
+    "le",
+    "meilleur",
+    "stand"
+   ],
+   "hl": [
+    1,
+    2
+   ],
+   "emoji": "",
+   "at": 0.445,
+   "end": 0.985
+  },
+  {
+   "words": [
+    "du",
+    "marché",
+    "de",
+    "Noël"
+   ],
+   "hl": [
+    1,
+    2,
+    3
+   ],
+   "emoji": "🎄",
+   "at": 0.985,
+   "end": 1.854
+  },
+  {
+   "words": [
+    "et",
+    "pour",
+    "ce"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 1.854,
+   "end": 2.331
+  },
+  {
+   "words": [
+    "troisième",
+    "épisode"
+   ],
+   "hl": [
+    0,
+    1
+   ],
+   "emoji": "",
+   "at": 2.331,
+   "end": 3.092
+  },
+  {
+   "words": [
+    "on",
+    "va",
+    "tester"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 3.092,
+   "end": 3.542
+  },
+  {
+   "words": [
+    "les",
+    "burgers"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "at": 3.542,
+   "end": 3.962
+  },
+  {
+   "words": [
+    "ultra",
+    "gourmands"
+   ],
+   "hl": [
+    0,
+    1
+   ],
+   "emoji": "",
+   "at": 3.962,
+   "end": 4.682
+  },
+  {
+   "words": [
+    "des",
+    "Mecs",
+    "au",
+    "Camion"
+   ],
+   "hl": [
+    1,
+    2,
+    3
+   ],
+   "emoji": "",
+   "at": 4.682,
+   "end": 5.398
+  },
+  {
+   "words": [
+    "Moi",
+    "c'est",
+    "Harry"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 5.398,
+   "end": 6.243
+  },
+  {
+   "words": [
+    "l'influenceur",
+    "en",
+    "carton"
+   ],
+   "hl": [
+    0,
+    2
+   ],
+   "emoji": "",
+   "at": 6.243,
+   "end": 7.269
+  },
+  {
+   "words": [
+    "et",
+    "je",
+    "teste"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 7.269,
+   "end": 7.749
+  },
+  {
+   "words": [
+    "pour",
+    "vous"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 7.749,
+   "end": 8.169
+  },
+  {
+   "words": [
+    "les",
+    "stands"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "at": 8.169,
+   "end": 8.569
+  },
+  {
+   "words": [
+    "du",
+    "marché",
+    "de",
+    "Noël"
+   ],
+   "hl": [
+    1,
+    2,
+    3
+   ],
+   "emoji": "",
+   "at": 8.569,
+   "end": 9.385
+  },
+  {
+   "words": [
+    "Ils",
+    "sont"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 9.385,
+   "end": 9.721
+  },
+  {
+   "words": [
+    "en",
+    "face"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 9.721,
+   "end": 9.961
+  },
+  {
+   "words": [
+    "de",
+    "la",
+    "patinoire"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 10.041,
+   "end": 10.73
+  },
+  {
+   "words": [
+    "et",
+    "leurs",
+    "burgers"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 10.73,
+   "end": 11.27
+  },
+  {
+   "words": [
+    "sont",
+    "à",
+    "partir"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 11.27,
+   "end": 11.83
+  },
+  {
+   "words": [
+    "de",
+    "9,50€"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "at": 11.83,
+   "end": 12.89
+  },
+  {
+   "words": [
+    "Mais",
+    "j'ai",
+    "commencé"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 12.89,
+   "end": 13.543
+  },
+  {
+   "words": [
+    "avec",
+    "le",
+    "burger"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 13.543,
+   "end": 14.203
+  },
+  {
+   "words": [
+    "au",
+    "Cantal"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "at": 14.203,
+   "end": 14.763
+  },
+  {
+   "words": [
+    "à",
+    "12€"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "at": 14.763,
+   "end": 15.424
+  },
+  {
+   "words": [
+    "Enfin",
+    "je",
+    "trouve"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 15.424,
+   "end": 16.092
+  },
+  {
+   "words": [
+    "un",
+    "burger"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "at": 16.092,
+   "end": 16.512
+  },
+  {
+   "words": [
+    "qui",
+    "n'a",
+    "pas",
+    "été"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 16.512,
+   "end": 17.362
+  },
+  {
+   "words": [
+    "smashé"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "",
+   "at": 17.362,
+   "end": 17.59
+  },
+  {
+   "words": [
+    "le",
+    "fromage"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "at": 17.682,
+   "end": 18.11
+  },
+  {
+   "words": [
+    "est",
+    "super",
+    "bon"
+   ],
+   "hl": [
+    1,
+    2
+   ],
+   "emoji": "",
+   "at": 18.11,
+   "end": 18.79
+  },
+  {
+   "words": [
+    "et",
+    "on",
+    "sent"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 18.79,
+   "end": 19.27
+  },
+  {
+   "words": [
+    "bien",
+    "la",
+    "viande"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 19.27,
+   "end": 19.828
+  },
+  {
+   "words": [
+    "on",
+    "s'est",
+    "tous"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 19.828,
+   "end": 20.577
+  },
+  {
+   "words": [
+    "régalés",
+    "avec"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "",
+   "at": 20.577,
+   "end": 21.285
+  },
+  {
+   "words": [
+    "mais",
+    "mon",
+    "préféré"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 21.285,
+   "end": 22.138
+  },
+  {
+   "words": [
+    "forcément"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 22.138,
+   "end": 22.508
+  },
+  {
+   "words": [
+    "c'est",
+    "le",
+    "plus",
+    "cher"
+   ],
+   "hl": [
+    2,
+    3
+   ],
+   "emoji": "",
+   "at": 22.508,
+   "end": 23.393
+  },
+  {
+   "words": [
+    "celui",
+    "à",
+    "la",
+    "truffe"
+   ],
+   "hl": [
+    3
+   ],
+   "emoji": "",
+   "at": 23.393,
+   "end": 24.171
+  },
+  {
+   "words": [
+    "à",
+    "14",
+    "balles"
+   ],
+   "hl": [
+    1,
+    2
+   ],
+   "emoji": "",
+   "at": 24.171,
+   "end": 24.997
+  },
+  {
+   "words": [
+    "ça",
+    "coûte",
+    "cher"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 24.997,
+   "end": 25.71
+  },
+  {
+   "words": [
+    "mais",
+    "la",
+    "qualité"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 25.71,
+   "end": 26.29
+  },
+  {
+   "words": [
+    "est",
+    "présente"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "at": 26.29,
+   "end": 26.912
+  },
+  {
+   "words": [
+    "donc",
+    "clairement"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "at": 26.912,
+   "end": 27.57
+  },
+  {
+   "words": [
+    "pour",
+    "Noël"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "at": 27.57,
+   "end": 28.201
+  },
+  {
+   "words": [
+    "je",
+    "vais",
+    "en"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 28.201,
+   "end": 28.769
+  },
+  {
+   "words": [
+    "commander",
+    "un"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "",
+   "at": 28.769,
+   "end": 29.189
+  },
+  {
+   "words": [
+    "sous",
+    "le",
+    "sapin"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 29.189,
+   "end": 29.691
+  },
+  {
+   "words": [
+    "En",
+    "plus"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 29.691,
+   "end": 30.318
+  },
+  {
+   "words": [
+    "ils",
+    "sont",
+    "toulousaign"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 30.318,
+   "end": 31.236
+  },
+  {
+   "words": [
+    "et",
+    "leurs",
+    "produits"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 31.236,
+   "end": 31.666
+  },
+  {
+   "words": [
+    "viennent",
+    "de",
+    "la",
+    "région"
+   ],
+   "hl": [
+    3
+   ],
+   "emoji": "",
+   "at": 31.666,
+   "end": 32.444
+  },
+  {
+   "words": [
+    "ce",
+    "sera"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 32.444,
+   "end": 32.774
+  },
+  {
+   "words": [
+    "un",
+    "bon",
+    "8"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 32.774,
+   "end": 33.454
+  },
+  {
+   "words": [
+    "sur",
+    "10"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 33.454,
+   "end": 33.754
+  },
+  {
+   "words": [
+    "pour",
+    "moi"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 33.754,
+   "end": 33.961
+  }
+ ],
+ "overlays": [
+  {
+   "type": "tag",
+   "at": 0.0,
+   "dur": 1.854,
+   "lines": [
+    "POV: Meilleur stand",
+    "du marché de Noël {🎄}"
+   ],
+   "size": 74
+  },
+  {
+   "type": "nickname",
+   "at": 5.398,
+   "dur": 1.871,
+   "lines": [
+    "L'influenceur",
+    "en carton"
+   ],
+   "in": "slide",
+   "out": "slide"
+  },
+  {
+   "type": "result",
+   "at": 32.444,
+   "dur": 1.517,
+   "name": "Les Mecs|au Camion",
+   "note": "8",
+   "ranking": [
+    [
+     "1er",
+     "Papinette",
+     "9"
+    ],
+    [
+     "2e",
+     "Les Mecs au Camion",
+     "8"
+    ],
+    [
+     "3e",
+     "Trempé",
+     "7,5"
+    ]
+   ]
+  },
+  {
+   "type": "title",
+   "at": 1.854,
+   "dur": 1.3
+  }
+ ],
+ "sfx": [
+  {
+   "src": "sfx/kaching.wav",
+   "at": 12.36,
+   "vol": 0.45
+  },
+  {
+   "src": "sfx/paper.mp3",
+   "at": 32.444,
+   "vol": 0.5
+  },
+  {
+   "src": "sfx/ding.mp3",
+   "at": 32.794,
+   "vol": 0.35
+  },
+  {
+   "src": "sfx/pop_harry.wav",
+   "at": 1.854,
+   "vol": 2.0
+  }
+ ],
+ "mix": "mix/noel_camion.wav"
+}

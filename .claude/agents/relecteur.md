@@ -46,6 +46,7 @@ Le chemin de la vidéo rendue (1080p) et de son `edl.json`. N'ouvre pas `build_e
    - Sous-titres : 4 mots max sur 1 ligne, jaune #F0FF00 sur les mots clés, coupés selon le sens.
    - Surnoms : contour noir, animation différente à chaque fois, démarrant à l'annonce.
    - Carton titre, pop.
+   - **Zone sûre Insta/TikTok** (DA §5) : extrais une image de chaque carton et lance `python tools/zone_sure.py <image>` ; un débordement = **Bloquant**. Regarde aussi les sous-titres/titres près des bords.
    - Proportion B-roll / visages.
 
 ## Ton rapport (en français, court, actionnable)
