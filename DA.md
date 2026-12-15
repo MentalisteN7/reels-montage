@@ -353,3 +353,11 @@ Réfs : Mac Ankara (57 s, 48 plans, ~1,2 s/plan) · La Côte de Bœuf (63 s, 41 
 - ✏️ Hook : écrire **« toulousaign »** (orthographe voulue par Harry).
 - ✅ Vidéo 1 (rafale, Come On Eileen) **validée le 12/12**. ✏️ Love Is All refusée pour la vidéo 2 : « trop orientée amour, gnangnan » → même style (pop-rock 70s festive) mais sans paroles d’amour.
 - ✅ Vidéo 2 (Event highlight + mur de photos) **validée le 12/12 sur Mr. Blue Sky** (ELO). Dancing in the Moonlight non retenue.
+
+## 20. Soirée 10K « rien ne s'est passé comme prévu » (VO, 15/12/2026)
+- ✏️ Pas de noir et blanc sur les plans d'Harry ni du DJ (V1 → retiré). L'arrêt sur image N&B du hook reste.
+- ✏️ Cartes profil Insta (partenaires cités ensemble) : plus petites, empilées pour qu'on voie les 2 en même temps.
+- ✏️ La vidéo s'arrête quand la VO s'arrête (pas de queue musicale sur le dernier plan).
+- ✅ Plan « Harry bosse sur l'ordi » (sweat Jordan, B173759) : top, à réutiliser pour « peu dormi » / préparation.
+- ✅ Sons du hook (V3 validée 15/12) : 2 bruitages type CapCut isolés du TikTok de réf. (KEONII) avec Demucs → `public/sfx/hook_son1.wav` (impact sourd, image 0) + `hook_son2.wav` (gros son, sur la chute « et rien ne s'est passé comme prévu » + arrêt sur image). Méthode réutilisable : capturer l'audio de la vidéo de réf., `demucs --two-stems=vocals`, corréler les `no_vocals` de 2 vidéos du même créateur.
+- ✅ V3 validée 15/12/2026 (68 s, 1,31 s/plan, musique Mixkit « Feeling Happy » baissée sous la voix).

@@ -11,6 +11,7 @@ import {SousTitres, framesOf, EDLS} from './episodes/soustitres/SousTitres';
 import {LogoNoir, LogoNoirMini, LogoNoirRedresse, LogoNoirDemo, DEMO_NOIR_FRAMES, REDRESSE_FRAMES, LogoAnim, LogoMini, LogoFixe, LogoTitre, LogoApercu, RYTHMES, TENUE, MINI_FRAMES, TITRE_FRAMES, APERCU_FRAMES} from './logo/GuestLogo';
 import {Alexis, framesOf as alexisFrames} from './episodes/alexis/Alexis';
 import {Recap10k, recapFrames, RECAP_KEYS} from './episodes/recap10k/Recap10k';
+import {Soiree10k, SOIREE10K_FRAMES} from './episodes/soiree10k/Soiree10k';
 import {Annonce10k,ANNONCE10K_A_FRAMES, ANNONCE10K_B_FRAMES} from './episodes/10k/Annonce10k';
 
 const Test: React.FC = () => {
@@ -33,6 +34,7 @@ export const Root: React.FC = () => (
     <Composition id="NoelTrempe" component={NoelTrempe} durationInFrames={NOEL_TREMPE_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="NoelPapinette" component={NoelPapinette} durationInFrames={NOEL_PAPINETTE_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="NoelCamion" component={NoelCamion} durationInFrames={NOEL_CAMION_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="Soiree10k" component={Soiree10k} durationInFrames={SOIREE10K_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Pitaya" component={Pitaya} durationInFrames={PITAYA_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Annonce10kA" component={Annonce10k} defaultProps={{v: 'A' as const}} durationInFrames={ANNONCE10K_A_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Annonce10kA-transp" component={Annonce10k} defaultProps={{v: 'A' as const, look: 'transp' as const}} durationInFrames={ANNONCE10K_A_FRAMES} fps={30} width={1080} height={1920} />

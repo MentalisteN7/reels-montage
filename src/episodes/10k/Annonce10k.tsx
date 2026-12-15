@@ -43,7 +43,7 @@ const OUTLINE = (px: number) => {
 // puis zoom dans le chiffre qui amène le plan suivant.
 const fmt = (n: number) => Math.round(n).toLocaleString('fr-FR').replace(/ | /g, ' ');
 const TILES = Array.from({length: 12}, (_, i) => `img/ig_tiles/t${i + 1}.jpg`);
-const InstaIntro: React.FC<{hit: number}> = ({hit}) => {
+export const InstaIntro: React.FC<{hit: number}> = ({hit}) => {
   const f = useCurrentFrame();
   const {fps, durationInFrames} = useVideoConfig();
   const H = F(hit);
