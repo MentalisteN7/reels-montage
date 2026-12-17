@@ -361,3 +361,12 @@ Réfs : Mac Ankara (57 s, 48 plans, ~1,2 s/plan) · La Côte de Bœuf (63 s, 41 
 - ✅ Plan « Harry bosse sur l'ordi » (sweat Jordan, B173759) : top, à réutiliser pour « peu dormi » / préparation.
 - ✅ Sons du hook (V3 validée 15/12) : 2 bruitages type CapCut isolés du TikTok de réf. (KEONII) avec Demucs → `public/sfx/hook_son1.wav` (impact sourd, image 0) + `hook_son2.wav` (gros son, sur la chute « et rien ne s'est passé comme prévu » + arrêt sur image). Méthode réutilisable : capturer l'audio de la vidéo de réf., `demucs --two-stems=vocals`, corréler les `no_vocals` de 2 vidéos du même créateur.
 - ✅ V3 validée 15/12/2026 (68 s, 1,31 s/plan, musique Mixkit « Feeling Happy » baissée sous la voix).
+
+## 21. Stories (remerciements partenaires, cadeaux, gagnants — soirée 10K, 17/12/2026)
+- ✅ DA validée : carton papier blanc, « MERCI » en slab rouge, nom en noir (TikTok Sans), sticker jaune pour les promos.
+- ✏️ Une story = **1 seul plan**, pas de montage compliqué (« c'est des stories »). Prendre le rush **en entier** quand il est court. Arrêt sur image : accepté sur le photobooth, refusé sur les cadeaux (« c'est nul ») → l'éviter par défaut.
+- ✏️ **Pas de @ écrit** (non cliquable) : écrire le nom en clair, Harry pose le sticker Mention dans Insta.
+- ✏️ Pas de capture de profil Insta, pas d'animation d'apparition des textes : affichés, c'est tout.
+- ✏️ Photos de gagnants : nettes, au bon moment (vrai câlin), cadeau visible ; jamais d'identification des gagnants.
+- ✅ Vidéo gagnants = enchaînement des remises de cadeaux, finir sur Harry qui montre l'invitation plastifiée Guest Lunch (son du rush coupé, remplacé par une cloche).
+- ✅ Toutes les stories validées et sur OneDrive (`Reels guestlunch\Stories 10K\`) le 17/12/2026.

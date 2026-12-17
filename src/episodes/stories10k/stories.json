@@ -1,0 +1,143 @@
+{
+ "fps": 30,
+ "_doc": "Stories de remerciement soirée 10K. clips : rush (proxy public/rushes/...), in (s), dur (s), vol (son direct d'origine), subs (sous-titres interview, s relatif au clip). img = photo fixe (public/img/stories10k). V2 (Harry 17/12) : stories simples = 1 plan, pas de @ écrit (non cliquable), hold = arrêt sur la dernière image (s).",
+ "stories": {
+  "annexe": {
+   "clips": [
+    {
+     "src": "rushes/recap10k/20261210_192325.mp4",
+     "in": 0,
+     "dur": 4.2,
+     "vol": 0.6
+    }
+   ],
+   "card": {
+    "top": "MERCI",
+    "handle": "L'Annexe St Georges",
+    "line": "pour l'accueil et le repas"
+   }
+  },
+  "floc": {
+   "clips": [
+    {
+     "src": "rushes/recap10k/PXL_20261210_212235844.mp4",
+     "in": 6.5,
+     "dur": 5.0,
+     "vol": 0.6
+    }
+   ],
+   "card": {
+    "top": "MERCI",
+    "handle": "Floc Flex Studio",
+    "line": "pour les t-shirts 100 % coton"
+   },
+   "promo": [
+    "-20 % jusqu'au 31/01",
+    "+ -10 % avec le code",
+    "GUESTLUNCH",
+    "jusqu'au 31/12"
+   ]
+  },
+  "photobooth": {
+   "clips": [
+    {
+     "src": "rushes/recap10k/20261210_212436.mp4",
+     "in": 0.3,
+     "dur": 2.6,
+     "vol": 0.6,
+     "hold": 2.4
+    }
+   ],
+   "card": {
+    "top": "MERCI",
+    "handle": "Valentin",
+    "line": "pour le photobooth"
+   }
+  },
+  "djs": {
+   "clips": [
+    {
+     "src": "rushes/recap10k/20261210_195443.mp4",
+     "in": 0,
+     "dur": 3.2,
+     "vol": 0.8
+    }
+   ],
+   "card": {
+    "top": "MERCI",
+    "handle": "Rorenu & Salem",
+    "line": "d'avoir sauvé la soirée"
+   }
+  },
+  "gagnants": {
+   "clips": [
+    {
+     "src": "rushes/recap10k/PXL_20261210_213427996.mp4",
+     "in": 8.6,
+     "dur": 2.0,
+     "vol": 0.6
+    },
+    {
+     "src": "rushes/recap10k/PXL_20261210_212143867.mp4",
+     "in": 15.6,
+     "dur": 1.9,
+     "vol": 0.6
+    },
+    {
+     "src": "rushes/recap10k/PXL_20261210_212235844.mp4",
+     "in": 16.3,
+     "dur": 2.0,
+     "vol": 0.6
+    },
+    {
+     "src": "rushes/recap10k/PXL_20261210_212617928.mp4",
+     "in": 10.0,
+     "dur": 1.9,
+     "vol": 0.6
+    },
+    {
+     "src": "rushes/recap10k/20261210_174041.mp4",
+     "in": 39.0,
+     "dur": 2.4,
+     "vol": 0,
+     "sfx": "bell.mp3",
+     "sfx_vol": 0.5
+    }
+   ],
+   "card": {
+    "top": "BRAVO",
+    "handle": "",
+    "line": "aux gagnants !"
+   }
+  },
+  "cadeaux": {
+   "clips": [
+    {
+     "src": "rushes/recap10k/20261210_184216.mp4",
+     "in": 0.7,
+     "dur": 2.6,
+     "vol": 0.5
+    }
+   ],
+   "card": {
+    "top": "LES CADEAUX",
+    "handle": "",
+    "line": "",
+    "list": [
+     [
+      "6",
+      "invitations Guest Lunch"
+     ],
+     [
+      "4",
+      "boîtes de chocolats Cacao Fages"
+     ],
+     [
+      "3",
+      "t-shirts offerts"
+     ]
+    ]
+   }
+  }
+ }
+}
