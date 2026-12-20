@@ -12,6 +12,7 @@ import {LogoNoir, LogoNoirMini, LogoNoirRedresse, LogoNoirDemo, DEMO_NOIR_FRAMES
 import {Alexis, framesOf as alexisFrames} from './episodes/alexis/Alexis';
 import {Recap10k, recapFrames, RECAP_KEYS} from './episodes/recap10k/Recap10k';
 import {Soiree10k, SOIREE10K_FRAMES} from './episodes/soiree10k/Soiree10k';
+import {Adresses10k, ADRESSES10K_FRAMES} from './episodes/adresses10k/Adresses10k';
 import {Story10k, STORY_IDS, storyFrames, Gagnants10k} from './episodes/stories10k/Stories10k';
 import {Annonce10k,ANNONCE10K_A_FRAMES, ANNONCE10K_B_FRAMES} from './episodes/10k/Annonce10k';
 
@@ -37,6 +38,7 @@ export const Root: React.FC = () => (
     <Composition id="NoelCamion" component={NoelCamion} durationInFrames={NOEL_CAMION_FRAMES} fps={30} width={1080} height={1920} />
     {STORY_IDS.map((id) => <Composition key={id} id={`Story10k-${id}`} component={Story10k} defaultProps={{id}} durationInFrames={storyFrames(id)} fps={30} width={1080} height={1920} />)}
     <Composition id="Story10k-gagnants-photos" component={Gagnants10k} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="Adresses10k" component={Adresses10k} durationInFrames={ADRESSES10K_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Soiree10k" component={Soiree10k} durationInFrames={SOIREE10K_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Pitaya" component={Pitaya} durationInFrames={PITAYA_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Annonce10kA" component={Annonce10k} defaultProps={{v: 'A' as const}} durationInFrames={ANNONCE10K_A_FRAMES} fps={30} width={1080} height={1920} />

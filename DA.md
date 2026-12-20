@@ -286,7 +286,7 @@ Réfs : Mac Ankara (57 s, 48 plans, ~1,2 s/plan) · La Côte de Bœuf (63 s, 41 
 - ✅ (V6, 01/12) Mot surligné : **le jaune Guest Lunch #F0FF00** (version pavé blanc abandonnée)
 - ✏️ (V6) « GUEST » comme sur le **tee-shirt Guest Lunch** : lettres hautes et serrées, arc doux, T penché à droite (pas un arc marqué)
 - ✏️ (V6) Lisibilité : le contraste rose/bordeaux est bon (8,6:1), le problème venait des **traits trop fins** → « INTERVIEW » en League Gothic (au lieu de Six Caps), salière plus épaisse, rose éclairci #F3E0DA, tickets avec liseré rose + ombre plus marquée
-- 🟡 (V6) Variante à départager pour le carton titre et l'écran de fin : rose sur bordeaux / **inversé** (bordeaux sur blanc rosé #F7EFEC)
+- ✅ (V6, 18/12) Carton titre et écran de fin **inversés** : bordeaux #5E1A24 sur blanc rosé #F7EFEC (tickets restent bordeaux)
 
 ## 17. Série « Meilleur stand du marché de Noël » (format Kebab, déc. 2026) — retours V1 épisode 1 (Trempé)
 - ✏️ (V1, 03/12) **Hook = 100 % bouffe** : pas de plan d'ambiance du marché (enseigne, foule) dans le hook. Les plats déjà testés, au moment le plus gourmand (langue tirée, fromage qui dégouline, pain dans la soupe). Les belles images du marché vont plus loin dans la vidéo.
@@ -370,3 +370,46 @@ Réfs : Mac Ankara (57 s, 48 plans, ~1,2 s/plan) · La Côte de Bœuf (63 s, 41 
 - ✏️ Photos de gagnants : nettes, au bon moment (vrai câlin), cadeau visible ; jamais d'identification des gagnants.
 - ✅ Vidéo gagnants = enchaînement des remises de cadeaux, finir sur Harry qui montre l'invitation plastifiée Guest Lunch (son du rush coupé, remplacé par une cloche).
 - ✅ Toutes les stories validées et sur OneDrive (`Reels guestlunch\Stories 10K\`) le 17/12/2026.
+
+## 22. Review face cam « Maison Pillon » (flan, 19/12/2026) — 1er montage d'une review face caméra
+- ✅ (19/12, demande d'Harry) **Format review face cam = exception au « très très peu de zoom » (§4)** : Harry demande des animations de cadrage (zoom, dézoom, progressif ou non), comme sur YouTube.
+- 🟡 Pratique retenue (recherche web 19/12 : « zoom jump cuts », punch-ins, B-roll recadré ; et la limite connue : zoomer en permanence fatigue) :
+  - un seul rush en son direct, **tous les blancs et hésitations coupés** (jump cuts) ;
+  - **à chaque coupe, le cadrage change** (large 1,0 / moyen 1,28 / serré 1,6, visage ramené à 36 % de la hauteur, au-dessus des sous-titres) ;
+  - **push lent** sur certaines phrases, **zoom sec** (4 images) sur les mots forts (« super bon », « 4,20 € », « très copieux ») ;
+  - **gros plans du flan recadrés dans la 4K** en B-roll (dessus caramélisé, crème, pâte), sans perte de netteté ;
+  - accroche : la question de la fin (« Meilleur flan de Toulouse ? ») sur un gros plan du flan + texte POV en boîtes blanches (§14).
+- 🟡 La source 4K (2160×3840) sert directement d'image (`171912_4k.mp4`) pour zoomer jusqu'à ×2 sans perte.
+
+## 22. Adresses pépites 10K (VO + réponses d'abonnés, 19/12/2026)
+- ✏️ Début de vidéo : pas de « euh » d'attaque ; blancs entre phrases VO resserrés de 1-2 images (« le début est lent »).
+- ✏️ Un plan B-roll ne reste pas > ~1,5 s sous la VO (« trop lent, tu t'endors ») : couper sur les mots.
+- ✏️ Réponses à une question : étiquette « bon de commande » avec la question, comme Guest Interview (+ ding).
+- ✏️ Faire entendre Harry poser la question (son direct) avant les réponses, quand la VO l'annonce (« pour demander… »).
+- ✏️ « Travailler sans relâche » = plan de Harry derrière son ordinateur (backstage 20261209_173759).
+- ✏️ Pas de plan de guacamole / sauce en gros plan peu appétissant.
+- ✏️ (V1→V2, 19/12) **Durée : plutôt ~1 min 30 que 1 min** pour ce format review.
+- ✏️ (V2) **Ne JAMAIS couper un mot** : découpe au mot (du début du 1er mot à la fin d'énergie du dernier), et **vérification obligatoire** : retranscrire le son monté et le comparer aux sous-titres avant d'envoyer (V1 : « fondant », « caramélisé » sous-titrés mais coupés). Attention aux **reprises dans une phrase** (« c'est presque un… c'est presque un fondant ») : garder la prise complète.
+- ✏️ (V2) Retirer tout « euh » / bout de mot en tout début de vidéo.
+- ✏️ (V2) **Hook : peu d'animation** (« trop d'animation, on n'arrive pas à suivre ») → plans fixes, coupes franches.
+- ✏️ (V2) **Les actions doivent se voir** : la cuillère qui entre dans la bouche, l'action de sentir avant « odeur très vanillée » ; sur une phrase sensorielle, **pas d'animation**, juste l'action.
+- ✏️ (V2) **Varier les transitions**, pas que des zooms secs : zoom **progressif** avant ET arrière sur une phrase, whip pan flouté (+ whoosh) entre parties, flash sur le verdict, secousse sur une réaction forte.
+- ✏️ (V2) **Plus de bruitages** (pas seulement le ka-ching) : whoosh/sweep sur les transitions, pop sur les textes, clavier sur le texte machine à écrire, ding/étincelle sur « super bon », impact sourd sur le hook et le verdict, boing/trombone sur les vannes. Sources : Mixkit (`public/sfx/mixkit/`).
+- ✏️ (V2) **Animations de texte bienvenues « parfois »** : chapitres (crème / dessus / pâte / verdict) avec une animation différente chacun (machine à écrire, pop, glissé flouté, tampon), quelques sous-titres forts en apparition « pop ».
+- ✅ (V2) Garder « Putain » tel quel (sous-titre compris). Pas de surnom « influenceur en carton » quand Harry ne se présente pas. Prix 4,20 € confirmé. « fondant » : c'est bien le mot dit.
+- ✏️ Étiquette question : affichée **tant qu'ils répondent** (reste sur le rail jusqu'à la fin de la réponse), **couleurs inversées** (fond crème, texte bordeaux), sur **chaque** question.
+
+## 0. Règle de travail absolue
+- ✅ **Ne jamais dépasser la consommation max** (Harry ne veut surtout pas payer de surplus). Près de la limite : s'arrêter, livrer ce qui est prêt et le dire.
+
+- ✏️ (Adresses 10K V4) Pas de blanc/silence total avant la chute : la musique se coupe mais la réponse enchaîne directement. Étiquette question aussi sur la dernière réponse.
+- ✏️ (V2→V3, 19/12) **Durée cible review : 1 min 29** (V2 à 1 min 42 jugée trop longue).
+- ✏️ (V3) **Priorité aux cuts de la voix plutôt qu'aux animations** : « globalement mal coupé, beaucoup de silence ; je préfère moins d'animation et de meilleurs cuts ». Couper les « euh », les mots de remplissage (« écoutez », « enfin », bout de « Toulousain ») et démarrer directement sur la phrase utile (« On va tester ça », « Donc… »).
+- ✏️ (V3) Accroche : démarrer directement sur la phrase forte (« On dit que c'est le meilleur… »), sans « euh » ; laisser respirer la chute (« c'est rose » +2 images).
+- ✏️ (V3) **Pas d'image incohérente avec la parole** (emballage pendant « vu le prix ») ; pas de bout de plan d'1-2 images après un insert (cuillère dans le flan) ; deux animations trop rapprochées = à retirer.
+- ✏️ (V3) Montrer le produit assez longtemps : « il ressemble à ça / il est très joli » → rester zoomé sur le flan.
+- ✏️ (V3) **Nom de l'enseigne : affichage soigné** (carte crème, lettres espacées, filets) et ne pas faire entendre le nom deux fois.
+- ✏️ (V3) Couper les phrases inutiles (« Ok on va le goûter, c'est parti ») ; pas de bruitage sur le verdict.
+- ✅ (V3) Carte d'enseigne « MAISON / PILLON / Toulouse » (crème, lettres espacées, filets dorés) : **design validé** ; ✏️ la placer **au centre de l'écran**, pas sur la tête.
+- ✏️ (V3→V4) Chapitre affiché **au moment où Harry en parle** (« par la crème »), pas avant.
+- ✏️ (V4) Éviter les enchaînements rapides (coupes + secousse + whip + carton + insert en 2 s) : un seul effet à la fois. Bruitage « whoosh cinéma » (whoosh_cine) pas aimé.

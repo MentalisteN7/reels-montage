@@ -1,0 +1,1369 @@
+{
+ "fps": 30,
+ "duration": 51.891,
+ "audio": [
+  {
+   "src": "rushes/soiree10k_itw/20261210_210531.mp4",
+   "in": 0.63,
+   "out": 2.62,
+   "at": 0.0,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/adresses10k/vo.wav",
+   "in": 8.684,
+   "out": 9.303,
+   "at": 1.99,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/adresses10k/vo.wav",
+   "in": 10.15,
+   "out": 11.996,
+   "at": 2.609,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/adresses10k/vo.wav",
+   "in": 12.685,
+   "out": 13.084,
+   "at": 4.455,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/adresses10k/vo.wav",
+   "in": 13.899,
+   "out": 14.302,
+   "at": 4.854,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/adresses10k/vo.wav",
+   "in": 15.072,
+   "out": 15.662,
+   "at": 5.257,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/adresses10k/vo.wav",
+   "in": 15.815,
+   "out": 16.157,
+   "at": 5.847,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/adresses10k/vo.wav",
+   "in": 16.791,
+   "out": 17.911,
+   "at": 6.189,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/soiree10k_itw/20261210_213107.mp4",
+   "in": 14.5,
+   "out": 17.45,
+   "at": 7.309,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/soiree10k_itw/20261210_213107.mp4",
+   "in": 20.2,
+   "out": 21.5,
+   "at": 10.259,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/adresses10k/vo.wav",
+   "in": 20.156,
+   "out": 21.708,
+   "at": 11.559,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/adresses10k/vo.wav",
+   "in": 22.816,
+   "out": 24.649,
+   "at": 13.111,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/soiree10k_itw/20261210_213533.mp4",
+   "in": 6.95,
+   "out": 7.9,
+   "at": 14.944,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/soiree10k_itw/20261210_213533.mp4",
+   "in": 10.05,
+   "out": 11.3,
+   "at": 15.894,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/soiree10k_itw/20261210_213533.mp4",
+   "in": 11.55,
+   "out": 12.45,
+   "at": 17.144,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/soiree10k_itw/20261210_213533.mp4",
+   "in": 12.9,
+   "out": 15.85,
+   "at": 18.044,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/soiree10k_itw/20261210_213533.mp4",
+   "in": 16.65,
+   "out": 17.8,
+   "at": 20.994,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/soiree10k_itw/20261210_213533.mp4",
+   "in": 20.75,
+   "out": 24.25,
+   "at": 22.144,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/adresses10k/vo.wav",
+   "in": 26.27,
+   "out": 28.527,
+   "at": 25.644,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/adresses10k/vo.wav",
+   "in": 29.858,
+   "out": 31.621,
+   "at": 27.901,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/adresses10k/vo.wav",
+   "in": 31.776,
+   "out": 32.139,
+   "at": 29.664,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/adresses10k/vo.wav",
+   "in": 34.104,
+   "out": 35.778,
+   "at": 30.027,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/soiree10k_itw/20261210_210212.mp4",
+   "in": 4.03,
+   "out": 6.14,
+   "at": 31.701,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/soiree10k_itw/20261210_234732.mp4",
+   "in": 3.25,
+   "out": 4.72,
+   "at": 33.811,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/soiree10k_itw/20261210_234732.mp4",
+   "in": 4.72,
+   "out": 9.55,
+   "at": 35.281,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/soiree10k_itw/20261210_234732.mp4",
+   "in": 9.92,
+   "out": 11.5,
+   "at": 40.111,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/adresses10k/vo.wav",
+   "in": 38.686,
+   "out": 39.252,
+   "at": 41.691,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/adresses10k/vo.wav",
+   "in": 40.012,
+   "out": 40.893,
+   "at": 42.257,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/adresses10k/vo.wav",
+   "in": 41.139,
+   "out": 41.661,
+   "at": 43.138,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/adresses10k/vo.wav",
+   "in": 47.83,
+   "out": 48.962,
+   "at": 43.66,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/adresses10k/vo.wav",
+   "in": 49.138,
+   "out": 49.949,
+   "at": 44.792,
+   "vol": 1.0
+  },
+  {
+   "src": "vo/adresses10k/vo.wav",
+   "in": 50.329,
+   "out": 51.057,
+   "at": 45.603,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/soiree10k_itw/20261210_235129.mp4",
+   "in": 16.18,
+   "out": 21.74,
+   "at": 46.331,
+   "vol": 1.0
+  }
+ ],
+ "video": [
+  {
+   "src": "rushes/soiree10k_itw/20261210_210531.mp4",
+   "in": 0.63,
+   "at": 0.0,
+   "dur": 1.99
+  },
+  {
+   "src": "rushes/recap10k/20261210_201401.mp4",
+   "in": 0.4,
+   "at": 1.99,
+   "dur": 1.319
+  },
+  {
+   "src": "rushes/recap10k/PXL_20261210_213313755.mp4",
+   "in": 0.3,
+   "at": 3.309,
+   "dur": 0.68
+  },
+  {
+   "src": "rushes/recap10k/20261210_203003.mp4",
+   "in": 3.2,
+   "at": 3.989,
+   "dur": 0.865
+  },
+  {
+   "src": "rushes/recap10k/PXL_20261210_212416946.mp4",
+   "in": 4.0,
+   "at": 4.854,
+   "dur": 0.521
+  },
+  {
+   "src": "rushes/recap10k/20261210_195837.mp4",
+   "in": 0.5,
+   "at": 5.375,
+   "dur": 0.814
+  },
+  {
+   "src": "rushes/recap10k/20261210_192325.mp4",
+   "in": 0.8,
+   "at": 6.189,
+   "dur": 1.12
+  },
+  {
+   "src": "rushes/soiree10k_itw/20261210_213107.mp4",
+   "in": 14.5,
+   "at": 7.309,
+   "dur": 2.95
+  },
+  {
+   "src": "rushes/soiree10k_itw/20261210_213107.mp4",
+   "in": 20.2,
+   "at": 10.259,
+   "dur": 1.3
+  },
+  {
+   "src": "rushes/recap10k/20261210_182606.mp4",
+   "in": 1.0,
+   "at": 11.559,
+   "dur": 0.714
+  },
+  {
+   "src": "rushes/recap10k/20261210_203603.mp4",
+   "in": 1.5,
+   "at": 12.273,
+   "dur": 1.138
+  },
+  {
+   "src": "rushes/recap10k/20261210_195443.mp4",
+   "in": 0.3,
+   "at": 13.411,
+   "dur": 0.774
+  },
+  {
+   "src": "rushes/recap10k/20261210_213209.mp4",
+   "in": 6.4,
+   "at": 14.185,
+   "dur": 0.759
+  },
+  {
+   "src": "rushes/soiree10k_itw/20261210_213533.mp4",
+   "in": 6.95,
+   "at": 14.944,
+   "dur": 0.95
+  },
+  {
+   "src": "rushes/soiree10k_itw/20261210_213533.mp4",
+   "in": 10.05,
+   "at": 15.894,
+   "dur": 1.25
+  },
+  {
+   "src": "rushes/soiree10k_itw/20261210_213533.mp4",
+   "in": 11.55,
+   "at": 17.144,
+   "dur": 0.9
+  },
+  {
+   "src": "rushes/soiree10k_itw/20261210_213533.mp4",
+   "in": 12.9,
+   "at": 18.044,
+   "dur": 2.95
+  },
+  {
+   "src": "rushes/soiree10k_itw/20261210_213533.mp4",
+   "in": 16.65,
+   "at": 20.994,
+   "dur": 1.15
+  },
+  {
+   "src": "rushes/soiree10k_itw/20261210_213533.mp4",
+   "in": 20.75,
+   "at": 22.144,
+   "dur": 3.5
+  },
+  {
+   "src": "rushes/recap10k/20261210_205424.mp4",
+   "in": 1.0,
+   "at": 25.644,
+   "dur": 0.82
+  },
+  {
+   "src": "rushes/recap10k/20261210_211612.mp4",
+   "in": 1.5,
+   "at": 26.464,
+   "dur": 1.437
+  },
+  {
+   "src": "rushes/recap10k/20261210_212436.mp4",
+   "in": 1.2,
+   "at": 27.901,
+   "dur": 1.112
+  },
+  {
+   "src": "rushes/recap10k/20261210_211520.mp4",
+   "in": 2.0,
+   "at": 29.013,
+   "dur": 1.014
+  },
+  {
+   "src": "rushes/recap10k/20261210_201401.mp4",
+   "in": 1.5,
+   "at": 30.027,
+   "dur": 1.674
+  },
+  {
+   "src": "rushes/soiree10k_itw/20261210_210212.mp4",
+   "in": 4.03,
+   "at": 31.701,
+   "dur": 2.11
+  },
+  {
+   "src": "rushes/soiree10k_itw/20261210_234732.mp4",
+   "in": 3.25,
+   "at": 33.811,
+   "dur": 1.47
+  },
+  {
+   "src": "rushes/soiree10k_itw/20261210_234732.mp4",
+   "in": 4.72,
+   "at": 35.281,
+   "dur": 4.83
+  },
+  {
+   "src": "rushes/soiree10k_itw/20261210_234732.mp4",
+   "in": 9.92,
+   "at": 40.111,
+   "dur": 1.58
+  },
+  {
+   "src": "rushes/recap10k/20261210_205130.mp4",
+   "in": 0.6,
+   "at": 41.691,
+   "dur": 1.397
+  },
+  {
+   "src": "rushes/recap10k/20261210_173437.mp4",
+   "in": 95.1,
+   "at": 43.088,
+   "dur": 0.572
+  },
+  {
+   "src": "rushes/recap10k/20261209_173759.mp4",
+   "in": 4.0,
+   "at": 43.66,
+   "dur": 1.644
+  },
+  {
+   "src": "rushes/recap10k/PXL_20261210_212235844.mp4",
+   "in": 9.0,
+   "at": 45.304,
+   "dur": 1.027
+  },
+  {
+   "src": "rushes/soiree10k_itw/20261210_235129.mp4",
+   "in": 16.18,
+   "at": 46.331,
+   "dur": 5.56
+  }
+ ],
+ "subs": [
+  {
+   "words": [
+    "Pour",
+    "un",
+    "date"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 0.0,
+   "end": 0.64
+  },
+  {
+   "words": [
+    "c'est",
+    "quoi",
+    "pour",
+    "toi"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 0.64,
+   "end": 1.11
+  },
+  {
+   "words": [
+    "la",
+    "meilleure",
+    "adresse",
+    "?"
+   ],
+   "hl": [
+    1,
+    2
+   ],
+   "emoji": "",
+   "at": 1.11,
+   "end": 1.99
+  },
+  {
+   "words": [
+    "Pour",
+    "mes",
+    "10K"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 1.99,
+   "end": 2.609
+  },
+  {
+   "words": [
+    "j'ai",
+    "demandé"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 2.609,
+   "end": 3.119
+  },
+  {
+   "words": [
+    "à",
+    "mes",
+    "abonnés"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 3.119,
+   "end": 3.599
+  },
+  {
+   "words": [
+    "leurs",
+    "adresses",
+    "pépites"
+   ],
+   "hl": [
+    1,
+    2
+   ],
+   "emoji": "",
+   "at": 3.599,
+   "end": 4.455
+  },
+  {
+   "words": [
+    "à",
+    "Toulouse"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "at": 4.455,
+   "end": 4.854
+  },
+  {
+   "words": [
+    "Mais",
+    "avant"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 4.854,
+   "end": 5.325
+  },
+  {
+   "words": [
+    "il",
+    "fallait"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 5.325,
+   "end": 5.545
+  },
+  {
+   "words": [
+    "les",
+    "mettre",
+    "à",
+    "l'aise"
+   ],
+   "hl": [
+    2,
+    3
+   ],
+   "emoji": "",
+   "at": 5.645,
+   "end": 6.189
+  },
+  {
+   "words": [
+    "Et",
+    "ça",
+    "commence"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 6.189,
+   "end": 6.778
+  },
+  {
+   "words": [
+    "par",
+    "le",
+    "ventre"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 6.778,
+   "end": 7.309
+  },
+  {
+   "words": [
+    "Et",
+    "moi"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 7.309,
+   "end": 7.569
+  },
+  {
+   "words": [
+    "je",
+    "vais",
+    "mettre"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 7.569,
+   "end": 7.889
+  },
+  {
+   "words": [
+    "un",
+    "bon",
+    "9"
+   ],
+   "hl": [
+    1,
+    2
+   ],
+   "emoji": "",
+   "at": 7.889,
+   "end": 8.669
+  },
+  {
+   "words": [
+    "parce",
+    "que",
+    "la",
+    "bouffe"
+   ],
+   "hl": [
+    3
+   ],
+   "emoji": "",
+   "at": 8.669,
+   "end": 9.869
+  },
+  {
+   "words": [
+    "incroyable"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "",
+   "at": 9.869,
+   "end": 10.259
+  },
+  {
+   "words": [
+    "On",
+    "recommande"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "at": 10.259,
+   "end": 10.939
+  },
+  {
+   "words": [
+    "fortement"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "",
+   "at": 10.939,
+   "end": 11.559
+  },
+  {
+   "words": [
+    "L'Annexe",
+    "Saint-Georges"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 11.559,
+   "end": 12.323
+  },
+  {
+   "words": [
+    "nous",
+    "a",
+    "régalés"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 12.323,
+   "end": 13.111
+  },
+  {
+   "words": [
+    "et",
+    "nos",
+    "2",
+    "DJs"
+   ],
+   "hl": [
+    2,
+    3
+   ],
+   "emoji": "",
+   "at": 13.111,
+   "end": 13.875
+  },
+  {
+   "words": [
+    "ont",
+    "mis",
+    "le",
+    "feu"
+   ],
+   "hl": [
+    3
+   ],
+   "emoji": "",
+   "at": 13.875,
+   "end": 14.395
+  },
+  {
+   "words": [
+    "toute",
+    "la",
+    "soirée"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 14.395,
+   "end": 14.944
+  },
+  {
+   "words": [
+    "Moi",
+    "je",
+    "dirais"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 14.944,
+   "end": 15.714
+  },
+  {
+   "words": [
+    "un",
+    "bol",
+    "de",
+    "sushi"
+   ],
+   "hl": [
+    3
+   ],
+   "emoji": "",
+   "at": 15.714,
+   "end": 17.144
+  },
+  {
+   "words": [
+    "au",
+    "Yoshi"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "at": 17.144,
+   "end": 18.014
+  },
+  {
+   "words": [
+    "et",
+    "aller",
+    "se",
+    "poser"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 18.014,
+   "end": 19.344
+  },
+  {
+   "words": [
+    "sur",
+    "le",
+    "quai"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 19.344,
+   "end": 20.144
+  },
+  {
+   "words": [
+    "de",
+    "la",
+    "Daurade"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 20.144,
+   "end": 20.994
+  },
+  {
+   "words": [
+    "au",
+    "coucher",
+    "de",
+    "soleil"
+   ],
+   "hl": [
+    1,
+    3
+   ],
+   "emoji": "",
+   "at": 20.994,
+   "end": 22.144
+  },
+  {
+   "words": [
+    "Moi",
+    "je",
+    "vais"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 22.144,
+   "end": 22.694
+  },
+  {
+   "words": [
+    "être",
+    "direct"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "at": 22.694,
+   "end": 23.467
+  },
+  {
+   "words": [
+    "j'irai",
+    "au",
+    "McDonald's"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 23.467,
+   "end": 25.074
+  },
+  {
+   "words": [
+    "de",
+    "Wilson"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "at": 25.074,
+   "end": 25.644
+  },
+  {
+   "words": [
+    "Les",
+    "Toulousains"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "at": 25.644,
+   "end": 26.114
+  },
+  {
+   "words": [
+    "se",
+    "sont",
+    "éclatés"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 26.114,
+   "end": 26.994
+  },
+  {
+   "words": [
+    "surtout",
+    "au",
+    "photobooth"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 26.994,
+   "end": 27.901
+  },
+  {
+   "words": [
+    "On",
+    "aurait",
+    "dit"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 27.901,
+   "end": 28.393
+  },
+  {
+   "words": [
+    "qu'ils",
+    "avaient",
+    "5",
+    "ans"
+   ],
+   "hl": [
+    2,
+    3
+   ],
+   "emoji": "",
+   "at": 28.393,
+   "end": 29.283
+  },
+  {
+   "words": [
+    "mais",
+    "c'était"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 29.283,
+   "end": 29.664
+  },
+  {
+   "words": [
+    "très",
+    "mignon"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "at": 29.664,
+   "end": 30.027
+  },
+  {
+   "words": [
+    "Le",
+    "moment",
+    "était",
+    "idéal"
+   ],
+   "hl": [
+    3
+   ],
+   "emoji": "",
+   "at": 30.027,
+   "end": 31.083
+  },
+  {
+   "words": [
+    "pour",
+    "demander…"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "at": 31.083,
+   "end": 31.701
+  },
+  {
+   "words": [
+    "C'est",
+    "quoi",
+    "pour",
+    "vous"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 31.701,
+   "end": 32.471
+  },
+  {
+   "words": [
+    "le",
+    "meilleur",
+    "kebab"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 32.471,
+   "end": 33.171
+  },
+  {
+   "words": [
+    "de",
+    "Toulouse",
+    "?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "at": 33.171,
+   "end": 33.811
+  },
+  {
+   "words": [
+    "Au",
+    "Sable",
+    "d'or"
+   ],
+   "hl": [
+    1,
+    2
+   ],
+   "emoji": "",
+   "at": 33.811,
+   "end": 34.541
+  },
+  {
+   "words": [
+    "mec",
+    "!"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 34.541,
+   "end": 35.941
+  },
+  {
+   "words": [
+    "Avant,",
+    "pendant,",
+    "après"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 35.941,
+   "end": 37.121
+  },
+  {
+   "words": [
+    "Sable",
+    "d'or"
+   ],
+   "hl": [
+    0,
+    1
+   ],
+   "emoji": "",
+   "at": 37.121,
+   "end": 37.681
+  },
+  {
+   "words": [
+    "Pendant",
+    "la",
+    "soirée"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 37.681,
+   "end": 38.441
+  },
+  {
+   "words": [
+    "petit",
+    "Sable",
+    "d'or"
+   ],
+   "hl": [
+    1,
+    2
+   ],
+   "emoji": "",
+   "at": 38.441,
+   "end": 39.288
+  },
+  {
+   "words": [
+    "Tacos",
+    "de",
+    "viande"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 39.288,
+   "end": 40.271
+  },
+  {
+   "words": [
+    "merguez",
+    "tenders"
+   ],
+   "hl": [
+    0,
+    1
+   ],
+   "emoji": "",
+   "at": 40.271,
+   "end": 41.191
+  },
+  {
+   "words": [
+    "sauce",
+    "algérienne"
+   ],
+   "hl": [
+    0,
+    1
+   ],
+   "emoji": "",
+   "at": 41.191,
+   "end": 41.691
+  },
+  {
+   "words": [
+    "Et",
+    "bien",
+    "sûr"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 41.691,
+   "end": 42.325
+  },
+  {
+   "words": [
+    "on",
+    "avait",
+    "nos",
+    "t-shirts"
+   ],
+   "hl": [
+    3
+   ],
+   "emoji": "",
+   "at": 42.325,
+   "end": 43.138
+  },
+  {
+   "words": [
+    "incroyables"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "",
+   "at": 43.138,
+   "end": 43.66
+  },
+  {
+   "words": [
+    "3",
+    "semaines"
+   ],
+   "hl": [
+    0,
+    1
+   ],
+   "emoji": "",
+   "at": 43.66,
+   "end": 44.19
+  },
+  {
+   "words": [
+    "sans",
+    "relâche"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 44.19,
+   "end": 44.77
+  },
+  {
+   "words": [
+    "à",
+    "travailler",
+    "le",
+    "logo"
+   ],
+   "hl": [
+    3
+   ],
+   "emoji": "",
+   "at": 44.77,
+   "end": 45.603
+  },
+  {
+   "words": [
+    "pour",
+    "qu'au",
+    "final…"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 45.603,
+   "end": 46.331
+  },
+  {
+   "words": [
+    "Qui",
+    "ressemblent"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 46.331,
+   "end": 47.371
+  },
+  {
+   "words": [
+    "à",
+    "la",
+    "fois"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 47.371,
+   "end": 48.471
+  },
+  {
+   "words": [
+    "à",
+    "une",
+    "salière"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 48.471,
+   "end": 49.011
+  },
+  {
+   "words": [
+    "à",
+    "la",
+    "fois"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 49.011,
+   "end": 49.391
+  },
+  {
+   "words": [
+    "à",
+    "une",
+    "beuteu"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "at": 49.391,
+   "end": 50.231
+  },
+  {
+   "words": [
+    "Donc",
+    "je",
+    "dirais",
+    "pas"
+   ],
+   "hl": [],
+   "emoji": "",
+   "at": 50.231,
+   "end": 51.291
+  },
+  {
+   "words": [
+    "lequel",
+    "c'est"
+   ],
+   "hl": [
+    0,
+    1
+   ],
+   "emoji": "",
+   "at": 51.291,
+   "end": 51.891
+  }
+ ],
+ "overlays": [
+  {
+   "type": "ticket",
+   "at": 7.309,
+   "dur": 4.25,
+   "n": 1,
+   "text": "Quelle note pour la soirée ?"
+  },
+  {
+   "type": "ticket",
+   "at": 14.944,
+   "dur": 10.7,
+   "n": 2,
+   "text": "Pour un date, la meilleure adresse ?"
+  },
+  {
+   "type": "ticket",
+   "at": 31.701,
+   "dur": 9.99,
+   "n": 3,
+   "text": "Le meilleur kebab de Toulouse ?"
+  },
+  {
+   "type": "ticket",
+   "at": 46.331,
+   "dur": 5.56,
+   "n": 4,
+   "text": "Quelle note pour les tee shirts ?"
+  }
+ ],
+ "sfx": [
+  {
+   "src": "sfx/adresses10k_bed.wav",
+   "at": 0,
+   "vol": 1.0
+  },
+  {
+   "src": "sfx/ding.mp3",
+   "at": 7.309,
+   "vol": 0.5
+  },
+  {
+   "src": "sfx/ding.mp3",
+   "at": 14.944,
+   "vol": 0.5
+  },
+  {
+   "src": "sfx/ding.mp3",
+   "at": 31.701,
+   "vol": 0.5
+  },
+  {
+   "src": "sfx/ding.mp3",
+   "at": 46.331,
+   "vol": 0.5
+  }
+ ],
+ "mix": "mix/adresses10k.wav"
+}
