@@ -1,0 +1,2612 @@
+{
+ "fps": 30,
+ "duration": 89.195,
+ "audio": [
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 21.59,
+   "out": 22.68,
+   "at": 0.0,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 23.214,
+   "out": 23.96,
+   "at": 1.09,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 24.482,
+   "out": 25.55,
+   "at": 1.836,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 5.83,
+   "out": 11.92,
+   "at": 2.904,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 12.25,
+   "out": 13.42,
+   "at": 8.994,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 14.45,
+   "out": 17.58,
+   "at": 10.164,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 246.539,
+   "out": 248.37,
+   "at": 13.294,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 18.69,
+   "out": 21.32,
+   "at": 15.125,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 28.39,
+   "out": 29.02,
+   "at": 17.755,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 30.07,
+   "out": 30.720000000000002,
+   "at": 18.385,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 46.89,
+   "out": 48.708,
+   "at": 19.035,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 48.801,
+   "out": 49.38,
+   "at": 20.853,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 50.37,
+   "out": 53.82,
+   "at": 21.432,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 55.599,
+   "out": 57.32,
+   "at": 24.882,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 59.59,
+   "out": 61.07,
+   "at": 26.603,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 71.339,
+   "out": 74.752,
+   "at": 28.083,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 75.069,
+   "out": 77.07000000000001,
+   "at": 31.496,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 84.9,
+   "out": 85.88,
+   "at": 33.497,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 85.88,
+   "out": 88.62,
+   "at": 34.477,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 88.8,
+   "out": 89.7,
+   "at": 37.217,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 98.35,
+   "out": 99.02,
+   "at": 38.117,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 101.171,
+   "out": 103.049,
+   "at": 38.787,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 103.506,
+   "out": 104.52000000000001,
+   "at": 40.665,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 104.52000000000001,
+   "out": 108.92,
+   "at": 41.679,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 111.9,
+   "out": 112.75,
+   "at": 46.079,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 119.489,
+   "out": 120.08,
+   "at": 46.929,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 120.677,
+   "out": 122.84,
+   "at": 47.52,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 124.94,
+   "out": 126.46,
+   "at": 49.683,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 126.665,
+   "out": 127.27000000000001,
+   "at": 51.203,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 128.401,
+   "out": 129.657,
+   "at": 51.808,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 131.81,
+   "out": 133.22,
+   "at": 53.064,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 138.2,
+   "out": 139.0,
+   "at": 54.474,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 148.25,
+   "out": 150.547,
+   "at": 55.274,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 152.185,
+   "out": 154.32,
+   "at": 57.571,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 158.81,
+   "out": 161.06,
+   "at": 59.706,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 164.67,
+   "out": 166.034,
+   "at": 61.956,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 168.21,
+   "out": 171.92,
+   "at": 63.32,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 175.39,
+   "out": 177.931,
+   "at": 67.03,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 178.205,
+   "out": 179.02,
+   "at": 69.571,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 182.074,
+   "out": 182.6,
+   "at": 70.386,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 182.91,
+   "out": 184.78,
+   "at": 70.912,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 186.65,
+   "out": 188.053,
+   "at": 72.782,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 188.399,
+   "out": 190.27,
+   "at": 74.185,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 209.89,
+   "out": 212.9,
+   "at": 76.056,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 214.33,
+   "out": 215.72,
+   "at": 79.066,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 218.31,
+   "out": 220.24,
+   "at": 80.456,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 232.5,
+   "out": 234.32,
+   "at": 82.386,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 235.241,
+   "out": 236.62,
+   "at": 84.206,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 239.05,
+   "out": 241.27,
+   "at": 85.585,
+   "vol": 1.0
+  },
+  {
+   "src": "rushes/pillon/171912.wav",
+   "in": 256.25,
+   "out": 257.64,
+   "at": 87.805,
+   "vol": 1.0
+  }
+ ],
+ "video": [
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 21.59,
+   "at": 0.0,
+   "dur": 1.09,
+   "frame": "W",
+   "z0": 1.0,
+   "z1": 1.0,
+   "fx": 0.453,
+   "fy": 0.346,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 23.214,
+   "at": 1.09,
+   "dur": 0.746,
+   "frame": "W",
+   "z0": 1.0,
+   "z1": 1.0,
+   "fx": 0.385,
+   "fy": 0.361,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 24.482,
+   "at": 1.836,
+   "dur": 1.068,
+   "frame": "M",
+   "z0": 1.28,
+   "z1": 1.28,
+   "fx": 0.452,
+   "fy": 0.356,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 5.83,
+   "at": 2.904,
+   "dur": 6.09,
+   "frame": "W",
+   "z0": 1.0,
+   "z1": 1.0,
+   "fx": 0.464,
+   "fy": 0.365,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 12.25,
+   "at": 8.994,
+   "dur": 1.17,
+   "frame": "C",
+   "z0": 1.6,
+   "z1": 1.6,
+   "fx": 0.491,
+   "fy": 0.359,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 14.45,
+   "at": 10.164,
+   "dur": 3.13,
+   "frame": "M",
+   "z0": 1.28,
+   "z1": 1.28,
+   "fx": 0.466,
+   "fy": 0.349,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 246.539,
+   "at": 13.294,
+   "dur": 1.831,
+   "frame": "W",
+   "z0": 1.0,
+   "z1": 1.0,
+   "fx": 0.568,
+   "fy": 0.375,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 18.69,
+   "at": 15.125,
+   "dur": 2.63,
+   "frame": "M",
+   "z0": 1.28,
+   "z1": 1.28,
+   "fx": 0.461,
+   "fy": 0.355,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 28.39,
+   "at": 17.755,
+   "dur": 0.63,
+   "frame": "W",
+   "z0": 1.0,
+   "z1": 1.0,
+   "fx": 0.466,
+   "fy": 0.36,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 30.07,
+   "at": 18.385,
+   "dur": 0.65,
+   "frame": "W",
+   "z0": 1.0,
+   "z1": 1.0,
+   "fx": 0.45,
+   "fy": 0.353,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 46.89,
+   "at": 19.035,
+   "dur": 1.818,
+   "frame": "C",
+   "z0": 1.6,
+   "z1": 1.6,
+   "fx": 0.361,
+   "fy": 0.391,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 48.801,
+   "at": 20.853,
+   "dur": 0.579,
+   "frame": "W",
+   "z0": 1.0,
+   "z1": 1.0,
+   "fx": 0.596,
+   "fy": 0.379,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 50.37,
+   "at": 21.432,
+   "dur": 3.45,
+   "frame": "C",
+   "z0": 1.6,
+   "z1": 1.6,
+   "fx": 0.505,
+   "fy": 0.379,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 55.599,
+   "at": 24.882,
+   "dur": 1.721,
+   "frame": "W",
+   "z0": 1.0,
+   "z1": 1.0,
+   "fx": 0.44,
+   "fy": 0.357,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 59.59,
+   "at": 26.603,
+   "dur": 1.48,
+   "frame": "W",
+   "z0": 1.0,
+   "z1": 1.0,
+   "fx": 0.423,
+   "fy": 0.392,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 71.339,
+   "at": 28.083,
+   "dur": 3.413,
+   "frame": "M",
+   "z0": 1.28,
+   "z1": 1.28,
+   "fx": 0.469,
+   "fy": 0.372,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 75.069,
+   "at": 31.496,
+   "dur": 2.001,
+   "frame": "W",
+   "z0": 1.0,
+   "z1": 1.0,
+   "fx": 0.381,
+   "fy": 0.425,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 84.9,
+   "at": 33.497,
+   "dur": 0.98,
+   "frame": "W",
+   "z0": 1.0,
+   "z1": 1.0,
+   "fx": 0.431,
+   "fy": 0.421,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 85.88,
+   "at": 34.477,
+   "dur": 2.74,
+   "frame": "W",
+   "z0": 1.28,
+   "z1": 1.28,
+   "fx": 0.491,
+   "fy": 0.377,
+   "ty": 0.36,
+   "punch": [
+    1.19,
+    1.3
+   ]
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 88.8,
+   "at": 37.217,
+   "dur": 0.9,
+   "frame": "C",
+   "z0": 1.6,
+   "z1": 1.6,
+   "fx": 0.464,
+   "fy": 0.41,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 98.35,
+   "at": 38.117,
+   "dur": 0.67,
+   "frame": "W",
+   "z0": 1.0,
+   "z1": 1.0,
+   "fx": 0.479,
+   "fy": 0.414,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 101.171,
+   "at": 38.787,
+   "dur": 1.878,
+   "frame": "W",
+   "z0": 1.0,
+   "z1": 1.0,
+   "fx": 0.345,
+   "fy": 0.418,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 103.506,
+   "at": 40.665,
+   "dur": 1.014,
+   "frame": "W",
+   "z0": 1.0,
+   "z1": 1.0,
+   "fx": 0.38,
+   "fy": 0.421,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 104.52000000000001,
+   "at": 41.679,
+   "dur": 4.4,
+   "frame": "M",
+   "z0": 1.28,
+   "z1": 1.28,
+   "fx": 0.474,
+   "fy": 0.442,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 111.9,
+   "at": 46.079,
+   "dur": 0.85,
+   "frame": "C",
+   "z0": 1.6,
+   "z1": 1.6,
+   "fx": 0.377,
+   "fy": 0.428,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 119.489,
+   "at": 46.929,
+   "dur": 0.591,
+   "frame": "W",
+   "z0": 1.0,
+   "z1": 1.0,
+   "fx": 0.482,
+   "fy": 0.41,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 120.677,
+   "at": 47.52,
+   "dur": 2.163,
+   "frame": "C",
+   "z0": 1.6,
+   "z1": 1.6,
+   "fx": 0.545,
+   "fy": 0.427,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 124.94,
+   "at": 49.683,
+   "dur": 1.52,
+   "frame": "M",
+   "z0": 1.28,
+   "z1": 1.28,
+   "fx": 0.454,
+   "fy": 0.434,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 126.665,
+   "at": 51.203,
+   "dur": 0.605,
+   "frame": "W",
+   "z0": 1.0,
+   "z1": 1.0,
+   "fx": 0.434,
+   "fy": 0.432,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 128.401,
+   "at": 51.808,
+   "dur": 1.256,
+   "frame": "C",
+   "z0": 1.6,
+   "z1": 1.6,
+   "fx": 0.443,
+   "fy": 0.427,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 131.81,
+   "at": 53.064,
+   "dur": 1.41,
+   "frame": "W",
+   "z0": 1.0,
+   "z1": 1.0,
+   "fx": 0.582,
+   "fy": 0.386,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 138.2,
+   "at": 54.474,
+   "dur": 0.8,
+   "frame": "M",
+   "z0": 1.28,
+   "z1": 1.28,
+   "fx": 0.432,
+   "fy": 0.394,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 148.25,
+   "at": 55.274,
+   "dur": 2.297,
+   "frame": "P",
+   "z0": 1.5,
+   "z1": 1.2409,
+   "fx": 0.434,
+   "fy": 0.418,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 152.185,
+   "at": 57.571,
+   "dur": 2.135,
+   "frame": "P",
+   "z0": 1.2409,
+   "z1": 1.0,
+   "fx": 0.495,
+   "fy": 0.395,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 158.81,
+   "at": 59.706,
+   "dur": 2.25,
+   "frame": "C",
+   "z0": 1.6,
+   "z1": 1.6,
+   "fx": 0.425,
+   "fy": 0.405,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 164.67,
+   "at": 61.956,
+   "dur": 1.364,
+   "frame": "C",
+   "z0": 1.6,
+   "z1": 1.6,
+   "fx": 0.434,
+   "fy": 0.402,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 168.21,
+   "at": 63.32,
+   "dur": 3.71,
+   "frame": "W",
+   "z0": 1.0,
+   "z1": 1.0,
+   "fx": 0.452,
+   "fy": 0.388,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 175.39,
+   "at": 67.03,
+   "dur": 2.541,
+   "frame": "M",
+   "z0": 1.28,
+   "z1": 1.28,
+   "fx": 0.446,
+   "fy": 0.395,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 178.205,
+   "at": 69.571,
+   "dur": 0.815,
+   "frame": "W",
+   "z0": 1.0,
+   "z1": 1.0,
+   "fx": 0.481,
+   "fy": 0.36,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 182.074,
+   "at": 70.386,
+   "dur": 0.526,
+   "frame": "M",
+   "z0": 1.28,
+   "z1": 1.28,
+   "fx": 0.498,
+   "fy": 0.411,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 182.91,
+   "at": 70.912,
+   "dur": 1.87,
+   "frame": "C",
+   "z0": 1.6,
+   "z1": 1.6,
+   "fx": 0.502,
+   "fy": 0.395,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 186.65,
+   "at": 72.782,
+   "dur": 1.403,
+   "frame": "M",
+   "z0": 1.28,
+   "z1": 1.28,
+   "fx": 0.516,
+   "fy": 0.413,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 188.399,
+   "at": 74.185,
+   "dur": 1.871,
+   "frame": "W",
+   "z0": 1.0,
+   "z1": 1.0,
+   "fx": 0.416,
+   "fy": 0.422,
+   "ty": 0.36,
+   "punch": [
+    0.251,
+    1.18
+   ]
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 209.89,
+   "at": 76.056,
+   "dur": 3.01,
+   "frame": "C",
+   "z0": 1.6,
+   "z1": 1.6,
+   "fx": 0.461,
+   "fy": 0.399,
+   "ty": 0.36,
+   "tr": "flash"
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 214.33,
+   "at": 79.066,
+   "dur": 1.39,
+   "frame": "W",
+   "z0": 1.0,
+   "z1": 1.0,
+   "fx": 0.422,
+   "fy": 0.395,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 218.31,
+   "at": 80.456,
+   "dur": 1.93,
+   "frame": "M",
+   "z0": 1.28,
+   "z1": 1.28,
+   "fx": 0.428,
+   "fy": 0.405,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 232.5,
+   "at": 82.386,
+   "dur": 1.82,
+   "frame": "C",
+   "z0": 1.6,
+   "z1": 1.6,
+   "fx": 0.477,
+   "fy": 0.404,
+   "ty": 0.36,
+   "punch": [
+    1.27,
+    1.2
+   ],
+   "shake": 1.3
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 235.241,
+   "at": 84.206,
+   "dur": 1.379,
+   "frame": "W",
+   "z0": 1.0,
+   "z1": 1.0,
+   "fx": 0.459,
+   "fy": 0.407,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 239.05,
+   "at": 85.585,
+   "dur": 2.22,
+   "frame": "W",
+   "z0": 1.0,
+   "z1": 1.0,
+   "fx": 0.483,
+   "fy": 0.408,
+   "ty": 0.36
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 256.25,
+   "at": 87.805,
+   "dur": 1.39,
+   "frame": "C",
+   "z0": 1.6,
+   "z1": 1.6,
+   "fx": 0.499,
+   "fy": 0.388,
+   "ty": 0.36
+  }
+ ],
+ "inserts": [
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 121.0,
+   "at": -0.04,
+   "dur": 0.75,
+   "z0": 2.2,
+   "z1": 2.2,
+   "fx": 0.42,
+   "fy": 0.74,
+   "ty": 0.5
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 24.6,
+   "at": 2.234,
+   "dur": 0.67,
+   "z0": 1.9,
+   "z1": 1.9,
+   "fx": 0.5,
+   "fy": 0.62,
+   "ty": 0.5
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 57.2,
+   "at": 25.543,
+   "dur": 2.54,
+   "z0": 1.6,
+   "z1": 2.0,
+   "fx": 0.42,
+   "fy": 0.74,
+   "ty": 0.5
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 78.4,
+   "at": 32.927,
+   "dur": 0.57,
+   "z0": 2.3,
+   "z1": 2.3,
+   "fx": 0.4,
+   "fy": 0.73,
+   "ty": 0.5
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 106.5,
+   "at": 44.119,
+   "dur": 1.4,
+   "z0": 1.9,
+   "z1": 2.4,
+   "fx": 0.42,
+   "fy": 0.72,
+   "ty": 0.5
+  },
+  {
+   "src": "rushes/pillon/171912_4k.mp4",
+   "in": 137.0,
+   "at": 53.474,
+   "dur": 1.0,
+   "z0": 2.0,
+   "z1": 2.0,
+   "fx": 0.48,
+   "fy": 0.74,
+   "ty": 0.5
+  }
+ ],
+ "subs": [
+  {
+   "words": [
+    "On",
+    "dit"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 0.0,
+   "end": 0.15
+  },
+  {
+   "words": [
+    "que",
+    "c'est",
+    "le",
+    "meilleur"
+   ],
+   "hl": [
+    2,
+    3
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 0.32,
+   "end": 0.69
+  },
+  {
+   "words": [
+    "de",
+    "la",
+    "ville",
+    "rose"
+   ],
+   "hl": [
+    2,
+    3
+   ],
+   "emoji": "🌸",
+   "pop": false,
+   "at": 0.69,
+   "end": 1.836
+  },
+  {
+   "words": [
+    "Ah,",
+    "rose"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 1.836,
+   "end": 2.274
+  },
+  {
+   "words": [
+    "c'est",
+    "rose",
+    "!"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "😂",
+   "pop": false,
+   "at": 2.274,
+   "end": 2.904
+  },
+  {
+   "words": [
+    "En",
+    "ce",
+    "moment"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 2.904,
+   "end": 3.504
+  },
+  {
+   "words": [
+    "j'ai",
+    "une",
+    "petite",
+    "lubie"
+   ],
+   "hl": [
+    3
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 3.504,
+   "end": 4.454
+  },
+  {
+   "words": [
+    "autour",
+    "des",
+    "flans"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 4.454,
+   "end": 5.374
+  },
+  {
+   "words": [
+    "genre",
+    "la",
+    "vanille",
+    "etc."
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 5.374,
+   "end": 6.554
+  },
+  {
+   "words": [
+    "le",
+    "côté",
+    "onctueux"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 6.554,
+   "end": 7.354
+  },
+  {
+   "words": [
+    "crémeux"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 7.354,
+   "end": 7.874
+  },
+  {
+   "words": [
+    "bref",
+    "je",
+    "suis",
+    "fan"
+   ],
+   "hl": [
+    3
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 7.874,
+   "end": 8.994
+  },
+  {
+   "words": [
+    "On",
+    "m'a",
+    "conseillé"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 8.994,
+   "end": 10.164
+  },
+  {
+   "words": [
+    "de",
+    "goûter",
+    "le",
+    "flan"
+   ],
+   "hl": [
+    3
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 10.164,
+   "end": 10.874
+  },
+  {
+   "words": [
+    "de",
+    "chez…"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 10.874,
+   "end": 13.294
+  },
+  {
+   "words": [
+    "Je",
+    "suis",
+    "parti"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 13.294,
+   "end": 13.775
+  },
+  {
+   "words": [
+    "le",
+    "prendre",
+    "à",
+    "Capitole"
+   ],
+   "hl": [
+    3
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 13.775,
+   "end": 15.125
+  },
+  {
+   "words": [
+    "Je",
+    "sais",
+    "pas"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 15.125,
+   "end": 15.795
+  },
+  {
+   "words": [
+    "ce",
+    "que",
+    "ça",
+    "vaut"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 15.795,
+   "end": 16.355
+  },
+  {
+   "words": [
+    "mais",
+    "j'en",
+    "attends",
+    "beaucoup"
+   ],
+   "hl": [
+    2,
+    3
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 16.355,
+   "end": 17.755
+  },
+  {
+   "words": [
+    "On",
+    "va",
+    "tester",
+    "ça"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 17.755,
+   "end": 19.035
+  },
+  {
+   "words": [
+    "Sur",
+    "un",
+    "flan"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 19.035,
+   "end": 19.505
+  },
+  {
+   "words": [
+    "à",
+    "4,20",
+    "€"
+   ],
+   "hl": [
+    1,
+    2
+   ],
+   "emoji": "",
+   "pop": true,
+   "at": 19.505,
+   "end": 20.853
+  },
+  {
+   "words": [
+    "Donc",
+    "on",
+    "est"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 20.853,
+   "end": 21.682
+  },
+  {
+   "words": [
+    "sur",
+    "une",
+    "gamme"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 21.682,
+   "end": 22.162
+  },
+  {
+   "words": [
+    "de",
+    "prix"
+   ],
+   "hl": [
+    0,
+    1
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 22.162,
+   "end": 22.502
+  },
+  {
+   "words": [
+    "plutôt",
+    "supérieure"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 22.502,
+   "end": 24.882
+  },
+  {
+   "words": [
+    "Et",
+    "le",
+    "flan"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 24.882,
+   "end": 25.403
+  },
+  {
+   "words": [
+    "il",
+    "ressemble"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 25.403,
+   "end": 25.943
+  },
+  {
+   "words": [
+    "à",
+    "ça"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 25.943,
+   "end": 26.603
+  },
+  {
+   "words": [
+    "il",
+    "est",
+    "très",
+    "joli"
+   ],
+   "hl": [
+    2,
+    3
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 26.603,
+   "end": 28.083
+  },
+  {
+   "words": [
+    "Moi",
+    "d'abord"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 28.083,
+   "end": 28.233
+  },
+  {
+   "words": [
+    "j'aime",
+    "bien",
+    "goûter"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 28.403,
+   "end": 28.964
+  },
+  {
+   "words": [
+    "chaque",
+    "ingrédient"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 28.964,
+   "end": 30.044
+  },
+  {
+   "words": [
+    "séparément"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 30.044,
+   "end": 30.824
+  },
+  {
+   "words": [
+    "on",
+    "peut",
+    "commencer"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 30.824,
+   "end": 32.407
+  },
+  {
+   "words": [
+    "par",
+    "la",
+    "crème"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 32.407,
+   "end": 33.497
+  },
+  {
+   "words": [
+    "On",
+    "est",
+    "sur"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 34.477,
+   "end": 35.197
+  },
+  {
+   "words": [
+    "une",
+    "odeur"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 35.197,
+   "end": 35.537
+  },
+  {
+   "words": [
+    "très",
+    "vanillée"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 35.537,
+   "end": 37.217
+  },
+  {
+   "words": [
+    "Ah",
+    "ouais"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 38.117,
+   "end": 39.016
+  },
+  {
+   "words": [
+    "ça",
+    "fait",
+    "plaisir"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 39.016,
+   "end": 39.776
+  },
+  {
+   "words": [
+    "Putain"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 39.776,
+   "end": 40.576
+  },
+  {
+   "words": [
+    "c'est",
+    "super",
+    "bon"
+   ],
+   "hl": [
+    1,
+    2
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 40.576,
+   "end": 41.679
+  },
+  {
+   "words": [
+    "On",
+    "va",
+    "goûter"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 41.679,
+   "end": 42.039
+  },
+  {
+   "words": [
+    "le",
+    "dessus",
+    "là"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 42.039,
+   "end": 42.619
+  },
+  {
+   "words": [
+    "qui",
+    "m'a",
+    "l'air"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 42.619,
+   "end": 43.299
+  },
+  {
+   "words": [
+    "un",
+    "petit",
+    "peu"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 43.299,
+   "end": 44.159
+  },
+  {
+   "words": [
+    "caramélisé"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 44.159,
+   "end": 44.759
+  },
+  {
+   "words": [
+    "j'ai",
+    "l'impression"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 44.759,
+   "end": 46.079
+  },
+  {
+   "words": [
+    "Ah",
+    "oui",
+    "même"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 46.929,
+   "end": 47.563
+  },
+  {
+   "words": [
+    "le",
+    "dessus"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 47.563,
+   "end": 47.903
+  },
+  {
+   "words": [
+    "est",
+    "vachement",
+    "bon"
+   ],
+   "hl": [
+    1,
+    2
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 47.903,
+   "end": 48.443
+  },
+  {
+   "words": [
+    "et",
+    "en",
+    "effet"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 48.443,
+   "end": 49.103
+  },
+  {
+   "words": [
+    "caramélisé"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 49.103,
+   "end": 49.683
+  },
+  {
+   "words": [
+    "Maintenant"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 49.683,
+   "end": 50.303
+  },
+  {
+   "words": [
+    "on",
+    "va",
+    "goûter"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 50.303,
+   "end": 50.883
+  },
+  {
+   "words": [
+    "juste",
+    "la",
+    "pâte"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 50.883,
+   "end": 53.064
+  },
+  {
+   "words": [
+    "Je",
+    "pense",
+    "qu'elle",
+    "est"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 53.064,
+   "end": 53.514
+  },
+  {
+   "words": [
+    "faite",
+    "maison"
+   ],
+   "hl": [
+    0,
+    1
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 53.514,
+   "end": 53.794
+  },
+  {
+   "words": [
+    "la",
+    "pâte"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 53.834,
+   "end": 54.474
+  },
+  {
+   "words": [
+    "La",
+    "texture"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 55.274,
+   "end": 55.924
+  },
+  {
+   "words": [
+    "de",
+    "la",
+    "pâte"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 55.924,
+   "end": 56.304
+  },
+  {
+   "words": [
+    "est",
+    "bonne"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 56.304,
+   "end": 56.724
+  },
+  {
+   "words": [
+    "mais",
+    "au",
+    "niveau"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 56.724,
+   "end": 57.826
+  },
+  {
+   "words": [
+    "du",
+    "goût"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 57.826,
+   "end": 58.206
+  },
+  {
+   "words": [
+    "ça",
+    "n'apporte",
+    "pas"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 58.206,
+   "end": 58.786
+  },
+  {
+   "words": [
+    "forcément"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 58.786,
+   "end": 59.186
+  },
+  {
+   "words": [
+    "grand-chose"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 59.186,
+   "end": 59.706
+  },
+  {
+   "words": [
+    "Ah",
+    "ouais"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 59.706,
+   "end": 60.316
+  },
+  {
+   "words": [
+    "dès",
+    "que",
+    "tu",
+    "goûtes"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 60.316,
+   "end": 62.006
+  },
+  {
+   "words": [
+    "c'est",
+    "presque",
+    "un"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 62.006,
+   "end": 62.586
+  },
+  {
+   "words": [
+    "fondant"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "",
+   "pop": true,
+   "at": 62.586,
+   "end": 63.32
+  },
+  {
+   "words": [
+    "Il",
+    "y",
+    "a"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 63.32,
+   "end": 63.85
+  },
+  {
+   "words": [
+    "plusieurs",
+    "écoles"
+   ],
+   "hl": [
+    0,
+    1
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 63.85,
+   "end": 64.35
+  },
+  {
+   "words": [
+    "il",
+    "y",
+    "en",
+    "a"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 64.35,
+   "end": 64.57
+  },
+  {
+   "words": [
+    "qui",
+    "disent"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 64.57,
+   "end": 64.82
+  },
+  {
+   "words": [
+    "qu'un",
+    "fondant"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 64.89,
+   "end": 65.39
+  },
+  {
+   "words": [
+    "ça",
+    "doit",
+    "être"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 65.39,
+   "end": 66.07
+  },
+  {
+   "words": [
+    "bien",
+    "dur"
+   ],
+   "hl": [
+    0,
+    1
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 66.07,
+   "end": 67.08
+  },
+  {
+   "words": [
+    "il",
+    "y",
+    "en",
+    "a"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 67.08,
+   "end": 67.5
+  },
+  {
+   "words": [
+    "qui",
+    "disent"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 67.5,
+   "end": 67.72
+  },
+  {
+   "words": [
+    "au",
+    "contraire"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 67.72,
+   "end": 68.12
+  },
+  {
+   "words": [
+    "ça",
+    "doit",
+    "être"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 68.12,
+   "end": 68.34
+  },
+  {
+   "words": [
+    "onctueux"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 68.44,
+   "end": 68.92
+  },
+  {
+   "words": [
+    "presque",
+    "mousseux"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 68.92,
+   "end": 70.386
+  },
+  {
+   "words": [
+    "Moi",
+    "mon",
+    "avis"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 70.386,
+   "end": 71.462
+  },
+  {
+   "words": [
+    "est",
+    "très",
+    "clair"
+   ],
+   "hl": [
+    1,
+    2
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 71.462,
+   "end": 72.022
+  },
+  {
+   "words": [
+    "sur",
+    "la",
+    "question"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 72.022,
+   "end": 72.832
+  },
+  {
+   "words": [
+    "chacun",
+    "fait"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 72.832,
+   "end": 73.472
+  },
+  {
+   "words": [
+    "comme",
+    "il",
+    "veut"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 73.472,
+   "end": 74.012
+  },
+  {
+   "words": [
+    "moi",
+    "je",
+    "m'en",
+    "fiche"
+   ],
+   "hl": [
+    3
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 74.012,
+   "end": 74.826
+  },
+  {
+   "words": [
+    "franchement"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 74.826,
+   "end": 75.196
+  },
+  {
+   "words": [
+    "disons"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 75.196,
+   "end": 75.566
+  },
+  {
+   "words": [
+    "que",
+    "c'est",
+    "bon"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 75.566,
+   "end": 76.056
+  },
+  {
+   "words": [
+    "C'est",
+    "pas",
+    "un",
+    "flan"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 76.056,
+   "end": 77.156
+  },
+  {
+   "words": [
+    "que",
+    "tu",
+    "vas"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 77.156,
+   "end": 77.486
+  },
+  {
+   "words": [
+    "aller",
+    "chercher"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 77.486,
+   "end": 77.686
+  },
+  {
+   "words": [
+    "à",
+    "la",
+    "boulangerie"
+   ],
+   "hl": [
+    2
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 77.806,
+   "end": 79.066
+  },
+  {
+   "words": [
+    "il",
+    "a"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 79.066,
+   "end": 79.356
+  },
+  {
+   "words": [
+    "sa",
+    "propre",
+    "recette"
+   ],
+   "hl": [
+    1,
+    2
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 79.386,
+   "end": 79.996
+  },
+  {
+   "words": [
+    "en",
+    "fait"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 79.996,
+   "end": 80.456
+  },
+  {
+   "words": [
+    "Je",
+    "pense",
+    "que"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 80.456,
+   "end": 81.206
+  },
+  {
+   "words": [
+    "la",
+    "plupart",
+    "des",
+    "gens"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 81.206,
+   "end": 81.706
+  },
+  {
+   "words": [
+    "vont",
+    "aimer"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 81.706,
+   "end": 82.386
+  },
+  {
+   "words": [
+    "C'est",
+    "copieux"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 82.386,
+   "end": 82.946
+  },
+  {
+   "words": [
+    "par",
+    "contre"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 82.946,
+   "end": 83.436
+  },
+  {
+   "words": [
+    "c'est",
+    "très",
+    "copieux"
+   ],
+   "hl": [
+    1,
+    2
+   ],
+   "emoji": "",
+   "pop": true,
+   "at": 83.436,
+   "end": 84.206
+  },
+  {
+   "words": [
+    "Meilleur",
+    "flan"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 84.206,
+   "end": 84.885
+  },
+  {
+   "words": [
+    "de",
+    "Toulouse",
+    "?"
+   ],
+   "hl": [
+    1
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 84.885,
+   "end": 85.585
+  },
+  {
+   "words": [
+    "Je",
+    "sais",
+    "pas"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 85.585,
+   "end": 85.955
+  },
+  {
+   "words": [
+    "il",
+    "faut"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 85.955,
+   "end": 86.195
+  },
+  {
+   "words": [
+    "que",
+    "j'en",
+    "goûte"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 86.275,
+   "end": 86.805
+  },
+  {
+   "words": [
+    "d'autres",
+    "en",
+    "fait"
+   ],
+   "hl": [
+    0
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 86.805,
+   "end": 87.805
+  },
+  {
+   "words": [
+    "À",
+    "très",
+    "vite"
+   ],
+   "hl": [
+    1,
+    2
+   ],
+   "emoji": "",
+   "pop": false,
+   "at": 87.805,
+   "end": 88.555
+  },
+  {
+   "words": [
+    "ciao",
+    "ciao",
+    "!"
+   ],
+   "hl": [],
+   "emoji": "",
+   "pop": false,
+   "at": 88.555,
+   "end": 89.195
+  }
+ ],
+ "overlays": [
+  {
+   "type": "pov",
+   "at": 0.0,
+   "dur": 2.904,
+   "lines": [
+    "Le meilleur flan",
+    "de Toulouse ?"
+   ]
+  },
+  {
+   "type": "brand",
+   "at": 11.684,
+   "dur": 2.6,
+   "lines": [
+    "MAISON",
+    "PILLON"
+   ],
+   "sub": "Toulouse"
+  },
+  {
+   "type": "price",
+   "at": 19.605,
+   "dur": 1.8,
+   "text": "4,20 €"
+  },
+  {
+   "type": "chapter",
+   "text": "1. La crème",
+   "anim": "type",
+   "at": 32.717,
+   "dur": 1.9
+  },
+  {
+   "type": "chapter",
+   "text": "2. Le dessus",
+   "anim": "pop",
+   "at": 41.779,
+   "dur": 1.6
+  },
+  {
+   "type": "chapter",
+   "text": "3. La pâte",
+   "anim": "slide",
+   "at": 49.783,
+   "dur": 1.6
+  },
+  {
+   "type": "chapter",
+   "text": "Le verdict",
+   "anim": "stamp",
+   "at": 76.156,
+   "dur": 1.7
+  }
+ ],
+ "sfx": [
+  {
+   "src": "mix/pillon_music.wav",
+   "at": 0,
+   "vol": 1.0
+  },
+  {
+   "src": "sfx/mixkit/pop_light.mp3",
+   "at": 11.704,
+   "vol": 0.5,
+   "name": "pop2"
+  },
+  {
+   "src": "sfx/kaching.wav",
+   "at": 19.605,
+   "vol": 0.45,
+   "name": "kaching"
+  },
+  {
+   "src": "sfx/mixkit/typing_short.wav",
+   "at": 32.717,
+   "vol": 0.35,
+   "name": "typing"
+  },
+  {
+   "src": "sfx/ding.mp3",
+   "at": 40.903,
+   "vol": 0.5,
+   "name": "ding"
+  },
+  {
+   "src": "sfx/mixkit/pop_light.mp3",
+   "at": 49.753,
+   "vol": 0.5,
+   "name": "pop2"
+  }
+ ],
+ "mix": "mix/pillon.wav"
+}

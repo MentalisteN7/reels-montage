@@ -413,3 +413,8 @@ Réfs : Mac Ankara (57 s, 48 plans, ~1,2 s/plan) · La Côte de Bœuf (63 s, 41 
 - ✅ (V3) Carte d'enseigne « MAISON / PILLON / Toulouse » (crème, lettres espacées, filets dorés) : **design validé** ; ✏️ la placer **au centre de l'écran**, pas sur la tête.
 - ✏️ (V3→V4) Chapitre affiché **au moment où Harry en parle** (« par la crème »), pas avant.
 - ✏️ (V4) Éviter les enchaînements rapides (coupes + secousse + whip + carton + insert en 2 s) : un seul effet à la fois. Bruitage « whoosh cinéma » (whoosh_cine) pas aimé.
+- ✏️ (V4→V5, 24/12) **Jamais d'insert d'Harry en train de parler sur une autre phrase** (on lit « onctueux » sur ses lèvres pendant « Capitole ») : un insert = plan sans parole (produit, mains) ou le vrai plan synchro.
+- ✏️ (V5) Pas de pause dans une phrase d'accroche (« le meilleur … de la ville rose ») ; pas de mot avalé en fin (« à ça ») ni de bout de mot en début (« -couter ») ; un mot entendu mais qu'on ne voit pas dire (« je crois », bouche fermée) = à couper.
+- ✅ (V5) **Zoom sur le « hmmm »** de dégustation (« très… hmmm… vanillée ») : idée d'Harry.
+- 🟡 (V5) Essai d'une **musique douce de fond** (idée d'Harry) : « You Got Jazz » (Mixkit), très basse sous la voix, un peu plus présente pendant les actions. À valider.
+- ✅ (V6, 24/12) Musique de fond pour la review : **Mixkit n°808 (jazz doux, « Smooth Like Jazz » probable)**, très basse sous la voix. « You Got Jazz » refusée ici. ✏️ Ne jamais retirer une phrase-clé (« de chez Maison Pillon ») pour régler un doublon : chercher d'où vient le doublon.

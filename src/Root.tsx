@@ -7,6 +7,7 @@ import {NoelTrempe, NOEL_TREMPE_FRAMES} from './episodes/noel_trempe/NoelTrempe'
 import {NoelPapinette, NOEL_PAPINETTE_FRAMES} from './episodes/noel_papinette/NoelPapinette';
 import {NoelCamion, NOEL_CAMION_FRAMES} from './episodes/noel_camion/NoelCamion';
 import {Pitaya, PITAYA_FRAMES} from './episodes/pitaya/Pitaya';
+import {Pillon, PILLON_FRAMES} from './episodes/pillon/Pillon';
 import {SousTitres, framesOf, EDLS} from './episodes/soustitres/SousTitres';
 import {LogoNoir, LogoNoirMini, LogoNoirRedresse, LogoNoirDemo, DEMO_NOIR_FRAMES, REDRESSE_FRAMES, LogoAnim, LogoMini, LogoFixe, LogoTitre, LogoApercu, RYTHMES, TENUE, MINI_FRAMES, TITRE_FRAMES, APERCU_FRAMES} from './logo/GuestLogo';
 import {Alexis, framesOf as alexisFrames} from './episodes/alexis/Alexis';
@@ -41,6 +42,7 @@ export const Root: React.FC = () => (
     <Composition id="Adresses10k" component={Adresses10k} durationInFrames={ADRESSES10K_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Soiree10k" component={Soiree10k} durationInFrames={SOIREE10K_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Pitaya" component={Pitaya} durationInFrames={PITAYA_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="Pillon" component={Pillon} durationInFrames={PILLON_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Annonce10kA" component={Annonce10k} defaultProps={{v: 'A' as const}} durationInFrames={ANNONCE10K_A_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Annonce10kA-transp" component={Annonce10k} defaultProps={{v: 'A' as const, look: 'transp' as const}} durationInFrames={ANNONCE10K_A_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Annonce10kB" component={Annonce10k} defaultProps={{v: 'B' as const}} durationInFrames={ANNONCE10K_B_FRAMES} fps={30} width={1080} height={1920} />
