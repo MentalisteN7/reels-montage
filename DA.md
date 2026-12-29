@@ -399,6 +399,13 @@ Réfs : Mac Ankara (57 s, 48 plans, ~1,2 s/plan) · La Côte de Bœuf (63 s, 41 
 - ✅ (V2) Garder « Putain » tel quel (sous-titre compris). Pas de surnom « influenceur en carton » quand Harry ne se présente pas. Prix 4,20 € confirmé. « fondant » : c'est bien le mot dit.
 - ✏️ Étiquette question : affichée **tant qu'ils répondent** (reste sur le rail jusqu'à la fin de la réponse), **couleurs inversées** (fond crème, texte bordeaux), sur **chaque** question.
 
+## 23. Carrousels Instagram — récap 2026 (29/12/2026)
+- Format : 1080×1350 (4:5), texte à ≥ 90 px des bords (l'aperçu 3:4 de la grille du profil coupe ~34 px de chaque côté).
+- ✏️ (V1→V2) **La photo occupe toute l'image** : pas de carte rétrécie, pas de fond flou, pas de noir inutilisé. Texte en bas, sur un léger dégradé sombre.
+- ✏️ (V1→V2) **Sujet centré** : zoomer un peu puis décaler pour le remettre au milieu.
+- ✅ Style de texte (référence @jolidjotv) : gros mois en dégradé d'une couleur tirée de la photo, titres blancs condensés (Anton), mot-clé dans la couleur du mois, note manuscrite (Caveat Brush).
+- ✏️ Choix de photos : vues globales de table, plats découverts et centrés.
+
 ## 0. Règle de travail absolue
 - ✅ **Ne jamais dépasser la consommation max** (Harry ne veut surtout pas payer de surplus). Près de la limite : s'arrêter, livrer ce qui est prêt et le dire.
 
