@@ -1,0 +1,458 @@
+{
+ "fps": 30,
+ "frames": 994,
+ "hook": 71,
+ "beat": 0.5916666666666667,
+ "lieux": [
+  {
+   "n": 10,
+   "nom": [
+    "Mac Ankara"
+   ],
+   "phrase": [
+    "Meilleur kebab testé",
+    "en 2026"
+   ],
+   "a": 71,
+   "b": 160
+  },
+  {
+   "n": 9,
+   "nom": [
+    "Matsuya"
+   ],
+   "phrase": [
+    "Meilleur buffet",
+    "à volonté japonais"
+   ],
+   "a": 160,
+   "b": 248
+  },
+  {
+   "n": 8,
+   "nom": [
+    "Jeez"
+   ],
+   "phrase": [
+    "Des burgers dès 6,90 €"
+   ],
+   "a": 248,
+   "b": 337
+  },
+  {
+   "n": 7,
+   "nom": [
+    "Le May"
+   ],
+   "phrase": [
+    "Menu dès 15 €,",
+    "bonne franquette"
+   ],
+   "a": 337,
+   "b": 426
+  },
+  {
+   "n": 6,
+   "nom": [
+    "Les Grands Buffets",
+    "de Narbonne"
+   ],
+   "phrase": [
+    "À faire une fois, avant que",
+    "ce soit 100 € par tête"
+   ],
+   "a": 426,
+   "b": 515
+  },
+  {
+   "n": 5,
+   "nom": [
+    "Marché Saint-Aubin"
+   ],
+   "phrase": [
+    "Go go go, tout y est génial"
+   ],
+   "a": 515,
+   "b": 604
+  },
+  {
+   "n": 4,
+   "nom": [
+    "Le Mami-Wata"
+   ],
+   "phrase": [
+    "Afrique et Antilles,",
+    "une vraie pépite cachée"
+   ],
+   "a": 604,
+   "b": 692
+  },
+  {
+   "n": 3,
+   "nom": [
+    "Hop Seng"
+   ],
+   "phrase": [
+    "42 ans d’existence,",
+    "juste excellent"
+   ],
+   "a": 692,
+   "b": 781
+  },
+  {
+   "n": 2,
+   "nom": [
+    "Joshore Road"
+   ],
+   "phrase": [
+    "Mon indien préféré"
+   ],
+   "a": 781,
+   "b": 870
+  },
+  {
+   "n": 1,
+   "nom": [
+    "Bêp Chay"
+   ],
+   "phrase": [
+    "Meilleur végétarien testé",
+    "en 2026"
+   ],
+   "a": 870,
+   "b": 994
+  }
+ ],
+ "plans": [
+  {
+   "id": "H01",
+   "src": "ligot/02 RUSHES/20261103_210200",
+   "tc": 6.4,
+   "a": 0,
+   "b": 4,
+   "lum": 87
+  },
+  {
+   "id": "H02",
+   "src": "dozzo/02 RUSHES/20260331_212023",
+   "tc": 5.3,
+   "a": 4,
+   "b": 9,
+   "lum": 85
+  },
+  {
+   "id": "H03",
+   "src": "le_roll/02 RUSHES/20260129_211224",
+   "tc": 1.6,
+   "a": 9,
+   "b": 13,
+   "lum": 94
+  },
+  {
+   "id": "H04",
+   "src": "nachos/02 RUSHES/balma_gramont/20260409_202726",
+   "tc": 3.8,
+   "a": 13,
+   "b": 18,
+   "lum": 109
+  },
+  {
+   "id": "H05",
+   "src": "les_thermes/02 RUSHES/20260413_205534",
+   "tc": 2.6,
+   "a": 18,
+   "b": 22,
+   "lum": 102
+  },
+  {
+   "id": "H06",
+   "src": "o_ptit_garonnais/02 RUSHES/20260925_130735",
+   "tc": 1.1,
+   "a": 22,
+   "b": 27,
+   "lum": 109
+  },
+  {
+   "id": "H07",
+   "src": "viko_house/02 RUSHES/20260326_130512",
+   "tc": 2.1,
+   "a": 27,
+   "b": 31,
+   "lum": 104
+  },
+  {
+   "id": "H08",
+   "src": "marrakech/02 RUSHES/20251130_132329",
+   "tc": 5.3,
+   "a": 31,
+   "b": 36,
+   "lum": 98
+  },
+  {
+   "id": "H09",
+   "src": "master_sushi/02 RUSHES/20260411_124432",
+   "tc": 1.5,
+   "a": 36,
+   "b": 40,
+   "lum": 102
+  },
+  {
+   "id": "H10",
+   "src": "mangez_et_barrez_vous/02 RUSHES/20260610_203859",
+   "tc": 0.3,
+   "a": 40,
+   "b": 44,
+   "lum": 112
+  },
+  {
+   "id": "H11",
+   "src": "yujo_ramen/02 RUSHES/20251216_204404",
+   "tc": 0,
+   "a": 44,
+   "b": 49,
+   "lum": 105
+  },
+  {
+   "id": "H12",
+   "src": "pizzeria_alexis/02 RUSHES/20260506_205600",
+   "tc": 2.0,
+   "a": 49,
+   "b": 53,
+   "lum": 81
+  },
+  {
+   "id": "H13",
+   "src": "le_detaillant/02 RUSHES/20260731_123915",
+   "tc": 2.9,
+   "a": 53,
+   "b": 58,
+   "lum": 123
+  },
+  {
+   "id": "H14",
+   "src": "soclo/02 RUSHES/20260620_134244",
+   "tc": 5.9,
+   "a": 58,
+   "b": 62,
+   "lum": 116
+  },
+  {
+   "id": "H15",
+   "src": "faiparla/02 RUSHES/20260113_194147",
+   "tc": 1.7,
+   "a": 62,
+   "b": 71,
+   "lum": 105
+  },
+  {
+   "id": "10A",
+   "src": "mac_ankara/02 RUSHES/20261016_124446",
+   "tc": 0.7,
+   "a": 71,
+   "b": 106
+  },
+  {
+   "id": "10B",
+   "src": "mac_ankara/02 RUSHES/20261016_124628",
+   "tc": 0.2,
+   "a": 106,
+   "b": 133
+  },
+  {
+   "id": "10C",
+   "src": "mac_ankara/02 RUSHES/20261016_125148",
+   "tc": 10.75,
+   "a": 133,
+   "b": 160
+  },
+  {
+   "id": "9A",
+   "src": "matsuya/02 RUSHES/20260115_131337",
+   "tc": 0.9,
+   "a": 160,
+   "b": 195
+  },
+  {
+   "id": "9B",
+   "src": "matsuya/02 RUSHES/20260115_141200",
+   "tc": 0.5,
+   "a": 195,
+   "b": 222
+  },
+  {
+   "id": "9C",
+   "src": "matsuya/02 RUSHES/20260115_123347",
+   "tc": 6.7,
+   "a": 222,
+   "b": 248
+  },
+  {
+   "id": "8A",
+   "src": "jeez/02 RUSHES/20260216_195651",
+   "tc": 1.3,
+   "a": 248,
+   "b": 284
+  },
+  {
+   "id": "8B",
+   "src": "jeez/02 RUSHES/20260216_195628",
+   "tc": 1.7,
+   "a": 284,
+   "b": 311
+  },
+  {
+   "id": "8C",
+   "src": "jeez/02 RUSHES/20260216_200420",
+   "tc": 10.04,
+   "a": 311,
+   "b": 337
+  },
+  {
+   "id": "7A",
+   "src": "le_may_2/02 RUSHES/20260315_210429",
+   "tc": 0.7,
+   "a": 337,
+   "b": 373
+  },
+  {
+   "id": "7B",
+   "src": "le_may_2/02 RUSHES/20260315_210155",
+   "tc": 1.6,
+   "a": 373,
+   "b": 399
+  },
+  {
+   "id": "7C",
+   "src": "le_may_2/02 RUSHES/20260315_215414",
+   "tc": 13.4,
+   "a": 399,
+   "b": 426
+  },
+  {
+   "id": "6A",
+   "src": "buffet_de_narbonne/02 RUSHES/20251125_210309",
+   "tc": 5.8,
+   "a": 426,
+   "b": 462
+  },
+  {
+   "id": "6B",
+   "src": "buffet_de_narbonne/02 RUSHES/20251125_204920",
+   "tc": 1.6,
+   "a": 462,
+   "b": 488
+  },
+  {
+   "id": "6C",
+   "src": "buffet_de_narbonne/02 RUSHES/20251125_222827",
+   "tc": 14.85,
+   "a": 488,
+   "b": 515
+  },
+  {
+   "id": "5A",
+   "src": "marche_st_aubin/02 RUSHES/20251214_110520",
+   "tc": 0.9,
+   "a": 515,
+   "b": 550
+  },
+  {
+   "id": "5B",
+   "src": "marche_st_aubin/02 RUSHES/20251214_111113",
+   "tc": 0.7,
+   "a": 550,
+   "b": 577
+  },
+  {
+   "id": "5C",
+   "src": "marche_st_aubin/02 RUSHES/20251214_123656",
+   "tc": 1.6,
+   "a": 577,
+   "b": 604
+  },
+  {
+   "id": "4A",
+   "src": "mami_wata/02 RUSHES/20260427_210543",
+   "tc": 26.4,
+   "a": 604,
+   "b": 639
+  },
+  {
+   "id": "4B",
+   "src": "mami_wata/02 RUSHES/20260427_220526",
+   "tc": 3.0,
+   "a": 639,
+   "b": 666
+  },
+  {
+   "id": "4C",
+   "src": "mami_wata/02 RUSHES/20260427_211510",
+   "tc": 7.1,
+   "a": 666,
+   "b": 692
+  },
+  {
+   "id": "3A",
+   "src": "hop_seng/02 RUSHES/20260127_210441",
+   "tc": 2.74,
+   "a": 692,
+   "b": 728
+  },
+  {
+   "id": "3B",
+   "src": "hop_seng/02 RUSHES/20260127_210307",
+   "tc": 1.24,
+   "a": 728,
+   "b": 754
+  },
+  {
+   "id": "3C",
+   "src": "hop_seng/02 RUSHES/20260127_210716",
+   "tc": 1.0,
+   "a": 754,
+   "b": 781
+  },
+  {
+   "id": "2A",
+   "src": "joshore_road/02 RUSHES/20260423_204217",
+   "tc": 0,
+   "a": 781,
+   "b": 816
+  },
+  {
+   "id": "2B",
+   "src": "joshore_road/02 RUSHES/20260423_211344",
+   "tc": 3.84,
+   "a": 816,
+   "b": 843
+  },
+  {
+   "id": "2C",
+   "src": "joshore_road/02 RUSHES/20260423_204649",
+   "tc": 1.83,
+   "a": 843,
+   "b": 870
+  },
+  {
+   "id": "1A",
+   "src": "bep_chay/02 RUSHES/20260618_131301",
+   "tc": 0,
+   "a": 870,
+   "b": 905
+  },
+  {
+   "id": "1B",
+   "src": "bep_chay/02 RUSHES/20260618_131405",
+   "tc": 0.83,
+   "a": 905,
+   "b": 941
+  },
+  {
+   "id": "1C",
+   "src": "bep_chay/02 RUSHES/20260618_133528",
+   "tc": 6.07,
+   "a": 941,
+   "b": 994
+  }
+ ]
+}

@@ -425,3 +425,10 @@ Réfs : Mac Ankara (57 s, 48 plans, ~1,2 s/plan) · La Côte de Bœuf (63 s, 41 
 - ✅ (V5) **Zoom sur le « hmmm »** de dégustation (« très… hmmm… vanillée ») : idée d'Harry.
 - 🟡 (V5) Essai d'une **musique douce de fond** (idée d'Harry) : « You Got Jazz » (Mixkit), très basse sous la voix, un peu plus présente pendant les actions. À valider.
 - ✅ (V6, 24/12) Musique de fond pour la review : **Mixkit n°808 (jazz doux, « Smooth Like Jazz » probable)**, très basse sous la voix. « You Got Jazz » refusée ici. ✏️ Ne jamais retirer une phrase-clé (« de chez Maison Pillon ») pour régler un doublon : chercher d'où vient le doublon.
+
+## Top 10 des restos 2026 (sans VO)
+- ✏️ (V2, 29/12/2026) **Les textes ne bougent JAMAIS d'un plan à l'autre** (« c'est destiné à être lu par des gens ») : numéro + nom du resto **centrés en haut**, commentaire **centré en bas**. Si un visage gêne, on change ou recadre le plan, pas le texte.
+- ✏️ (V2) Pas de version sans musique (« c'est nul ») ; vouloir ~33 s du morceau d'origine plutôt qu'une boucle de 10 s.
+- ✏️ (V3) Choix des plans d'un best-of : **reprendre d'abord les plans du hook de la vidéo d'origine** (déjà validés), dont ceux où Harry mange ou réagit. ✏️ (V4) Garder **les séquences du hook dans leur ordre, sans en sauter** ni ajouter un plan pris plus loin dans la vidéo.
+- ✏️ (V3) Titre écrit lettre par lettre : **bruit de machine à écrire**, pas de son montant.
+- ✏️ (V6) **Même rythme pour chaque resto : 3 extraits**, mêmes durées (1,2 / 0,9 / 0,9 s) ; seul le n°1 dure un peu plus longtemps (4,1 s).
