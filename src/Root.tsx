@@ -16,6 +16,7 @@ import {Soiree10k, SOIREE10K_FRAMES} from './episodes/soiree10k/Soiree10k';
 import {Top10, TOP10_FRAMES} from './episodes/top10/Top10';
 import {Adresses10k, ADRESSES10K_FRAMES} from './episodes/adresses10k/Adresses10k';
 import {Story10k, STORY_IDS, storyFrames, Gagnants10k} from './episodes/stories10k/Stories10k';
+import {Resolutions, RESOLUTIONS_FRAMES} from './episodes/resolutions/Resolutions';
 import {Annonce10k,ANNONCE10K_A_FRAMES, ANNONCE10K_B_FRAMES} from './episodes/10k/Annonce10k';
 
 const Test: React.FC = () => {
@@ -31,6 +32,7 @@ const Test: React.FC = () => {
 
 export const Root: React.FC = () => (
   <>
+    <Composition id="Resolutions" component={Resolutions} durationInFrames={RESOLUTIONS_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Test" component={Test} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="Marcello" component={Marcello} durationInFrames={MARCELLO_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Aligofest" component={Aligofest} durationInFrames={ALIGOFEST_FRAMES} fps={30} width={1080} height={1920} />

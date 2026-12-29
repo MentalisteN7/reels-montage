@@ -406,6 +406,18 @@ Réfs : Mac Ankara (57 s, 48 plans, ~1,2 s/plan) · La Côte de Bœuf (63 s, 41 
 - ✅ Style de texte (référence @jolidjotv) : gros mois en dégradé d'une couleur tirée de la photo, titres blancs condensés (Anton), mot-clé dans la couleur du mois, note manuscrite (Caveat Brush).
 - ✏️ Choix de photos : vues globales de table, plats découverts et centrés.
 
+## 24. Reel « Mes résolutions 2026 » (29/12/2026)
+- ✏️ **RÈGLE GLOBALE : Harry est seul derrière Guest Lunch → textes à la 1re personne du singulier** (« Mes résolutions », « je », accords au singulier). Jamais « nos / notre / nous » pour parler du compte. « On » reste possible seulement quand il parle vraiment de lui avec ses potes.
+- ✏️ **Texte sur images qui défilent vite : mettre un fond derrière** (étiquette sombre), le simple contour ne suffit pas.
+- ✏️ **Pas de défilé d'extraits en ouverture dans ce Reel** (retiré à la demande d'Harry) : il commence directement sur la main qui écrit, avec « Mes résolutions 2026 » dans le même style film que les autres titres (Playfair blanc, fond sombre translucide, fondu doux, pas de jaune), puis la 1re résolution sur la même prise.
+- ✏️ **Fin = photo de la bande en costume** : photo entière, pleine largeur, sur la même image floutée (demandé par Harry pour cette photo horizontale), zoom très lent, texte sous la photo.
+- Deux styles de texte, un par monde : **résolutions = Playfair « film »** ; **réalité = TikTok Sans sur étiquette sombre**.
+- ✏️ Résolution / réalité, version finale des retours (V4) : **pas de son des vidéos** (« c'est nul ») ; Strauss sur la main qui écrit, **musique détendue sur les extraits**, fondu enchaîné court entre les deux, les deux à niveau égal. ✅ Musique détendue : Mixkit 808 (jazz doux).
+- ✏️ **La musique doit s'entendre dès la 1re image** : entrer directement sur une note forte, pas sur une intro grave ou lente (inaudible au téléphone).
+- ✏️ **Pas de surnom « Le Gothique » dans ce Reel, et jamais d'arrêt sur image** (refusés par Harry).
+- ✏️ Fin en deux temps : « On garde les mêmes » sur la main (Playfair), puis « Et on recommence » sur la photo.
+- ✅ Ambiance bougie + Strauss (*Ainsi parlait Zarathoustra*), mains non recadrées. Titres des résolutions en Playfair Display. V6 validée le 29/12/2026.
+
 ## 0. Règle de travail absolue
 - ✅ **Ne jamais dépasser la consommation max** (Harry ne veut surtout pas payer de surplus). Près de la limite : s'arrêter, livrer ce qui est prêt et le dire.
 
