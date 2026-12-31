@@ -417,6 +417,7 @@ Réfs : Mac Ankara (57 s, 48 plans, ~1,2 s/plan) · La Côte de Bœuf (63 s, 41 
 - ✏️ **Pas de surnom « Le Gothique » dans ce Reel, et jamais d'arrêt sur image** (refusés par Harry).
 - ✏️ Fin en deux temps : « On garde les mêmes » sur la main (Playfair), puis « Et on recommence » sur la photo.
 - ✅ Ambiance bougie + Strauss (*Ainsi parlait Zarathoustra*), mains non recadrées. Titres des résolutions en Playfair Display. V6 validée le 29/12/2026.
+- ✏️ (V7 validée, 31/12) Ordre : Mieux m'habiller, **Faire un régime** (hot-dog la langue dehors), Cuisiner maison, Mâcher, **Arrêter les glaces**, Soulever de la fonte, Petite portion, Moins critique, **Voir la vie en rose (avant-dernière)**, Rencontrer du monde. Le titre doit nommer ce qu'on voit (« les glaces » plutôt que « le sucre »).
 
 ## 0. Règle de travail absolue
 - ✅ **Ne jamais dépasser la consommation max** (Harry ne veut surtout pas payer de surplus). Près de la limite : s'arrêter, livrer ce qui est prêt et le dire.

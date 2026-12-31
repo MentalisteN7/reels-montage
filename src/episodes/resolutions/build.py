@@ -13,12 +13,14 @@ MAINS = [('A1', 3), ('A2', 2), ('A3', 14), ('A1', 8), ('A2', 5.5), ('A3', 18), (
 MN, CA, JZ, G1, G2 = 'marche_de_noel_2026/02 RUSHES/papinette/', 'les_mecs_au_camion/02 RUSHES/', 'jeez/02 RUSHES/', 'top_3_glaces/02 RUSHES/', 'top_3_glaces_02/02 RUSHES/'
 # réalités : liste de (rush, entrée s, images) ; total 51 images chacune. Rendu muet : plus de son des vidéos (Harry, 29/12)
 REELS = [
- [(MN + '20261202_201801', .1, 51)], [('kebab_cafe/02 RUSHES/20261204_124448', 3.3, 51)],
- [('le_roll/02 RUSHES/20260129_211414', 5.66, 51)], [('10k/02 RUSHES 02/20261020_225113', 156.0, 51)],
+ [('kebab_cafe/02 RUSHES/20261204_124448', 3.3, 51)],                          # Mieux m'habiller
+ [(MN + '20261202_201931', 1.0, 51)],                                          # Faire un régime : il montre le hot-dog en tirant la langue
+ [('10k/02 RUSHES 02/20261020_225113', 156.0, 51)],                            # Cuisiner maison
  [(JZ + '20260216_200420', 5.4, 13), (JZ + '20260216_201251', 15.0, 13), (JZ + '20260216_203930', 4.4, 13), (JZ + '20260216_195914', 4.2, 12)],
- [(G1 + '20260709_185338', 16.2, 11), (G1 + '20260709_193142', 50.7, 10), (G2 + '20260818_185646', 28.5, 10), (G2 + '20260806_125324', 19.3, 10), (G2 + '20260818_192656', 41.2, 10)],
+ [(G1 + '20260709_185338', 16.2, 11), (G1 + '20260709_193142', 50.7, 10), (G2 + '20260818_185646', 28.5, 10), (G2 + '20260806_125324', 38.0, 10), (G2 + '20260818_192656', 41.2, 10)],
  [(CA + '20261205_165720', 9.8, 26), (CA + '20261205_165720', 14.85, 25)],      # il montre le burger, puis l'amène à sa bouche
  [('aligofest/02 RUSHES/20261114_133530', 12.7, 51)], [('airport_business_dallas/02 RUSHES LOW/20260514_181601', 17.2, 51)],
+ [('le_roll/02 RUSHES/20260129_211414', 5.66, 51)],                            # Voir la vie en rose (avant-dernière)
  [('10k/02 RUSHES evenement/20261210_201401', 1.0, 51)]]
 MUSIQUE, M_IN, M_FIN = '1_Strauss', 16.62 - 48 / 30, 89.42   # en continu ; trompette sur la résolution 1, accords sur les résolutions 4 et 10 ; accord final sur « On garde les mêmes » (photo : public/rushes/resolutions/fin.jpg, fournie par Harry)
 # musique détendue sous les extraits : (fichier, 1er temps en s, tempo)

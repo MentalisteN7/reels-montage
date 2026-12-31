@@ -8,9 +8,9 @@ const {fontFamily: TIKTOK} = loadFont('normal', {weights: ['800'], subsets: ['la
 const {fontFamily: SERIF} = loadSerif('normal', {weights: ['500'], subsets: ['latin', 'latin-ext']});
 export const STYLE = {introSize: 100, introTop: 232, titreSize: 84, titreTop: 320, zoom: 0.05, fond: 'rgba(0,0,0,.80)', fondTitre: 'rgba(0,0,0,.50)'};
 const INTRO = 48, RES = 45, REEL = 51, FIN = 90;
-const TITRES: string[][] = [['Manger plus léger'], ['Mieux m’habiller'], ['Voir la vie en rose'], ['Cuisiner maison'], ['Mâcher', 'avant d’avaler'],
-  ['Arrêter le sucre'], ['Soulever de la fonte'], ['Prendre une', 'petite portion'], ['Être moins critique'], ['Rencontrer du monde']];
-const COUPES: Record<number, number[]> = {4: [13, 13, 13, 12], 5: [11, 10, 10, 10, 10], 6: [26, 25]};
+const TITRES: string[][] = [['Mieux m’habiller'], ['Faire un régime'], ['Cuisiner maison'], ['Mâcher', 'avant d’avaler'], ['Arrêter les glaces'],
+  ['Soulever de la fonte'], ['Prendre une', 'petite portion'], ['Être moins critique'], ['Voir la vie en rose'], ['Rencontrer du monde']];
+const COUPES: Record<number, number[]> = {3: [13, 13, 13, 12], 4: [11, 10, 10, 10, 10], 5: [26, 25]};
 const TEXTES: Record<number, {l: string[]; top: number; size: number}> = {9: {l: ['Celle-là, je l’ai tenue.'], top: 300, size: 74}};
 export const RESOLUTIONS_FRAMES = INTRO + TITRES.length * (RES + REEL) + RES + FIN;
 const cl = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
